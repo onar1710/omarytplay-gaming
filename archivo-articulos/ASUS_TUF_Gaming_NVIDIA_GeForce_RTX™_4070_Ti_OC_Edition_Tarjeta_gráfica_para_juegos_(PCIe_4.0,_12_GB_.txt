@@ -1,0 +1,87 @@
+ASUS TUF Gaming NVIDIA GeForce RTX™ 4070 Ti OC Edition Tarjeta gráfica para juegos (PCIe 4.0, 12 GB GDDR6X, HDMI 2.1a, DisplayPort 1.4a)
+
+ASIN: B0BQTSV2GG
+
+US$689.99
+
+4.7 de 5
+(718)
+
+Asus
+
+
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Tarjetas Gráficas
+
+Impulsada por NVIDIA DLSS3, la arquitectura Ada Lovelace de ultra eficiencia y trazado de rayos completo
+Tensor Cores de 4.ª generación: hasta 4 veces más rendimiento con DLSS 3 en comparación con el renderizado por fuerza bruta
+RT Cores de 3.ª generación: hasta 2 veces más rendimiento en trazado de rayos
+Modo OC: 2760 MHz (modo OC) / 2730 MHz (modo predeterminado)
+Ventiladores Axial-tech ampliados para un 21% más de flujo de aire
+
+La ASUS TUF Gaming GeForce RTX™ 4070Ti OC ha sido rediseñada para albergar la nueva arquitectura Ada Lovelace, de NVIDIA. Con hasta el doble de rendimiento de trazado de rayos de la generación anterior y un diseño completamente nuevo, la ASUS TUF Gaming GeForce RTX™ 4070 Ti proporcionará su próxima experiencia de juego sin igual.
+
+Coprocesador Gráfico: NVIDIA GeForce RTX 4070 Ti
+Memoria RAM Gráfica: 12 GB
+Velocidad Reloj GPU: 2760 MHz
+Interfaz Salida Vídeo: HDMI
+RAM Gráfica: GDDR6X
+Dispositivos compatibles: Ordenador de escritorio
+Interfaz Tarjeta Gráfica: PCI Express
+Velocidad Reloj Memoria: 4000 MHz
+Número de ventiladores: 3
+Resolución máxima de la pantalla: 7680x4320 Pixels
+Dimensiones del artículo L x A: 12"l. x 5,4"an. pulgadas
+Marca: Asus
+Fabricante del procesador: NVIDIA
+Usos recomendados para producto: Videojuegos
+Contenido de la caja: 3* PCIE 8pin a 16pin cable adaptador, TUF Velcro Hook & Loop, tarjeta de agradecimiento, TUF-RTX4070TI-O12G-GAMING, Tarjeta de colección, sppedsetup Manual, Titular de la tarjeta gráfica TUF
+Nombre Modelo: RTX4070TI|OC|Negro
+Descripción Gráficos: ASUS TUF Gaming GeForce RTX™ 4070 Ti OC Edition con arquitectura Ada Lovelace, memoria GDDR6X de 12 GB y velocidad de reloj GPU de 2760 MHz.
+Fabricante: ASUS
+UPC: 195553964791
+Número de pieza del fabricante: TUF-RTX4070TI-O12G-GAMING
+Número de modelo: TUF-RTX4070TI-O12G-GAMING
+Nombre Tipo Artículo: Tarjetas gráficas de ordenador
+Descripción de la garantía: 3 años
+Peso del producto: 2,9 Libras
+Clasificación en los más vendidos de Amazon: nº979 en Tarjetas Gráficas para Computadoras
+ASIN: B0BQTSV2GG
+Opinión media de los clientes: 4.7               4.7 de 5 estrellas         
+
+                         (718)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.7 de 5 estrellas
+
+https://www.amazon.com/dp/B0BQTSV2GG?tag=omarytplay02-20
+
+https://m.media-amazon.com/images/I/81XIr69BtVL._AC_SX425_.jpg
+
+11/5/2026, 4:38:27 p.m.

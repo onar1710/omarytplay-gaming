@@ -1,0 +1,190 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import fs from 'node:fs/promises';
+
+interface Props {
+	currentSlug: string;
+	currentCollection: 'resenas' | 'tutoriales' | 'lanzamientos' | 'comparativas';
+	tags?: string[];
+	wordCount?: number;
+	title?: string;
+}
+
+type AnyEntry =
+	| CollectionEntry<'resenas'>
+	| CollectionEntry<'tutoriales'>
+	| CollectionEntry<'lanzamientos'>
+	| CollectionEntry<'comparativas'>;
+
+type CollectionName = Props['currentCollection'];
+
+type ArticleLink = {
+	href: string;
+	text: string;
+	articleTitle: string;
+};
+
+const {
+	currentSlug,
+	currentCollection,
+	tags = [],
+	wordCount = 0,
+	title = 'También te puede interesar'
+} = Astro.props as Props;
+
+const normalize = (value: unknown) =>
+	String(value ?? '')
+		.trim()
+		.toLowerCase()
+		.normalize('NFD')
+		.replace(/[\u0300-\u036f]/g, '')
+		.replace(/\s+/g, ' ');
+
+const normalizedTags = Array.from(
+	new Set(tags.map((t) => normalize(t)).filter((t) => t.length > 0))
+);
+
+const clamp = (v: number, min: number, max: number) => Math.min(max, Math.max(min, v));
+const desiredCount = clamp(Math.round(wordCount / 450) + 2, 3, 7);
+
+const dictionaryRaw = await fs.readFile(new URL('../../dicionario-interlink.txt', import.meta.url), 'utf-8');
+
+function parseSpanishDictionary(raw: string): string[] {
+	const lines = raw
+		.split(/\r?\n/)
+		.map((l) => l.trim())
+		.filter(Boolean);
+
+	const start = lines.findIndex((l) => normalize(l) === 'en espanol');
+	const end = lines.findIndex((l) => normalize(l) === 'en ingles');
+
+	const slice =
+		start >= 0
+			? lines.slice(start + 1, end > start ? end : undefined)
+			: lines;
+
+	return slice
+		.map((l) => l.replace(/\s+/g, ' ').trim())
+		.filter((l) => l.length >= 8)
+		.filter((l) => !/^en\s+/i.test(l));
+}
+
+function pickUniqueRandom<T>(items: T[], count: number): T[] {
+	if (count <= 0 || items.length === 0) return [];
+	const pool = [...items];
+	const out: T[] = [];
+	while (pool.length > 0 && out.length < count) {
+		const idx = Math.floor(Math.random() * pool.length);
+		out.push(pool[idx]);
+		pool.splice(idx, 1);
+	}
+	return out;
+}
+
+function getBasePath(collection: CollectionName): string {
+	switch (collection) {
+		case 'resenas':
+			return '/resenas/';
+		case 'tutoriales':
+			return '/tutoriales/';
+		case 'lanzamientos':
+			return '/lanzamientos/';
+		case 'comparativas':
+			return '/comparativas/';
+	}
+}
+
+function entryHasAnyTag(entry: AnyEntry, tagsToMatch: string[]): boolean {
+	if (tagsToMatch.length === 0) return false;
+	const entryTags = (entry.data as any)?.tags;
+	if (!Array.isArray(entryTags) || entryTags.length === 0) return false;
+	const normalizedEntryTags = entryTags.map((t: unknown) => normalize(t)).filter(Boolean);
+	return normalizedEntryTags.some((t: string) => tagsToMatch.includes(t));
+}
+
+async function getAllRelatedEntries(tagsToMatch: string[]): Promise<Array<{ entry: AnyEntry; collection: CollectionName }>> {
+	if (tagsToMatch.length === 0) return [];
+	const collections: CollectionName[] =
+		currentCollection === 'resenas'
+			? ['tutoriales', 'resenas', 'lanzamientos', 'comparativas']
+			: currentCollection === 'tutoriales'
+				? ['resenas', 'tutoriales', 'lanzamientos', 'comparativas']
+				: ['resenas', 'tutoriales', 'lanzamientos', 'comparativas'];
+
+	const results: Array<{ entry: AnyEntry; collection: CollectionName }> = [];
+	for (const c of collections) {
+		let entries: AnyEntry[] = [];
+		try {
+			entries = (await getCollection(c)) as AnyEntry[];
+		} catch {
+			continue;
+		}
+		for (const entry of entries) {
+			if (!entryHasAnyTag(entry, tagsToMatch)) continue;
+			if (c === currentCollection && entry.slug === currentSlug) continue;
+			results.push({ entry, collection: c });
+		}
+	}
+	return results;
+}
+
+function shuffle<T>(items: T[]): T[] {
+	const arr = [...items];
+	for (let i = arr.length - 1; i > 0; i--) {
+		const j = Math.floor(Math.random() * (i + 1));
+		[arr[i], arr[j]] = [arr[j], arr[i]];
+	}
+	return arr;
+}
+
+const dictionary = parseSpanishDictionary(dictionaryRaw);
+const related = await getAllRelatedEntries(normalizedTags);
+
+const chosenRelated = shuffle(related).slice(0, desiredCount);
+
+const chosenAnchorTexts = pickUniqueRandom(dictionary, chosenRelated.length);
+
+const usedHrefs = new Set<string>();
+const usedTexts = new Set<string>();
+
+const links: ArticleLink[] = [];
+for (let i = 0; i < chosenRelated.length; i++) {
+	const item = chosenRelated[i];
+	const href = `${getBasePath(item.collection)}${item.entry.slug}`;
+	const text = chosenAnchorTexts[i] ?? '';
+	const articleTitle = (item.entry.data as any)?.title?.toString?.() ?? '';
+	if (!href || !text) continue;
+	if (!articleTitle) continue;
+	if (usedHrefs.has(href)) continue;
+	if (usedTexts.has(text)) continue;
+	usedHrefs.add(href);
+	usedTexts.add(text);
+	links.push({ href, text, articleTitle });
+}
+---
+
+{links.length > 0 && (
+	<section class="mt-10">
+		<h2 class="sr-only">{title}</h2>
+		<div id={`interlink-interno-${currentCollection}-${currentSlug}`} data-interlink-root hidden>
+			{links.map((l) => (
+				<div
+					data-interlink-item
+					class="mt-6 mb-10 pt-2"
+				>
+					<span class="block text-gray-700">
+						{l.text}{' '}
+						<a
+							href={l.href}
+							class="font-semibold text-gray-900 underline decoration-gaming-green-primary/70 hover:decoration-gaming-green-primary"
+						>
+							{l.articleTitle}
+						</a>
+					</span>
+				</div>
+			))}
+		</div>
+
+		<script is:inline src="/interlink-interno.js"></script>
+	</section>
+)}

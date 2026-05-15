@@ -1,0 +1,73 @@
+llano V12 - Almohadilla de refrigeración para laptop con turbofán de 5.5 pulgadas, refrigeración de alta velocidad para portátiles de juegos de 15 a 19 pulgadas, control táctil y velocidad ajustable
+
+ASIN: B0CXP3CRDC
+
+US$89.99
+
+4.5 de 5
+(2,648)
+
+llano
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Accesorios para Laptop > Bases Enfriadoras y Ventiladores > Bases Enfriadoras
+
+Nueva versión mejorada con enfriamiento silencioso y más rápido: equipado con un ventilador turbo de gran diámetro de 14 cm combinado con espuma sellada, garantiza un enfriamiento perfecto con circulación dinámica en 360 grados. Tu laptop se enfría en segundos incluso en operaciones de alta intensidad, sin retrasos ni parpadeos de pantalla durante el juego.
+Funciones más fáciles de usar: el botón táctil de silencio ubicado en la parte inferior se activa con un solo dedo, sin necesidad de mover el base de enfriamiento ni apartar la vista de la pantalla. Mantén pulsado 2 segundos para encender o apagar el base.
+PANTALLA LED HD + CONTROLES TÁCTILES: con un diseño visual intuitivo, el base de enfriamiento muestra en tiempo real la velocidad del ventilador y los ajustes de iluminación. Los botones táctiles te permiten seleccionar fácilmente la velocidad deseada y encontrar el equilibrio perfecto entre rendimiento de enfriamiento y nivel de ruido.
+Diseño pensado para el usuario: el hub USB 1 entrada/3 salidas te permite conectar teclados, mouse y otros dispositivos para mayor comodidad. Dos topes antideslizantes evitan que tu laptop se deslice en superficies inclinadas. La altura ajustable ayuda a aliviar el dolor de cuello causado por el uso prolongado de la laptop en una postura incorrecta.
+Diseño con filtro de polvo removible: mantén tu dispositivo funcionando sin problemas con la malla antipolvo de fácil extracción, que reduce la acumulación interna y garantiza un flujo de aire constante con el tiempo. El mantenimiento es muy sencillo, lo que prolonga la vida útil del base de enfriamiento.
+Alto rendimiento energético: con una potencia de salida de 36 W, el base de enfriamiento ofrece un rendimiento robusto que mantiene tu laptop fresca incluso durante las tareas más exigentes.
+Contenido de la caja: 1 base de enfriamiento para laptop, 1 mouse pad de 31 x 14 in, 1 adaptador de corriente de 36 W, 1 filtro de polvo, 1 sello de espuma memory foam, 1 cable USB-A a C.
+
+Marca: llano
+Fabricante: llano
+Número de ventiladores: 1
+Número de modelo: V12 White (Hub+No RGB)
+Descripción de la garantía: 1 Año
+Clasificación en los más vendidos de Amazon: nº1,618 en Electrónica (Ver el Top 100 en Electrónica)  nº5 en Bases Enfriadoras para Laptops
+ASIN: B0CXP3CRDC
+Opinión media de los clientes: 4.5               4.5 de 5 estrellas         
+
+                         (2,648)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.5 de 5 estrellas
+Color: Blanco NO RGB
+Material externo: Acrilonitrilo butadieno estireno (ABS), Metal
+Método Enfriamiento: Aire
+Peso del producto: 1,8 Kilogramos
+Dimensiones del artículo (largo x ancho x alto): 16,9"l. x 12,9"an. x 2,7"al. pulgadas
+
+https://www.amazon.com/dp/B0CXP3CRDC?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/61mmVXO+WrL._AC_SX425_.jpg
+
+11/5/2026, 2:52:13 p.m.

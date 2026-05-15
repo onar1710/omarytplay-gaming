@@ -1,0 +1,95 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+const normalizePublicImagePath = (value: unknown): string => {
+	const raw = String(value ?? '').trim();
+	if (!raw) return '';
+	if (/^https?:\/\//i.test(raw)) return raw;
+	const unified = raw.replace(/\\/g, '/');
+	if (unified.startsWith('public/')) return `/${unified.slice('public/'.length)}`;
+	if (!unified.startsWith('/')) return `/${unified}`;
+	return unified;
+};
+
+const formatDate = (value: Date | undefined): string => {
+	if (!value) return '';
+	try {
+		return value.toLocaleDateString('es-ES', { year: 'numeric', month: 'short', day: '2-digit' });
+	} catch {
+		return '';
+	}
+};
+
+const entriesRaw = (await getCollection('lanzamientos')) as Array<CollectionEntry<'lanzamientos'> | undefined | null>;
+const entries = entriesRaw.filter((e): e is CollectionEntry<'lanzamientos'> => Boolean(e?.data));
+
+const releases = [...entries]
+	.sort((a, b) => {
+		const ap = a.data.pubDate ? a.data.pubDate.getTime() : 0;
+		const bp = b.data.pubDate ? b.data.pubDate.getTime() : 0;
+		return bp - ap;
+	})
+	.slice(0, 3)
+	.map((entry) => ({
+		title: entry.data.title,
+		releaseDate: formatDate(entry.data.pubDate),
+		platform: entry.data.productType ?? '',
+		image: normalizePublicImagePath(entry.data.heroImage),
+		status: 'Reciente',
+		link: `/lanzamientos/${entry.slug}`
+	}));
+
+const statusColors: Record<string, string> = {
+  "Próximamente": "bg-green-600",
+  "En desarrollo": "bg-yellow-600",
+  "Reciente": "bg-blue-600"
+};
+---
+
+<section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto bg-gray-50">
+  <div class="flex items-center justify-between mb-8">
+    <h2 class="text-4xl font-black text-gray-900 font-condensed tracking-tight">
+      Lanzamientos
+    </h2>
+    <a href="/lanzamientos" class="btn-secondary">
+      Ver calendario
+    </a>
+  </div>
+  
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    {releases.map((game) => (
+      <div class="card overflow-hidden group">
+        <div class="relative overflow-hidden">
+          {game.image ? (
+            <img 
+              src={game.image} 
+              alt={game.title} 
+              class="w-full h-40 object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+          ) : (
+            <div class="w-full h-40 bg-gradient-to-br from-gray-200 to-gray-100" />
+          )}
+          <span class={`absolute top-2 left-2 ${statusColors[game.status] || 'bg-gray-600'} text-white text-xs font-light px-2 py-1 rounded-full`}>
+            {game.status}
+          </span>
+        </div>
+        
+        <div class="p-4">
+          <h3 class="text-lg font-bold mb-2 font-condensed tracking-tight line-clamp-1 text-black">
+            <a href={game.link} class="group-hover:text-[#228B22] transition-colors">
+              {game.title}
+            </a>
+          </h3>
+          
+          <p class="text-sm text-gray-600 mb-1 font-light">
+            {game.releaseDate}
+          </p>
+          
+          <p class="text-xs text-gray-500 font-light">
+            {game.platform}
+          </p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>

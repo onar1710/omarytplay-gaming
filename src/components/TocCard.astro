@@ -1,0 +1,36 @@
+---
+interface Props {
+	title?: string;
+	defaultOpen?: boolean;
+}
+
+const { title = 'Contenido', defaultOpen = false } = Astro.props;
+---
+
+<section class="my-8" data-toc-root>
+	<div class="relative overflow-hidden rounded-2xl border border-gaming-green-primary/60 bg-black shadow-[0_0_0_1px_rgba(57,255,20,0.25),0_18px_40px_rgba(0,0,0,0.55)]">
+		<div class="absolute inset-0 z-0 opacity-35" style="background: radial-gradient(circle at 18% 25%, rgba(57,255,20,0.50), transparent 50%), radial-gradient(circle at 85% 0%, rgba(57,255,20,0.25), transparent 55%), radial-gradient(circle at 60% 90%, rgba(57,255,20,0.22), transparent 55%);"></div>
+		<div class="relative z-10 p-4 sm:p-5">
+			<details class="group" data-toc-details open={defaultOpen}>
+				<summary class="cursor-pointer select-none list-none flex items-center justify-between gap-3">
+					<div class="min-w-0">
+						<p class="text-xs uppercase tracking-[0.22em] !text-white">Navegación</p>
+						<h2 class="mt-1 text-base sm:text-lg font-bold !text-white">{title}</h2>
+					</div>
+					<span class="shrink-0 inline-flex items-center justify-center w-9 h-9 rounded-xl border border-gaming-green-primary/30 bg-black/40 text-gaming-green-primary transition-transform duration-200 group-open:rotate-180">
+						<svg viewBox="0 0 20 20" fill="currentColor" class="w-4 h-4" aria-hidden="true">
+							<path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.94a.75.75 0 111.08 1.04l-4.24 4.5a.75.75 0 01-1.08 0l-4.24-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+						</svg>
+					</span>
+				</summary>
+
+				<nav class="mt-4" aria-label="Tabla de contenidos">
+					<ol class="space-y-2 text-sm !text-white" data-toc-list></ol>
+					<p class="mt-3 text-xs !text-white/80 leading-relaxed" data-toc-empty hidden>
+						No hay secciones detectadas en este artículo.
+					</p>
+				</nav>
+			</details>
+		</div>
+	</div>
+</section>

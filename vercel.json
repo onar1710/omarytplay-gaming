@@ -1,0 +1,221 @@
+{
+  "redirects": [
+    {
+      "source": "/tutoriales/aisurix-rx-580-drivers-guide.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tutoriales/instalar-pny-cs900-ssd.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/fuente-raijintek-ampere-1200w-potencia-y-eficiencia-platinum-para-tu-pc",
+      "has": [
+        {
+          "type": "host",
+          "value": "omarytplay.com"
+        }
+      ],
+      "destination": "https://www.omarytplay.com/resenas/raijintek-ampere-1200-80plus-platinum-atx3-1-resena",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "omarytplay.com"
+        }
+      ],
+      "destination": "https://www.omarytplay.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/perifericos/mouse-gaming/Logitech-G203-RGB-Review.html",
+      "destination": "/resenas/logitech-g203-lightsync-rgb-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/fuente-raijintek-ampere-1200w-potencia-y-eficiencia-platinum-para-tu-pc",
+      "destination": "/resenas/raijintek-ampere-1200-80plus-platinum-atx3-1-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/tecknet-teclado-gaming-vale-la-pena-la-inversin",
+      "destination": "/resenas/tecknet-teclado-gaming-rgb-resistencia-agua-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/placa-base-asus-rog-strix-x670-a-gaming-wifi-potencia-y-futuro-para-tu-pc",
+      "destination": "/resenas/asus-rog-strix-x870-a-gaming-wifi-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/msi-gaming-rtx-5050-shadow-2x-oc-potencia-nvidia-blackwell-para-tus-juegos",
+      "destination": "/resenas/msi-rtx-5050-8gb-shadow-2x-oc-resena",
+      "permanent": true
+    },
+    {
+      "source": "/perifericos/teclados/TECKNET-Teclado-Gaming-RGB-Review.html",
+      "destination": "/resenas/tecknet-teclado-gaming-rgb-resistencia-agua-resena",
+      "permanent": true
+    },
+    {
+      "source": "/perifericos/monitores/samsung-odyssey-g55.html",
+      "destination": "/resenas/samsung-odyssey-g55c-32-qhd-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/tablet-fire-hd-8-entretenimiento-porttil-o-una-decepcin",
+      "destination": "/resenas/amazon-fire-hd-8-tablet-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs",
+      "destination": "/tutoriales",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/tutoriales",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/tutoriales",
+      "destination": "/tutoriales",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/llano-v12-almohadilla-de-refrigeracin-para-laptops-gamer-que-realmente-enfra",
+      "destination": "/resenas/llano-v12-almohadilla-refrigeracion-laptop-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/sceptre-e255b-fwd240-245-pulgadas-240hz-1ms-monitor-gaming-machine-black",
+      "destination": "/resenas/sceptre-e255b-240hz-24-5-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/computadores/laptops/asus-vivobook-portatil-fhd-de-14.html",
+      "destination": "/resenas/asus-vivobook-go-14-pulgadas-capacidad-grafica-resena",
+      "permanent": true
+    },
+    {
+      "source": "/computadores/pc-gaming/gmktec-nucbox-m7-mini-pc-gaming-review.html",
+      "destination": "/resenas/gmktec-mini-pc-ryzen-7-pro-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/componentes/fuentes-poder/ASRock-PRO650B-Power-Supply-650W-Plus.html",
+      "destination": "/resenas/asrock-pro-650b-fuente-alimentacion-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/asus-tuf-gaming-b850-plus-wifi-placa-base-potente-para-tu-pc",
+      "destination": "/resenas/asus-tuf-gaming-b850-plus-wifi-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/samsung-32-inch-m5-m50f-fhd-smart-monitor-ls32fm502enxza-streaming-y-gaming-inte",
+      "destination": "/resenas/samsung-m50f-smart-monitor-32-fhd-resena",
+      "permanent": true
+    },
+    {
+      "source": "/perifericos/monitores/sceptre-monitor-led-curvado-de-27-pulgada.html",
+      "destination": "/resenas/sceptre-c275w-1920rn-monitor-curvo-27-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/aula-f75-pro-el-teclado-mecnico-75-que-buscabas",
+      "destination": "/resenas/aula-f75-pro-teclado-mecanico-inalambrico-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/intel-core-i9-12900k-procesador-gaming-16-ncleos-hasta-52-ghz-lga1700",
+      "destination": "/resenas/intel-core-i9-12900k-procesador-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/auriculares-inalmbricos-logitech-g733-lightspeed-pro-g-y-lightsync-rgb",
+      "destination": "/resenas/logitech-g733-auriculares-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/eksa-e900-pro-los-auriculares-gaming-71-que-buscas",
+      "destination": "/resenas/eksa-e900-pro-auriculares-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/componentes/disco-ssd/crucial-bx500-500gb.html",
+      "destination": "/resenas/crucial-bx500-500gb-ssd-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/aoc-q27g41ze-monitor-gaming-27-pulgadas-qhd-ips-240hz",
+      "destination": "/resenas/aoc-q27g41ze-monitor-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/computadores/laptops/msi-katana-15-hx.html",
+      "destination": "/resenas/msi-rtx-5050-8gb-shadow-2x-oc-resena",
+      "permanent": true
+    },
+    {
+      "source": "/computadores/laptops/acer-aspire-3-a315-24p-r7vh-laptop.html",
+      "destination": "/resenas/acer-aspire-3-a315-laptop-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/terminos-y-condiciones",
+      "destination": "/terminos",
+      "permanent": true
+    },
+    {
+      "source": "/terminos-y-condiciones/",
+      "destination": "/terminos",
+      "permanent": true
+    },
+    {
+      "source": "/componentes/fuentes-poder/CORSAIR-RM1000x-ATX-PCIe-Ready-Fully.html",
+      "destination": "/resenas/corsair-rm1000x-fuente-alimentacion-resena",
+      "permanent": true
+    },
+    {
+      "source": "/componentes/tarjetas-graficas/asus-tuf-gaming-geforce-rtx-4060-ti.html",
+      "destination": "/resenas/asus-tuf-rtx-4070-ti-oc-tarjeta-grafica-resena",
+      "permanent": true
+    },
+    {
+      "source": "/perifericos/auriculares/BERIBES-Auriculares-Bluetooth-Review.html",
+      "destination": "/resenas/beribes-auriculares-bluetooth-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/bengoo-g9000-son-los-auriculares-de-gaming-para-ti",
+      "destination": "/resenas/bengoo-g9000-auriculares-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/redragon-s101-el-combo-ideal-para-empezar",
+      "destination": "/resenas/redragon-s101-combo-teclado-mouse-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/monitor-samsung-odyssey-g5-qhd-200hz-el-gamer-ideal-para-ti",
+      "destination": "/resenas/samsung-odyssey-g5-27-qhd-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/crucial-bx500-1tb-la-actualizacin-de-ssd-que-tu-pc-necesita",
+      "destination": "/resenas/crucial-bx500-500gb-ssd-gaming-resena",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/fuente-esgaming-atx-600w-potencia-silenciosa-con-proteccin-total",
+      "destination": "/resenas/esgaming-600w-fuente-alimentacion-resena",
+      "permanent": true
+    }
+  ]
+}

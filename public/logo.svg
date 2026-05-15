@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Background Circle - Black -->
+  <circle cx="100" cy="100" r="95" fill="#1a1a2e" stroke="#39FF14" stroke-width="3"/>
+  
+  <!-- Large Star - Green Gaming Color -->
+  <path d="M100 25 L120 80 L180 80 L130 115 L150 175 L100 140 L50 175 L70 115 L20 80 L80 80 Z" 
+        fill="#39FF14" 
+        stroke="#32CD32" 
+        stroke-width="2"
+        stroke-linejoin="round"/>
+  
+  <!-- Inner Star Detail - Darker Green -->
+  <path d="M100 55 L110 85 L145 85 L115 105 L125 140 L100 120 L75 140 L85 105 L55 85 L90 85 Z" 
+        fill="#228B22" 
+        opacity="0.6"/>
+</svg>

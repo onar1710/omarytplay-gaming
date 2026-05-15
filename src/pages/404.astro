@@ -1,0 +1,31 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const seo = {
+	title: '404',
+	description: 'Página no encontrada',
+	type: 'website'
+};
+---
+
+<Layout seo={seo}>
+	<main class="min-h-screen bg-gray-50 flex items-center justify-center px-4 py-16">
+		<section class="w-full max-w-xl bg-white rounded-2xl shadow-lg border border-gray-100 p-8 text-center">
+			<div class="flex items-center justify-center mb-6">
+				<img src="/logo.svg" alt="OMAR YT PLAY" class="w-8 h-8" />
+			</div>
+
+			<h1 class="text-5xl font-black text-gray-900 font-condensed tracking-tight mb-3">404</h1>
+			<p class="text-gray-600 font-light mb-8">
+				No encontramos esta página. Puede que el enlace esté mal o que el contenido se haya movido.
+			</p>
+
+			<a
+				href="/"
+				class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-gaming-green-primary text-black font-bold hover:bg-gaming-green-secondary transition-colors"
+			>
+				Volver a Home
+			</a>
+		</section>
+	</main>
+</Layout>

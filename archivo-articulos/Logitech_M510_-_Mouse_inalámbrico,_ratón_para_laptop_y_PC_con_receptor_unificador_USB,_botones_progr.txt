@@ -1,0 +1,96 @@
+Logitech M510 - Mouse inalámbrico, ratón para laptop y PC con receptor unificador USB, botones programables - Grafito
+
+ASIN: B087Z5WDJ2
+
+US$35.99
+
+4.6 de 5
+(34,848)
+
+Logitech
+
+
+
+Electrónica > Computadoras y Accesorios > Accesorios para Computadora > Teclados, Mouse y Periféricos > Mouse
+
+2 años de duración de la batería prácticamente elimina la necesidad de reemplazar las pilas. El interruptor de encendido/apagado ayuda a ahorrar energía y el modo de suspensión inteligente ayuda a prolongar la vida útil de la batería. Un mouse inalámbrico para portátil y PC; compatible con Windows, Chrome y Linux
+El pequeño receptor Logitech USB Unifying permanece en tu portátil. No hay necesidad de desenchufarlo cuando te mueves, por lo que hay menos preocupación de que se pierda. Agregue fácilmente un mouse o teclado inalámbrico de computadora compatible al mismo receptor inalámbrico
+El ratón inalámbrico para laptop Logitech M510 de grafito viene con una luz indicadora de batería en la parte superior para eliminar sorpresas
+Su mano puede relajarse con comodidad hora tras hora con este mouse inalámbrico de diseño ergonómico para PC. Su forma contorneada con agarres de goma suave, lados ligeramente curvados y área amplia de la palma le brindan el apoyo que necesita para un control sin esfuerzo durante todo el día
+Obtenga el control para hacer más, más rápido. Este ratón inalámbrico Logitech cuenta con tres botones estándar más botones programables Adelante/Atrás para cambiar de aplicaciones, ir a pantalla completa y más. El desplazamiento de lado a lado y el zoom te permiten desplazarte horizontal y verticalmente
+
+El ratón inalámbrico Logitech® M510 de tamaño completo le brinda más control, para que pueda hacer más con su mouse. La forma contorneada con agarres de goma suave te da el apoyo que necesitas para comodidad durante todo el día. Puede hacer más rápido: tres botones estándar, botones Atrás/Adelante, y desplazamiento de lado a lado más zoom* hacen que sea muy fácil, especialmente para diestros. Dos años de duración de la batería prácticamente eliminan la necesidad de cambiar las baterías**, mientras que el pequeño receptor Logitech® Unifying permanece en su computadora portátil, por lo que es menos probable que lo pierda. Y el seguimiento láser significa que disfrutarás de un control suave y sensible del cursor en casi cualquier superficie. *** * Requiere el software Logitech® SetPoint™ (Windows®) o el software Logitech® Control Center (Mac OS® X) ** La duración de la batería puede variar en función de las condiciones del usuario y de la computación. *** El sensor láser no funciona en vidrio o espejos.
+
+ASIN: B087Z5WDJ2
+Baterías/pilas incluidas: Sí
+Cantidad de botones: 3
+Características del producto: Diseño ergonómico, Inalámbrico
+Clasificación en los más vendidos de Amazon: nº6 en Mouse
+Color: Grafito
+Contenido de la caja: Receptor Logitech Unificing, 2 pilas AA
+Descripción de la garantía: Garantía limitada de hardware de 1 año
+Detección Movimiento: Óptica
+Dimensiones del artículo L x A: 4,4"l. x 2,5"an. pulgadas
+Dispositivos compatibles: macOS y Windows
+Duración de la disponibilidad de piezas de recambio en la UE: 2 Años
+Duración media de la batería/pila: 2 años
+Fabricante: Logitech
+Fuente de energía: A Batería
+Marca: Logitech
+Material externo: Grafito, goma
+Nombre Modelo: M510 Comfort Plus
+Nombre Tipo Artículo: Ratón inalámbrico
+Nombre de estilo: Tamaño completo
+Número Pilas: 2 AA necesaria(s), incluida(s)
+Número de modelo: 910-006030
+Número de pieza del fabricante: 910-006030
+Opinión media de los clientes: 4.6               4.6 de 5 estrellas         
+
+                         (34,848)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.6 de 5 estrellas
+Orientación de la manecilla: Derecha
+Patrón: Ratón
+Plataforma de hardware: Linux, Mac, PC
+Rango: 32.8 ft
+Sensibilidad máxima del ratón: 1000 Puntos por pulgada
+Sistema operativo: Windows 10, 11 o posterior, Linux, Chrome OS
+Tecnología de conexión: USB
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+UPC: 097855161994
+Usos recomendados para producto: Laptop, Ordenador personal
+Versión mínima requerida del sistema operativo: Windows 10
+¿Se necesitan baterías?: Sí
+
+https://www.amazon.com/-/es/Logitech-M510-inal%C3%A1mbrico-unificador-programables/dp/B087Z5WDJ2/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_3/130-6699452-6430747?pd_rd_w=hdTAZ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HZ0KCEP4WVTWBKF46GRH&pd_rd_wg=64vik&pd_rd_r=4c23c63b-9cd4-4cc7-8ab8-01ba3beca46e&pd_rd_i=B087Z5WDJ2&psc=1
+
+https://m.media-amazon.com/images/I/61xgpXecLML._AC_SX425_.jpg
+
+11/5/2026, 12:19:23 a.m.

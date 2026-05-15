@@ -1,0 +1,142 @@
+---
+title: "Cómo activar audio HDMI en Sceptre C275W-1920RN en Windows"
+description: "Solución paso a paso para activar el sonido por HDMI en el monitor Sceptre C275W-1920RN. Aprende a configurar el OSD, cambiar la salida de audio en Windows y usar PCM correctamente."
+pubDate: 2026-05-07
+category: "Tutoriales"
+tags: ["monitor Sceptre C275W-1920RN"]
+heroImage: "/imagen-articulos/sceptre-c275w-1920rn-sin-sonido-hdmi.jpg"
+author: "OMAR YT PLAY"
+productType: "Monitor Sceptre"
+---
+
+Conectar el monitor por HDMI y ver imagen perfecta pero no escuchar absolutamente nada es una experiencia frustrante que comparten muchos usuarios del Sceptre C275W-1920RN. La buena noticia es que, en la gran mayoría de los casos, **los altavoces del monitor no están dañados**. El problema suele estar en uno de tres lugares: el menú OSD del propio monitor, la configuración de sonido de Windows o el formato de audio que el sistema está enviando por el cable HDMI.
+
+Este artículo explica exactamente qué revisar en cada punto y en qué orden hacerlo para que el audio llegue al monitor y se reproduzca sin complicaciones.
+
+---
+
+## El OSD del monitor: el paso que la mayoría olvida
+
+Antes de tocar nada en Windows o en la tarjeta gráfica, conviene empezar por el propio monitor. El Sceptre C275W-1920RN tiene controles de audio integrados en su menú OSD (On-Screen Display), y es muy habitual que el volumen esté en cero o que el monitor esté silenciado sin que el usuario lo sepa.
+
+### Cómo revisar y ajustar el volumen desde el OSD
+
+1. Presionar el botón de menú en la parte trasera o inferior del monitor (según la posición del modelo).
+2. Navegar hasta la sección **Audio** o **Sound** dentro del OSD.
+3. Buscar la opción **Volume** y subirla a un valor intermedio, como 50 o 60.
+4. Verificar que la opción **Mute** esté desactivada. Si aparece como **On**, cambiarla a **Off**.
+
+Muchos usuarios pasan por alto este paso porque asumen que el volumen del monitor se controla exclusivamente desde Windows. No es así. **El OSD tiene su propio control de volumen y su propio interruptor de silencio**, independientes del sistema operativo.
+
+### ¿Qué pasa si el OSD no muestra opciones de audio?
+
+En algunos casos, la sección de audio del OSD puede aparecer grisada. Esto suele ocurrir cuando el monitor no está recibiendo una señal de audio a través del puerto HDMI seleccionado. Si el monitor tiene varios puertos HDMI, conviene asegurarse de que el cable esté conectado al puerto correcto y que la fuente seleccionada en el OSD coincida con ese puerto.
+
+---
+
+## Windows: configurar HDMI como dispositivo de salida de audio
+
+Una vez confirmado que el volumen del monitor está subido y el mute está desactivado, el siguiente paso es revisar la configuración de sonido de Windows. El sistema operativo no siempre selecciona automáticamente el monitor como salida de audio cuando se conecta por HDMI.
+
+### Establecer el monitor como dispositivo de reproducción predeterminado
+
+1. Hacer clic derecho sobre el ícono de sonido en la barra de tareas (esquina inferior derecha).
+2. Seleccionar **Configuración de sonido** o **Abrir configuración de sonido** (dependiendo de la versión de Windows).
+3. En la sección **Salida**, buscar el nombre del monitor. Debería aparecer algo como **Sceptre** o **C275W** o incluso un nombre genérico como **Audio de alta definición**.
+4. Seleccionarlo como dispositivo de salida.
+
+Si el monitor no aparece en la lista, hay otra forma de acceder:
+
+- Ir a **Panel de control** → **Sonido** → pestaña **Reproducción**.
+- Buscar el dispositivo HDMI en la lista. Si está desactivado, hacer clic derecho sobre él y seleccionar **Habilitar**.
+- Luego hacer clic derecho de nuevo y elegir **Establecer como dispositivo predeterminado**.
+
+### Ajustar el volumen desde el mezclador de volumen
+
+A veces el monitor está seleccionado correctamente como salida, pero el volumen de la aplicación específica (navegador, reproductor de video, juego) está bajo o silenciado. Para verificarlo:
+
+1. Hacer clic derecho en el ícono de sonido de la barra de tareas.
+2. Seleccionar **Abrir mezclador de volumen**.
+3. Revisar que la barra de volumen de la aplicación que se está usando no esté en cero ni muteada.
+
+---
+
+## Formato de audio: usar PCM cuando el monitor lo requiere
+
+Este es un punto técnico pero importante. El Sceptre C275W-1920RN, como la mayoría de los monitores con altavoces integrados, **reproduce audio en formato PCM** (modulación por codificación de pulsos). Si Windows o la tarjeta gráfica están enviando el audio en un formato diferente, como **DTS** o **Dolby Digital**, el monitor simplemente no producirá sonido, aunque todo lo demás esté bien configurado.
+
+### Cómo cambiar el formato de audio a PCM
+
+1. Ir a **Panel de control** → **Sonido** → pestaña **Reproducción**.
+2. Seleccionar el dispositivo HDMI (el monitor) y hacer clic en **Propiedades**.
+3. Entrar a la pestaña **Avanzado**.
+4. En el menú desplegable de **Formato predeterminado**, seleccionar una opción que incluya **PCM**. Lo más seguro es elegir **2 canales, 16 bit, 48000 Hz (Calidad de DVD)** o **24 bit, 48000 Hz**.
+5. Hacer clic en **Aceptar** y probar el sonido.
+
+No es recomendable seleccionar frecuencias muy altas (como 192000 Hz) ni formatos envolventes de 5.1 o 7.1 canales, ya que los altavoces integrados del monitor son estéreos y no pueden procesarlos.
+
+### Configuración en el panel de la tarjeta gráfica
+
+Algunas tarjetas gráficas, especialmente las de NVIDIA y AMD, tienen su propio panel de control con opciones de audio. Si después de configurar Windows el sonido sigue sin funcionar, conviene revisar:
+
+- **Panel de NVIDIA** → Sección **Audio** → Asegurarse de que la salida HDMI esté seleccionada y que el formato sea PCM.
+- **AMD Radeon Software** → Sección de **Audio** → Verificar que la salida esté habilitada.
+
+---
+
+## Pruebas rápidas para aislar el problema
+
+Si después de revisar OSD, Windows y formato de audio el sonido no funciona, conviene hacer pruebas para determinar si el problema está en el monitor o en la fuente de señal.
+
+### Probar con otra fuente (laptop, consola, otro PC)
+
+Conectar una laptop o una consola de videojuegos al mismo puerto HDMI del monitor. Si el sonido funciona con la otra fuente, el problema está en la configuración de audio del primer equipo. Si tampoco suena con la segunda fuente, el problema es del monitor o del cable.
+
+### Probar con otro cable HDMI
+
+No todos los cables HDMI transmiten audio de la misma forma, especialmente si son muy antiguos o de baja calidad. Un cable defectuoso puede transmitir video sin problemas pero fallar en la señal de audio. Probar con un cable HDMI 1.4 o superior, preferiblemente uno nuevo o de confianza.
+
+### Usar la salida de audio 3.5mm del monitor
+
+El Sceptre C275W-1920RN tiene una **salida de auriculares de 3.5mm** en la parte trasera. Si los altavoces integrados no funcionan pero la imagen está bien, conectar unos auriculares o parlantes externos a esa salida puede servir como solución temporal o definitiva. El audio debería llegar a esa toma siempre que la configuración de Windows esté correcta.
+
+---
+
+## Solución de problemas comunes
+
+### "El monitor aparece en Windows pero no suena"
+
+Confirmar que el volumen del OSD no esté en cero. Luego verificar que el formato de audio sea PCM. Si ambos están bien, desinstalar y reinstalar el controlador de audio HDMI desde el **Administrador de dispositivos** → **Controladores de audio, video y juego**.
+
+### "El sonido se corta intermitentemente"
+
+Esto puede deberse a un cable HDMI suelto o de baja calidad. También puede ocurrir si el puerto HDMI del monitor o de la tarjeta gráfica tiene suciedad o daño físico. Verificar que el cable esté bien conectado en ambos extremos.
+
+### "Solo funciona si reinicio el PC"
+
+Este comportamiento sugiere que Windows no está guardando correctamente la configuración de salida de audio predeterminada. Una solución es desactivar todos los demás dispositivos de reproducción que no se usen (como los altavoces internos de la placa base) para que el sistema solo tenga una opción disponible.
+
+---
+
+## Conclusión
+
+El sonido por HDMI en el Sceptre C275W-1920RN funciona sin necesidad de controladores adicionales ni configuraciones complejas, siempre que se cumplan tres condiciones: **el volumen del OSD esté subido y sin mute, Windows tenga el monitor seleccionado como salida de audio predeterminada, y el formato enviado sea PCM**. Revisar estos tres puntos en orden es la forma más rápida de resolver el problema. Si ninguna de estas soluciones funciona, el siguiente paso es probar con otro cable o con otra fuente para descartar fallos de hardware.
+
+---
+
+## Preguntas frecuentes
+
+**¿El Sceptre C275W-1920RN tiene altavoces integrados?**
+Sí, este monitor cuenta con altavoces integrados. Su calidad es básica, adecuada para uso cotidiano como videos, navegación y videojuegos casuales. No reemplazan un sistema de parlantes dedicado, pero cumplen su función.
+
+**¿Necesito instalar algún controlador para que el audio por HDMI funcione?**
+No. El audio por HDMI se maneja a través del controlador de la tarjeta gráfica. Si la imagen se ve correctamente, el controlador ya está instalado. Solo hay que configurar la salida de audio en Windows.
+
+**¿Puedo usar auriculares conectados al monitor?**
+Sí. El monitor tiene una salida de auriculares de 3.5mm. Si el audio está llegando correctamente por HDMI, los auriculares conectados a esa toma deberían funcionar sin problemas adicionales.
+
+**¿Qué pasa si mi tarjeta gráfica no tiene HDMI?**
+Si la conexión se hace por DisplayPort o DVI con adaptador, el audio puede no llegar al monitor porque no todos los adaptadores transmiten señal de audio. Se recomienda usar un cable HDMI directo para garantizar el paso de audio.
+
+**¿Por qué el sonido suena muy bajo incluso con el volumen al máximo?**
+Los altavoces integrados de este monitor tienen una potencia limitada. Si el volumen está al máximo tanto en el OSD como en Windows y sigue siendo insuficiente, la mejor opción es usar parlantes externos conectados a la salida de 3.5mm del monitor o directamente al equipo.

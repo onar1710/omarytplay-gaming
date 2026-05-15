@@ -1,0 +1,132 @@
+---
+title: "Por qué no funciona el micrófono de los EKSA E900 Pro"
+description: "Diagnostica y soluciona el problema del micrófono de los auriculares EKSA E900 Pro en Windows, Discord, juegos y llamadas. Pasos desde verificaciones físicas hasta configuración avanzada."
+pubDate: 2026-05-10
+category: "Tutoriales"
+tags: ["auriculares EKSA E900 Pro"]
+heroImage: "/imagen-articulos/auriculares-eksa-e900-pro-microfono-no-funciona.jpg"
+author: "OMAR YT PLAY"
+productType: "Auriculares Gamer"
+---
+
+Conectar los auriculares EKSA E900 Pro, abrir Discord o un juego multiplayer y descubrir que nadie escucha la voz es una situación frustrante que afecta a muchos usuarios. El problema puede tener múltiples causas, desde un simple botón de mute activado hasta una configuración incorrecta de Windows o la aplicación que se está utilizando. La buena noticia es que la mayoría de estas fallas tienen solución rápida sin necesidad de reemplazar el equipo.
+
+Los EKSA E900 Pro incluyen un micrófono desmontable con conexión USB y jack de 3.5 mm, lo que permite usarlos en PC, consolas y dispositivos móviles. Sin embargo, esta versatilidad también introduce variables que pueden causar confusión. A continuación se presenta un diagnóstico completo para identificar la causa exacta del problema y recuperar la funcionalidad del micrófono.
+
+## Verificaciones físicas antes de configurar nada
+
+Antes de ajustar software o configuraciones de Windows, es necesario descartar problemas de hardware. Muchos usuarios pasan minutos buscando en ajustes cuando la solución es simplemente revisar la conexión física del micrófono.
+
+### Revisar el botón de mute en el cable de control
+
+Los auriculares EKSA E900 Pro cuentan con un control en línea que incluye un **botón de mute para el micrófono**. Si está activado, ningún ajuste de software hará que funcione. Este botón suele ser un interruptor deslizante o un botón en el módulo de control ubicado en el cable. Verificar que esté en posición desactivada es el primer paso obligatorio antes de cualquier otra revisión.
+
+### Confirmar que el micrófono desmontable está bien conectado
+
+El micrófono de los EKSA E900 Pro es removible. Si no está insertado completamente en su puerto, no captará audio. Se debe retirar y volver a conectar, asegurando que encaje firmemente hasta escuchar un clic o sentir resistencia. Un micrófono parcialmente conectado puede generar ruido intermitente o no funcionar en absoluto.
+
+### Probar en otro puerto USB o jack 3.5 mm
+
+Si los auriculares están conectados por USB, el puerto puede estar dañado o no entregar suficiente energía. Probar con otro puerto USB, preferiblemente trasero en caso de ser un escritorio, ayuda a descartar esta causa. Si se usa el adaptador de 3.5 mm, el jack del equipo puede tener contacto defectuoso. Cambiar de puerto es una verificación sencilla que elimina dudas.
+
+## Configuración de Windows para reconocer el micrófono
+
+Cuando el hardware está correctamente conectado pero el micrófono sigue sin funcionar, el problema suele estar en la configuración de Windows. El sistema operativo puede estar usando otro dispositivo de entrada o tener el permiso del micrófono desactivado.
+
+### Elegir el headset como dispositivo de entrada predeterminado
+
+Windows permite seleccionar múltiples dispositivos de audio. Si hay más de un micrófono conectado (webcam, otro headset, micrófono integrado), el sistema puede estar priorizando uno diferente a los EKSA E900 Pro. Para corregirlo, se accede a **Configuración > Sistema > Sonido > Dispositivo de entrada** y se selecciona explícitamente el micrófono del headset EKSA.
+
+Alternativamente, desde el **Panel de control de sonido**, en la pestaña **Grabación**, se identifica el dispositivo correcto y se establece como predeterminado con clic derecho > **Establecer como predeterminado**.
+
+### Activar el permiso de micrófono en Windows
+
+En versiones recientes de Windows, el acceso al micrófono puede estar bloqueado por configuración de privacidad. Para verificarlo:
+
+1. Abrir **Configuración > Privacidad > Micrófono**.
+2. Comprobar que la opción **"Permitir que las aplicaciones accedan al micrófono"** esté activada.
+3. Revisar que las aplicaciones específicas (Discord, juego, navegador) tengan permiso individual para usar el micrófono.
+
+Si esta función está desactivada, ninguna aplicación podrá captar audio aunque el hardware funcione correctamente.
+
+### Verificar el nivel de entrada y desactivar mejoras
+
+En las propiedades del micrófono dentro del panel de sonido, se debe comprobar que el **nivel de entrada** no esté en cero o demasiado bajo. Un nivel recomendado se encuentra entre 70 y 100. También conviene desactivar las **mejoras de audio** o **efectos de sonido** que puedan interferir con la captación. Algunos controladores de audio incluyen cancelación de ruido agresiva que puede silenciar la voz.
+
+### Actualizar o reinstalar el controlador de audio
+
+Un controlador desactualizado o corrupto puede impedir que el micrófono funcione. En el **Administrador de dispositivos**, se busca el controlador de audio, se hace clic derecho y se selecciona **"Actualizar controlador"**. Si el problema persiste, se puede desinstalar el controlador y reiniciar el equipo para que Windows lo detecte e instale nuevamente.
+
+## Configuración del micrófono en Discord
+
+Discord es una de las aplicaciones donde más se reportan problemas con el micrófono de los EKSA E900 Pro. Esto ocurre porque Discord tiene su propia configuración de entrada, independiente de Windows.
+
+### Seleccionar el dispositivo de entrada dentro de Discord
+
+En Discord, acceder a **Ajustes de usuario > Voz y video**. En el menú desplegable de **Dispositivo de entrada**, se debe seleccionar explícitamente el micrófono de los EKSA E900 Pro en lugar de la opción "Predeterminado". La opción predeterminada puede no coincidir con lo que Windows tiene configurado.
+
+### Desactivar la sensibilidad automática
+
+Discord activa por defecto la **detección automática de sensibilidad**, lo que puede causar que no capte la voz si el micrófono tiene menor sensibilidad. Se recomienda desactivar esta opción y ajustar manualmente la barra de sensibilidad hasta que el indicador se ilumine al hablar.
+
+### Probar el micrófono en la configuración de Discord
+
+La misma sección de **Voz y video** incluye un botón de **"Prueba de micrófono"**. Al activarlo, el usuario puede verificar en tiempo real si Discord está captando audio. Si la prueba funciona pero en los canales de voz no se escucha, el problema puede estar en la configuración del servidor o en la conexión.
+
+## Configuración en juegos y otras aplicaciones
+
+Cada juego y aplicación tiene sus propios ajustes de audio. Incluso con Windows y Discord configurados correctamente, un juego puede estar usando un dispositivo de entrada diferente.
+
+### Revisar la configuración de audio dentro del juego
+
+En los ajustes de audio del juego, se debe buscar la sección de **dispositivo de entrada** o **micrófono** y seleccionar los EKSA E900 Pro. Juegos como Fortnite, Valorant, Call of Duty o Apex Legends permiten elegir explícitamente qué micrófono usar. Si aparece "Predeterminado" y este no coincide con el headset, la voz no se transmitirá.
+
+### Verificar que el chat de voz esté activado
+
+Algunos juegos tienen el **chat de voz desactivado por defecto** o requieren una tecla de activación. Revisar que el chat esté habilitado y que la tecla de transmisión esté correctamente asignada es un paso que muchos usuarios omiten.
+
+## Diferencias entre conexión USB y 3.5 mm
+
+Los EKSA E900 Pro funcionan de manera ligeramente distinta según el tipo de conexión. Esto puede explicar por qué el micrófono funciona en un dispositivo pero no en otro.
+
+### Conexión USB: el dongle procesa el audio
+
+Al conectar por USB, el controlador interno del headset maneja tanto la entrada como la salida de audio. Esto ofrece compatibilidad directa con PC y consolas, pero requiere que Windows reconozca el dispositivo USB como controlador de audio. Si el dongle USB no se detecta, probar otro puerto o reiniciar el equipo suele resolver el inconveniente.
+
+### Conexión 3.5 mm: depende del jack del dispositivo
+
+Al usar el cable de 3.5 mm, el micrófono depende del jack del dispositivo. En laptops con un solo combo jack (entrada y salida en un solo puerto), el headset debe ser compatible con estándar CTIA. Si el jack está diseñado para OMTP, el micrófono no funcionará sin un adaptador. En PCs de escritorio con jacks separados para audio y micrófono, se debe usar el cable conector adecuado o un divisor.
+
+### Probar ambos modos de conexión
+
+Si el micrófono no funciona por USB, probar con el cable de 3.5 mm en un teléfono móvil o en otro equipo puede confirmar si el problema es del headset o del puerto USB. Del mismo modo, si falla por 3.5 mm, probar por USB en una computadora descarta problemas del jack.
+
+## Prueba definitiva: usar el headset en otro equipo
+
+Cuando ninguna de las soluciones anteriores funciona, el paso final es conectar los auriculares EKSA E900 Pro en **otra computadora, consola o teléfono móvil**. Si el micrófono funciona en otro dispositivo, el problema está en la configuración o hardware del equipo original. Si tampoco funciona en otro equipo, es probable que exista un daño físico en el micrófono o en el cable, lo que requeriría contactar al soporte de EKSA para una garantía o reemplazo.
+
+## Conclusión
+
+El micrófono de los auriculares EKSA E900 Pro puede dejar de funcionar por múltiples razones, desde un mute accidental hasta una configuración incorrecta de Windows o Discord. El diagnóstico más efectivo comienza siempre por lo físico: revisar el botón de mute, la conexión del micrófono desmontable y el puerto utilizado. Posteriormente, la configuración del sistema operativo y de las aplicaciones determina si el audio se transmite correctamente. Siguiendo un orden lógico de verificación, la mayoría de los usuarios pueden resolver el problema en pocos minutos sin necesidad de asistencia técnica externa.
+
+## Preguntas frecuentes
+
+### ¿Los EKSA E900 Pro necesitan software o drivers para que el micrófono funcione?
+
+No. Los auriculares funcionan como dispositivo plug-and-play tanto en Windows como en consolas. Sin embargo, si Windows no los reconoce correctamente, actualizar el controlador de audio genérico del sistema puede resolver el problema.
+
+### ¿Por qué el micrófono funciona en Windows pero no en Discord?
+
+Discord tiene su propia configuración de entrada. Si el dispositivo de entrada dentro de Discord está en "Predeterminado" y este apunta a otro micrófono, el de los EKSA E900 Pro no se usará. Se debe seleccionar explícitamente el headset en los ajustes de voz de Discord.
+
+### ¿El micrófono desmontable de los EKSA E900 Pro es compatible con consolas?
+
+Sí. Al conectar los auriculares por cable de 3.5 mm al controlador de PlayStation o Xbox, el micrófono funciona. Por USB, la compatibilidad depende de la consola: PlayStation lo reconoce directamente, mientras que Xbox puede requerir conexión por jack.
+
+### ¿Puede ser que el cable esté dañado y por eso no funciona el micrófono?
+
+Sí. Un cable con daño interno puede transmitir audio pero no captar la voz del micrófono, o viceversa. Si el headset funciona como auriculares pero el micrófono no capta audio en ningún equipo, el cable o el propio micrófono pueden estar defectuosos.
+
+### ¿Qué hago si el micrófono solo funciona por USB pero no por 3.5 mm?
+
+Esto indica que el dongle USB procesa correctamente el audio, pero el jack del dispositivo al que se conecta por 3.5 mm puede ser incompatible con el estándar del headset. Usar un adaptador de separación CTIA/OMTP o probar en otro dispositivo con jack combo suele resolverlo.

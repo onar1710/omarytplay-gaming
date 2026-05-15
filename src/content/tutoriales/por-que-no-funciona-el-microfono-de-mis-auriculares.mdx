@@ -1,0 +1,117 @@
+---
+title: "Por qué no funciona el micrófono de auriculares BERIBES Bluetooth"
+description: "Soluciona el problema del micrófono de tus auriculares BERIBES. Aprende a seleccionar la entrada correcta, cambiar perfiles Bluetooth y configurar permisos en Windows, móvil y apps de llamadas."
+pubDate: 2026-05-11
+category: "Soluciones"
+tags: ["Auriculares BERIBES"]
+heroImage: "/imagen-articulos/microfono-auriculares-beribes-no-funciona.jpg"
+author: "OMAR YT PLAY"
+productType: "Auriculares BERIBES"
+---
+
+Conectar los auriculares BERIBES vía Bluetooth suele ser inmediato: el audio llega con claridad y todo parece funcionar correctamente hasta el momento de abrir una llamada, entrar a una reunión de Zoom o iniciar una partida en Discord. De repente, los demás no escuchan nada aunque el sonido de los juegos o música sigue funcionando perfectamente. Esta situación genera frustración porque da la impresión de que el micrófono integrado está defectuoso, cuando en realidad el problema suele residir en la configuración del sistema operativo o en la forma en que los auriculares gestionan sus perfiles de conexión.
+
+Los auriculares Bluetooth utilizan dos modos de comunicación distintos que no funcionan simultáneamente de forma óptima. Por un lado existe el perfil **A2DP** (Advanced Audio Distribution Profile), diseñado para transmitir audio estéreo de alta calidad hacia los auriculares; por otro, el perfil **HFP** (Hands-Free Profile) o **HSP** (Headset Profile), que permite utilizar el micrófono pero reduce drásticamente la calidad del audio entrante. Cuando Windows o el móvil no cambian correctamente entre estos perfiles, o cuando la aplicación selecciona automáticamente el micrófono del portátil en lugar del de los auriculares, surge el silencio en las llamadas a pesar de que la música sigue sonando.
+
+## Diagnóstico rápido del problema
+
+Antes de probar soluciones complejas, conviene identificar el síntoma específico. La siguiente tabla resume las causas más frecuentes cuando el micrófono de los BERIBES no responde:
+
+| Síntoma | Causa probable | Solución inicial |
+|---------|----------------|------------------|
+| **Escucho música, pero no me escuchan** en llamadas | Micrófono incorrecto seleccionado en la app o sistema | Elegir explícitamente los BERIBES como dispositivo de entrada |
+| **El PC usa el micrófono integrado** del portátil | Entrada predeterminada de Windows mal configurada | Cambiar entrada predeterminada en configuración de sonido |
+| **El audio baja de calidad** al activar el micrófono | Perfil manos libres (HFP) activado automáticamente | Entender que es normal; verificar que no haya interferencias |
+| **Funciona en el móvil, pero no en PC** | Configuración específica de Windows o drivers Bluetooth | Revisar permisos de micrófono y perfiles de audio |
+| **No aparece el micrófono** en la lista de dispositivos | Emparejamiento incompleto o cache de Bluetooth corrupto | Olvidar dispositivo y volver a emparejar desde cero |
+| **Se escucha con mucho eco o cortado** | Interferencias o codec Bluetooth inestable | Alejar otros dispositivos inalámbricos y reiniciar la conexión |
+
+## Cómo seleccionar el micrófono correcto en Windows
+
+El error más común ocurre cuando Windows mantiene como entrada predeterminada el micrófono integrado del portátil o una webcam, ignorando completamente los auriculares BERIBES. Para corregirlo:
+
+**Configuración de sonido de Windows:**
+Accede a Configuración > Sistema > Sonido. En la sección "Entrada", despliega el menú y selecciona explícitamente los auriculares BERIBES (aparecerán con un nombre similar a "BERIBES Hands-Free AG Audio" o "Micrófono BERIBES"). Es fundamental distinguir entre el dispositivo de "Estéreo" (solo salida de audio) y el de "Manos libres" (entrada y salida).
+
+**Panel de control de sonido clásico:**
+Para un control más preciso, escribe "Panel de control de sonido" en el buscador de Windows. En la pestaña "Grabación", localiza el icono de los BERIBES. Si aparece atenuado, haz clic derecho y selecciona "Mostrar dispositivos desactivados". Una vez visible, establece los auriculares como "Predeterminado" y verifica que las barras verdes se activen al hablar.
+
+**Configuración específica por aplicación:**
+Muchas aplicaciones como Discord, Zoom, Microsoft Teams o Skype permiten seleccionar dispositivos de entrada independientemente de la configuración de Windows. Dentro de cada programa, busca la configuración de audio y elige manualmente el micrófono de los BERIBES. Si la app está configurada en "Predeterminado del sistema", pero Windows tiene mal asignada la entrada, el micrófono seguirá sin funcionar aunque el sistema operativo muestre todo correctamente.
+
+## Revisión de permisos de privacidad
+
+Windows 10 y 11 incluyen protecciones de privacidad que bloquean el acceso de aplicaciones al micrófono. Si los auriculares BERIBES funcionan en la configuración de sonido pero no en llamadas específicas, el problema reside en los permisos.
+
+Dirígete a Configuración > Privacidad y seguridad > Micrófono. Activa la opción "Permitir que las aplicaciones accedan al micrófono". Asegúrate también de que la app específica que estás utilizando (por ejemplo, Zoom o WhatsApp Desktop) aparezca en la lista de aplicaciones permitidas y tenga el interruptor activado. Sin este permiso, el sistema bloquea cualquier intento de captura de audio independientemente del dispositivo seleccionado.
+
+## El cambio de perfil Bluetooth: estéreo versus manos libres
+
+Este punto resulta crucial para entender por qué el micrófono de los BERIBES puede funcionar en el móvil pero presentar problemas en PC, o por qué la calidad del audio decae al iniciar una llamada.
+
+Cuando conectas los auriculares, Windows crea **dos dispositivos distintos**:
+1. **BERIBES Estéreo**: Utiliza el perfil A2DP para música con alta fidelidad. No incluye funcionalidad de micrófono.
+2. **BERIBES Manos libres**: Utiliza el perfil HFP/HSP. Permite usar el micrófono pero limita el audio de salida a mono y baja calidad (frecuentemente 16 kHz).
+
+Si en la configuración de sonido de Windows tienes seleccionados los BERIBES como "Estéreo" para la salida y no has configurado explícitamente la entrada "Manos libres", el micrófono simplemente no estará disponible. Algunas aplicaciones modernas gestionan este cambio automáticamente, pero otras requieren que manualmente cambies el dispositivo de salida a "Manos libres" para que el micrófono se active simultáneamente.
+
+## Soluciones específicas para dispositivos móviles
+
+En smartphones Android o iOS, el problema suele ser menos frecuente porque el sistema gestiona automáticamente el cambio de perfiles al detectar una llamada entrante o al abrir la app de cámara/voz. Sin embargo, si los BERIBES no capturan audio en el móvil:
+
+**Android:**
+Accede a Configuración > Conexiones > Bluetooth > Configuración del dispositivo (icono de engranaje junto a BERIBES). Verifica que esté activada la opción "Llamadas de audio" o "Audio de llamada". Si solo está marcada "Audio multimedia", el micrófono permanecerá inactivo durante las llamadas telefónicas.
+
+**iOS:**
+En Ajustes > Bluetooth, pulsa el icono de información junto a los BERIBES. Asegúrate de que el tipo de conexión incluye "Micrófono". Si el problema persiste, desactiva el Bluetooth, espera 10 segundos y vuelve a activarlo, o reinicia el dispositivo para refrescar la pila de protocolos Bluetooth.
+
+## Cuándo borrar y re-emparejar los auriculares
+
+Si tras configurar correctamente la entrada y los permisos el micrófono sigue sin aparecer en la lista de dispositivos, es probable que el emparejamiento inicial se haya realizado incompletamente o que exista un conflicto en la cache del adaptador Bluetooth.
+
+El procedimiento correcto implica:
+1. En Windows, acceder a Configuración > Bluetooth y otros dispositivos, seleccionar los BERIBES y elegir "Eliminar dispositivo" u "Olvidar".
+2. En los auriculares BERIBES, mantener pulsado el botón de encendido o la combinación específica del modelo (generalmente 5-10 segundos) hasta que el indicador LED parpadee en rojo y azul, indicando modo de emparejamiento.
+3. Volver a buscar dispositivos desde el PC o móvil y completar el emparejamiento sin interrumpir el proceso.
+
+Este paso resulta especialmente efectivo cuando los auriculares funcionaban anteriormente pero dejaron de hacerlo tras una actualización de Windows o cambio de dispositivo móvil.
+
+## Por qué baja la calidad del audio al usar el micrófono
+
+Muchos usuarios abandonan el uso del micrófono integrado de sus BERIBES porque notan que, al activarlo, la música o los efectos de juego pasan de sonar nítidos y estéreo a mono y "metálicos". Este comportamiento no indica un defecto, sino una limitación técnica del Bluetooth.
+
+El ancho de banda del protocolo Bluetooth estándar no permite transmitir audio estéreo de alta calidad **y** audio de micrófono bidireccional simultáneamente sin comprometer la latencia o la calidad. Por ello, al activar el perfil de manos libres para usar el micrófono, el sistema cambia automáticamente a un codec de menor calidad pero mayor estabilidad para la comunicación bidireccional.
+
+Si necesitas mantener la calidad de audio perfecta mientras hablas (por ejemplo, para streaming o grabación profesional), la solución técnica pasa por utilizar un micrófono externo independiente conectado al PC, manteniendo los BERIBES únicamente como salida de audio en modo estéreo.
+
+## Pruebas en diferentes aplicaciones
+
+Para determinar si el problema es sistémico o aislado a una aplicación específica, realiza la siguiente secuencia de pruebas:
+
+1. **Grabadora de voz de Windows**: Abre la aplicación nativa y graba un mensaje. Si se escucha correctamente, el hardware y los drivers funcionan; el problema reside en la configuración de la app específica que usabas originalmente.
+2. **Navegador web**: Accede a cualquier página de test de micrófono online (como las herramientas de prueba de Discord o Mic Tests) y verifica que el navegador tenga permiso para acceder al audio.
+3. **Otro dispositivo**: Conecta los BERIBES a un segundo móvil o portátil. Si el micrófono funciona en el segundo dispositivo, el problema está en la configuración del primer equipo, no en los auriculares.
+
+## Conclusión
+
+El micrófono de los auriculares BERIBES raramente falla por defecto de fábrica. La mayoría de los casos de "micrófono mudo" se resuelven comprendiendo que Windows gestiona los auriculares Bluetooth como dos dispositivos separados: uno para escuchar (estéreo) y otro para hablar (manos libres). Seleccionar explícitamente el dispositivo de entrada correcto, otorgar los permisos de privacidad necesarios y, en ocasiones, re-emparejar el dispositivo para limpiar configuraciones corruptas, devuelve la funcionalidad completa sin necesidad de comprar nuevos accesorios. Mantener los drivers del adaptador Bluetooth actualizados y evitar interferencias con otros dispositivos inalámbricos cercanos garantiza una experiencia estable en llamadas, reuniones y sesiones de juego.
+
+## Preguntas frecuentes
+
+**¿Por qué mis BERIBES funcionan en el móvil pero el micrófono no va en el PC?**
+El móvil gestiona automáticamente el cambio entre modo música y modo llamada. En Windows, debes seleccionar manualmente el dispositivo "Manos libres" como entrada de grabación, ya que el modo "Estéreo" no incluye funcionalidad de micrófono.
+
+**¿Es normal que se escuche peor la música cuando activo el micrófono?**
+Sí, es completamente normal. El Bluetooth no puede mantener audio estéreo de alta calidad y micrófono activo simultáneamente. Al usar el micro, el sistema cambia al perfil de manos libres (HFP), que reduce la calidad de audio a mono y menor frecuencia de muestreo.
+
+**¿Cómo sé si mi portátil tiene Bluetooth compatible con el micrófono de los auriculares?**
+Cualquier adaptador Bluetooth 4.0 o superior soporta perfiles de audio con micrófono (HFP). Si los auriculares se emparejan correctamente pero no aparece opción de micrófono, el problema suele ser de configuración de Windows, no de compatibilidad hardware.
+
+**¿Por qué Discord o Zoom no detectan el micrófono aunque Windows sí lo muestra activo?**
+Estas aplicaciones tienen sus propios selectores de dispositivo de entrada. Debes entrar en la configuración de audio de cada programa y elegir explícitamente los BERIBES. También verifica que la aplicación tenga permisos de micrófono en la configuración de privacidad de Windows.
+
+**¿Debo actualizar el firmware de los auriculares BERIBES si el micrófono falla?**
+Los auriculares BERIBES estándar no suelen contar con actualizaciones de firmware disponibles para el usuario. Si el problema es de configuración, actualizar el firmware no solucionará nada. Concéntrate en revisar perfiles Bluetooth y permisos del sistema operativo.
+
+**¿El micrófono deja de funcionar si la batería está baja?**
+Generalmente no. Cuando la batería es crítica, los auriculares suelen apagarse completamente o emitir avisos sonoros, pero no desactivan únicamente el micrófono manteniendo el audio. Sin embargo, una batería muy baja puede causar intermitencias en la conexión que afecten ambos canales.

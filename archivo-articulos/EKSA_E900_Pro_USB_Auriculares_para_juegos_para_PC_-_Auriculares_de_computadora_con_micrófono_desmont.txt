@@ -1,0 +1,91 @@
+EKSA E900 Pro USB Auriculares para juegos para PC - Auriculares de computadora con micrófono desmontable de cancelación de ruido, sonido envolvente 7.1, controlador de 50MM - Auriculares con micrófono
+
+ASIN: B07PRVS98X
+
+US$49.99
+
+4.2 de 5
+(5,473)
+
+EKSA
+
+Disponible
+
+Videojuegos > PC > Accesorios > Diademas y Audífonos
+
+【Diseño con interfaces duales extraíbles con cable】 Las interfaces de audio USB y de 3.5mm con dos cables de audio extraíbles ofrecen varias alternativas y sonidos diversos. El auricular para juegos con cable es compatible con la mayoría de dispositivos móviles, PC, PS4, PS5 y Xbox One. (Nota: el sonido envolvente 7.1 solo está disponible en PC con un cable USB)
+【Sonido Envolvente Virtual 7.1】 El sonido envolvente 7.1 crea una experiencia de juego inmersiva. Cada sonido sutil, música y efecto desde varias direcciones en el juego es más pronunciado y detallado para que puedas identificar posiciones enemigas, evitar ataques sorpresa y derrotar al enemigo fácilmente. Estás prácticamente inmerso en un mundo propio.
+【Micrófono con cancelación de ruido desmontable】: micrófono unidireccional de alta sensibilidad con cancelación de ruido que puede reducir eficazmente el ruido de fondo y captar tu voz con claridad. Auriculares para juegos EKS E900 Pro para consola PS4/PS5 también cuentan con un interruptor de silencio de micrófono de una tecla fácil de usar y ajuste de volumen para operaciones de juego fluidas. Este micrófono con cancelación de ruido proporciona una imagen de sonido específica y es ideal para chatear en juegos, Skype, trabajar y estudiar.
+Comodidad durante todo el día: la diadema ajustable está diseñada para tu comodidad de una manera que equilibra la distribución del peso y reduce la fuerza de sujeción en tu cabeza. Las orejeras de espuma viscoelástica suave también ayudan a eliminar todas las molestias que puedan estar asociadas con largas sesiones de juego. No sentirás nada usando estos auriculares 7.1 para juegos durante horas.
+【Garantía de 2 años】Los auriculares para juegos EKSA están diseñados específicamente para satisfacer a nuestros clientes. Todo lo que hacemos es garantizar que tengas una experiencia de compra memorable. Ofrecemos una garantía de 2 años y una garantía incondicional de devolución de dinero de 30 días. Si tiene alguna solicitud o sugerencia para nuestros productos, no dude en ponerse en contacto con nosotros.
+
+Marca: EKSA
+Número de modelo: E900 Pro
+Nombre Modelo: EKSA E900 Pro
+Contenido de la caja: Cable
+Descripción del rango de edad: Todo
+Descripción de la garantía: 2 Años Fabricante
+UPC: 634769647789
+Fabricante: EKSA
+Clasificación en los más vendidos de Amazon: nº656 en Videojuegos (Ver el Top 100 en Videojuegos)  nº39 en Diademas y Audífonos de PC
+ASIN: B07PRVS98X
+Opinión media de los clientes: 4.2               4.2 de 5 estrellas         
+
+                         (5,473)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.2 de 5 estrellas
+Colocación de los auriculares: Por encima de la oreja
+Factor de forma de los auriculares: Por Arriba de la Oreja
+Forma del auricular: Redondo
+Tipo de control: Control de llamadas
+Método de control: Táctil
+Unidad de medida para impedancia: 80 Ohmios
+Control de ruidos: Aislamiento Acústico
+Tipo de controlador de audio: Controlador dinámico
+Tamaño del controlador de audio: 50 Milímetros
+Material externo: Cuero, Metal, Plástico
+Usos específicos del producto: Música,Gaming
+Dispositivos compatibles: Ordenadores de sobremesa
+Característica Cable: Desmontable
+Nivel de resistencia al agua: No resistente al agua
+Características del producto: Aislamiento de ruido, Cable desmontable, Diadema ajustable, Ligero, Micrófono incluido
+Conector de audio (jack): USB+conector de 0.138 in
+Tecnología de conexión: Alámbrico
+Tecnología inalámbrica: Con cable
+Color: Con cable negro-rojo
+Temática: Videojuego
+Peso del producto: 1,05 Libras
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+
+https://www.amazon.com/dp/B07PRVS98X?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71uGQWi6DzL._AC_SX425_.jpg
+
+11/5/2026, 3:55:23 p.m.

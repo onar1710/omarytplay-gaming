@@ -1,0 +1,101 @@
+Logitech G PRO X SUPERLIGHT - Mouse inalámbrico para juegos, ultraligero, sensor HERO 25K, 25,600 DPI, 5 botones programables, batería de larga duración, compatible con PC / Mac, color negro
+
+ASIN: B087LXCTFJ
+
+US$95.73
+
+4.6 de 5
+(11,403)
+
+Logitech G
+
+Solo queda(n) 2 en stock (hay más unidades en camino).
+
+Electrónica > Computadoras y Accesorios > Accesorios para Computadora > Teclados, Mouse y Periféricos > Mouse
+
+Diseñado meticulosamente en colaboración con muchos de los mejores pros del esports a nivel mundial. Creado para ganar, representa la cúspide de nuestra búsqueda constante por el más alto nivel de rendimiento
+Ultraligero, con menos de 63 g, gracias a un rediseño hipermínimal que logra una reducción de peso de casi 25% en comparación con el mouse PRO Wireless estándar
+Con tecnología Lightspeed, el PRO X Superlight es el mouse PRO más rápido y confiable que hemos creado
+Control increíblemente preciso, veloz y consistente gracias al sensor Hero, diseñado desde cero por los ingenieros de Logitech G para ofrecer el mejor rendimiento de juego posible
+Las patas de PTFE de gran tamaño y sin aditivos brindan un deslizamiento suave para una conexión pura y fluida con el juego. Requisitos del sistema: Windows 8 o posterior, macOS 10.11 o posterior
+Disponible en negro y blanco
+Nota: en el caso del mouse inalámbrico, el receptor USB se incluye dentro o junto con el mouse
+
+Presentamos PRO X Superlight: nuestro mouse PRO más ligero y rápido de la historia. Impulsado por Lightspeed, está aquí para ayudarlo a eliminar todos los obstáculos, para que pueda concentrarse en nada más que ganar. Obtén un control increíblemente preciso, rápido y consistente con Hero Sensor. Toma primero más rápido con pies de PTFE sin aditivos que ofrecen un deslizamiento dramáticamente más suave. PRO X Superlight pesa menos de 2.22 oz sin necesidad de agujeros ridículos. Desarrollado en colaboración con un gran grupo de los mejores profesionales de los deportes electrónicos del mundo, PRO X Superlight cuenta con un diseño hipermínimo, pero está repleto de nuestras últimas tecnologías y avances. PRO X Superlight está disponible en blanco y negro.
+
+Tecnología de conexión: Inalámbrico propietario
+Características del producto: Botones programables, Inalámbrico, Ligero, Recargable
+Detección Movimiento: Óptica
+Cantidad de botones: 5
+Orientación de la manecilla: Derecha
+Dispositivos compatibles: Escritorio
+Sistema operativo: Windows 8
+Duración media de la batería/pila: 70 Horas
+Número Pilas: 1 Polímero de litio necesaria(s), incluida(s)
+Plataforma de hardware: PC
+Fuente de energía: A Batería
+Sensibilidad máxima del ratón: 25600 Puntos por pulgada
+Versión mínima requerida del sistema operativo: Windows 8
+Rango: 32.8 ft
+Función de embellecimiento: LED
+Color: Negro
+Nombre de estilo: Ratón
+Patrón: Ratón
+Temática: Gaming
+Material externo: PTFE
+Acabado: Suave
+Marca: Logitech G
+Nombre Modelo: G PRO X Superlight
+Usos recomendados para producto: Oficina, Videojuegos
+Número de modelo: 910-005878
+Contenido de la caja: Ratón inalámbrico para juegos PRO X SUPERLIGHT
+Baterías/pilas incluidas: Sí
+¿Se necesitan baterías?: Sí
+Fabricante: Logitech
+UPC: 097855158017
+Número de pieza del fabricante: 910-005878
+Descripción de la garantía: La garantía del fabricante se puede solicitar al servicio al cliente. Haga clic aquí para realizar una solicitud al servicio al cliente.
+Nombre Tipo Artículo: Ratón inalámbrico para juegos
+Clasificación en los más vendidos de Amazon: nº117 en Mouse
+ASIN: B087LXCTFJ
+Opinión media de los clientes: 4.6               4.6 de 5 estrellas         
+
+                         (11,403)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.6 de 5 estrellas
+Peso del producto: 2,2 Onzas
+Dimensiones del artículo L x A: 4,92"l. x 2,5"an. pulgadas
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+
+https://www.amazon.com/-/es/Logitech-PRO-SUPERLIGHT-inal%C3%A1mbrico-programables/dp/B087LXCTFJ/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_4/130-6699452-6430747?pd_rd_w=hdTAZ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=HZ0KCEP4WVTWBKF46GRH&pd_rd_wg=64vik&pd_rd_r=4c23c63b-9cd4-4cc7-8ab8-01ba3beca46e&pd_rd_i=B087LXCTFJ&th=1
+
+https://m.media-amazon.com/images/I/51uy8gOG-iL._AC_SX425_.jpg
+
+11/5/2026, 12:19:28 a.m.

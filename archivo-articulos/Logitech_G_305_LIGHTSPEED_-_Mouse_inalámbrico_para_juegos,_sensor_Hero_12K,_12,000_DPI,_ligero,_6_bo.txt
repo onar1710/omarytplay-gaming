@@ -1,0 +1,98 @@
+Logitech G 305 LIGHTSPEED - Mouse inalámbrico para juegos, sensor Hero 12K, 12,000 DPI, ligero, 6 botones programables, duración de batería de 250 horas, memoria integrada, PC/Mac, color negro
+
+ASIN: B07CMS5Q6P
+
+US$35.99
+
+4.6 de 5
+(38,319)
+
+Logitech G
+
+
+
+Videojuegos > PC > Accesorios > Ratones para Juegos
+
+Diseño ligero: Gracias a un diseño mecánico eficiente, el ratón para juegos Logitech G305 pesa solo 99 gramos para una alta maniobrabilidad
+LIGHTSPEED Wireless: la tecnología inalámbrica LIGHTSPEED ultrarrápida te ofrece una experiencia de juego sin retrasos. El ratón gamer G305 ofrece una capacidad de respuesta increíble con una velocidad de respuesta súper rápida de 1 ms para un rendimiento a nivel de competición
+Este mouse inalámbrico para juegos cuenta con un diseño compacto y portátil con un práctico almacenamiento integrado para el receptor inalámbrico USB incluido. Máx. Velocidad: > 400 IPS
+Sensor de juego HERO: El sensor de ratón HERO de próxima generación ofrece hasta 10 veces la eficiencia energética de otros ratones para juegos con una precisión y capacidad de respuesta excepcionales gracias a la precisión de 400 IPS y una sensibilidad de hasta 12,000 DPI
+Duración de la batería ultra larga: este mouse inalámbrico ofrece 250 horas de juego continuo con una sola batería AA para que puedas jugar al máximo rendimiento sin preocuparte por quedarte sin energía
+
+Juega avanzado sin cables ni límites. El Logitech G305 LIGHTSPEED es un mouse inalámbrico para juegos diseñado para un alto rendimiento en tus juegos de PC favoritos. Este mouse inalámbrico cuenta con el sensor óptico Logitech G HERO de próxima generación, también conocido como el sensor HERO 12k, con sensibilidad de 200 a 12,000 DPI para una precisión de nivel de competencia. La tecnología inalámbrica LIGHTSPEED te ofrece un rendimiento súper rápido de 1 milisegundo que es comparable a un mouse con cable. Con eficiencia energética, el mouse G305 se mantiene alimentado y listo para jugar hasta 250 horas con una sola batería AA incluida. Juega en cualquier lugar con este mouse inalámbrico para portátil que pesa solo 3.49 oz, lo que facilita llevarlo contigo, e incluye almacenamiento integrado para el receptor inalámbrico USB. Utilice logitech G Gaming Software para programar 6 botones programables con comandos instantáneos de múltiples acciones, ajustes de DPI y más con estos ratones para juegos. El mouse inalámbrico para juegos Logitech G305 Lightspeed es parte de la línea de productos de mouse para juegos Logitech, lo que te proporciona una experiencia de juego de alta calidad.
+
+Tecnología de conexión: USB
+Características del producto: Inalámbrico
+Detección Movimiento: Óptica
+Cantidad de botones: 6
+Orientación de la manecilla: Ambidiestra
+Dispositivos compatibles: Laptop, Ordenador de sobremesa
+Sistema operativo: Microsoft Windows
+Duración media de la batería/pila: 250 Horas
+Número Pilas: 1 AA necesaria(s), incluida(s)
+Plataforma de hardware: PC/Mac
+Fuente de energía: A Batería
+Sensibilidad máxima del ratón: 12000 Puntos por pulgada
+Versión mínima requerida del sistema operativo: Windows 10
+Rango: 3.3 ft
+Color: Negro
+Nombre de estilo: Ratón
+Patrón: Ratón
+Temática: Gaming
+Material externo: Plástico
+Marca: Logitech G
+Nombre Modelo: Ratón G305
+Usos recomendados para producto: Ratón
+Número de modelo: 910-005280
+Contenido de la caja: Guía del usuario, ratón.
+Baterías/pilas incluidas: Sí
+¿Se necesitan baterías?: Sí
+Fabricante: Logitech
+UPC: 097855137692
+Número de identificación de comercio global: 00097855137692
+Número de pieza del fabricante: 910-005280
+Descripción de la garantía: La garantía del fabricante se puede solicitar al servicio al cliente.
+Nombre Tipo Artículo: Logitech 910-005280 G305 LIGHTSPEED Mouse inalámbrico para juegos, color negro
+Clasificación en los más vendidos de Amazon: nº13 en Videojuegos (Ver el Top 100 en Videojuegos)  nº1 en Ratones para Juegos de Mac  nº1 en Ratones para Juegos de PC
+ASIN: B07CMS5Q6P
+Opinión media de los clientes: 4.6               4.6 de 5 estrellas         
+
+                         (38,319)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.6 de 5 estrellas
+Dimensiones del artículo L x A: 4,59"l. x 2,45"an. pulgadas
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Duración de la disponibilidad de piezas de recambio en la UE: 9 Meses
+
+https://www.amazon.com/-/es/Logitech-305-LIGHTSPEED-inal%C3%A1mbrico-programables/dp/B07CMS5Q6P/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1/130-6699452-6430747?pd_rd_w=KZO5x&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=ZRF91EP9XGK1BH68PCTE&pd_rd_wg=hikDU&pd_rd_r=089c36a2-8268-416f-9d18-56b984ba8105&pd_rd_i=B07CMS5Q6P&th=1
+
+https://m.media-amazon.com/images/I/51sg9BLSMTL._AC_SY300_SX300_QL70_FMwebp_.jpg
+
+10/5/2026, 11:40:01 p.m.

@@ -1,0 +1,163 @@
+---
+import Layout from '../layouts/Layout.astro';
+import HeroCarousel from '../components/HeroCarousel.astro';
+import RecentArticles from '../components/RecentArticles.astro';
+import Lanzamientos from '../components/Lanzamientos.astro';
+import TopResenas from '../components/TopResenas.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+type Card = {
+	title: string;
+	category: string;
+	image: string;
+	excerpt: string;
+	author: string;
+	date: string;
+	link: string;
+};
+
+function formatDate(value: Date | undefined): string {
+	if (!value) return '';
+	try {
+		return value.toLocaleDateString('es-ES', { year: 'numeric', month: 'short', day: '2-digit' });
+	} catch {
+		return '';
+	}
+}
+
+function pickLatestN<T extends { data: { pubDate?: Date }; slug: string }>(entries: T[], n: number): T[] {
+	if (n <= 0) return [];
+	return [...entries]
+		.sort((a, b) => {
+			const ap = a.data.pubDate ? a.data.pubDate.getTime() : 0;
+			const bp = b.data.pubDate ? b.data.pubDate.getTime() : 0;
+			return bp - ap;
+		})
+		.slice(0, n);
+}
+
+function pickFirstNotUsed<T extends { slug: string }>(entries: T[], used: Set<string>): T | undefined {
+	for (const e of entries) {
+		if (!used.has(e.slug)) return e;
+	}
+	return undefined;
+}
+
+function pickNNotUsed<T extends { slug: string }>(entries: T[], used: Set<string>, n: number): T[] {
+	const out: T[] = [];
+	for (const e of entries) {
+		if (out.length >= n) break;
+		if (used.has(e.slug)) continue;
+		out.push(e);
+		used.add(e.slug);
+	}
+	return out;
+}
+
+const resenasRaw = (await getCollection('resenas')) as Array<CollectionEntry<'resenas'> | undefined | null>;
+const tutorialesRaw = (await getCollection('tutoriales')) as Array<CollectionEntry<'tutoriales'> | undefined | null>;
+const comparativasRaw = (await getCollection('comparativas')) as Array<CollectionEntry<'comparativas'> | undefined | null>;
+const lanzamientosRaw = (await getCollection('lanzamientos')) as Array<CollectionEntry<'lanzamientos'> | undefined | null>;
+
+const resenas = resenasRaw.filter((e): e is CollectionEntry<'resenas'> => Boolean(e?.data));
+const tutoriales = tutorialesRaw.filter((e): e is CollectionEntry<'tutoriales'> => Boolean(e?.data));
+const comparativas = comparativasRaw.filter((e): e is CollectionEntry<'comparativas'> => Boolean(e?.data));
+const lanzamientosEntries = lanzamientosRaw.filter((e): e is CollectionEntry<'lanzamientos'> => Boolean(e?.data));
+
+const used = new Set<string>();
+
+const heroEntries = [
+	...pickLatestN(resenas, 2).map((e) => ({ label: 'Reseñas', base: '/resenas/', entry: e })),
+	...pickLatestN(tutoriales, 2).map((e) => ({ label: 'Tutoriales', base: '/tutoriales/', entry: e })),
+	...pickLatestN(comparativas, 2).map((e) => ({ label: 'Comparativas', base: '/comparativas/', entry: e })),
+	...pickLatestN(lanzamientosEntries, 2).map((e) => ({ label: 'Lanzamientos', base: '/lanzamientos/', entry: e }))
+];
+
+const heroItems: Array<{ title: string; category: string; image: string; link: string }> = [];
+for (const item of heroEntries) {
+	const entry = item.entry;
+	if (!entry) continue;
+	if (used.has(entry.slug)) continue;
+	used.add(entry.slug);
+	heroItems.push({
+		title: entry.data.title,
+		category: item.label,
+		image: entry.data.heroImage ?? '',
+		link: `${item.base}${entry.slug}`
+	});
+}
+
+const resenasSorted = pickLatestN(resenas, resenas.length);
+const tutorialesSorted = pickLatestN(tutoriales, tutoriales.length);
+const comparativasSorted = pickLatestN(comparativas, comparativas.length);
+
+const secondResenas = pickNNotUsed(resenasSorted, used, 2);
+const secondTutoriales = pickNNotUsed(tutorialesSorted, used, 2);
+const secondComparativas = pickNNotUsed(comparativasSorted, used, 2);
+
+const secondItems: Card[] = [
+	...secondResenas.map((e) => ({
+		title: e.data.title,
+		category: 'Reseñas',
+		image: e.data.heroImage ?? '',
+		excerpt: e.data.description ?? '',
+		author: e.data.author ?? 'OMAR YT PLAY',
+		date: formatDate(e.data.pubDate),
+		link: `/resenas/${e.slug}`
+	})),
+	...secondTutoriales.map((e) => ({
+		title: e.data.title,
+		category: 'Tutoriales',
+		image: e.data.heroImage ?? '',
+		excerpt: e.data.description ?? '',
+		author: e.data.author ?? 'OMAR YT PLAY',
+		date: formatDate(e.data.pubDate),
+		link: `/tutoriales/${e.slug}`
+	})),
+	...secondComparativas.map((e) => ({
+		title: e.data.title,
+		category: 'Comparativas',
+		image: e.data.heroImage ?? '',
+		excerpt: e.data.description ?? '',
+		author: e.data.author ?? 'OMAR YT PLAY',
+		date: formatDate(e.data.pubDate),
+		link: `/comparativas/${e.slug}`
+	}))
+];
+---
+
+<Layout>
+	<main class="metallic-white-bg">
+		<HeroCarousel items={heroItems} />
+		<RecentArticles articles={secondItems} />
+		<Lanzamientos />
+		<TopResenas />
+	</main>
+</Layout>
+
+<style>
+	.metallic-white-bg {
+		background: linear-gradient(
+			135deg,
+			#ffffff 0%,
+			#e8e8e8 25%,
+			#ffffff 50%,
+			#e8e8e8 75%,
+			#ffffff 100%
+		);
+		background-size: 400% 400%;
+		animation: metallic-shine-white 8s ease-in-out infinite;
+	}
+
+	@keyframes metallic-shine-white {
+		0% {
+			background-position: 0% 50%;
+		}
+		50% {
+			background-position: 100% 50%;
+		}
+		100% {
+			background-position: 0% 50%;
+		}
+	}
+</style>

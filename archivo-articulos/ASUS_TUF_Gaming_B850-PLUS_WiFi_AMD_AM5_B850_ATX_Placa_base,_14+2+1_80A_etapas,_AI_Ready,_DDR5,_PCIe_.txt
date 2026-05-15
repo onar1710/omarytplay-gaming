@@ -1,0 +1,92 @@
+ASUS TUF Gaming B850-PLUS WiFi AMD AM5 B850 ATX Placa base, 14+2+1 80A etapas, AI Ready, DDR5, PCIe 5.0, 3X M.2, Wi-Fi 7, LAN de 2.5 Gb, DisplayPort, HDMI™, USB 10Gbps y 20Gbps Type-C®, BIOS Flashback
+
+ASIN: B0DPLPLR88
+
+US$195.24
+
+4.4 de 5
+(316)
+
+Asus
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Tarjetas Madres
+
+Lista para PC con IA avanzada: diseñada para el futuro de la computación con inteligencia artificial, con la potencia y conectividad que exigen las aplicaciones de IA más demandantes
+Zócalo AMD AM5: compatible con el zócalo AMD AM5 para procesadores de escritorio AMD Ryzen series 9000, 8000 y 7000
+Solución de alimentación mejorada: 14+2+1 etapas de alimentación DrMOS de 80 A, PCB de 8 capas, conectores de alimentación ProCool de 8+8 pines, bobinas de aleación y condensadores duraderos para una entrega de energía estable
+Compatibilidad con M.2 de última generación: una ranura M.2 PCIe 5.0 integrada y dos ranuras M.2 PCIe 4.0, todas equipadas con disipadores de calor para M.2
+Conectividad ultrarrápida: Wi-Fi 7, ranura PCIe 5.0 x16, Ethernet Realtek de 2.5 Gb, puerto USB 20 Gbps Type-C en la parte trasera, conector USB 10 Gbps Type-C en el panel frontal y soporte para encabezado Thunderbolt (USB4)
+
+ASUS TUF GAMING B850-PLUS WIFI está equipado con características sobresalientes, incluyendo PCB de 8 capas, etapas de potencia DrMOS 14+2+1 80A, DDR5, PCIe 5.0 x16 con Q-Release, tres ranuras M.2, Wi-Fi 7, 2.5Gb Ethernet, DisplayPort, HDMI™, USB 10Gbps y 20Gbps Type-C®, BIOS FlashBack™ , Encabezado Thunderbolt™ (USB4®), Aura Sync, M.2 Q-Latch, Q-Antenna, AEMP, DTS
+
+Zócalo del procesador: Enchufe AM5
+Dispositivos compatibles: Ordenador personal
+Memoria RAM: DDR5
+Procesadores compatibles: AM5
+Tipo de circuito integrado: AMD B850
+Velocidad Reloj Memoria: 8000 MHz
+Plataforma: Windows
+Tipo de procesador: Ryzen 7
+Capacidad de almacenamiento: 192 GB
+Capacidad máxima de la memoria RAM: 192 GB
+Tipo de conector de alimentación principal: 24 pines
+Interfaz de tarjeta gráfica 1: PCI Express 4.0
+Ranuras disponibles: 4
+Puertos: 28
+Estándar del bus del sistema compatible: SATA 3
+Total de puertos SATA: 4
+Puertos USB: 17
+Puertos Ethernet: 1
+Puertos HDMI: 1
+Total de puertos PCIe: 5
+Marca: Asus
+Nombre Modelo: TUF GAMING B850-PLUS WIFI
+Número de modelo: TUF GAMING B850-PLUS WIFI
+Fabricante: ASUS
+UPC: 197105781603
+Nº de pieza del fabricante: TUF GAMING B850-PLUS WIFI
+Unidad de peso: 4,2 Libras
+Descripción de la garantía: 3 años
+Clasificación en los más vendidos de Amazon: nº11 en Tarjetas Madres para Computadoras
+ASIN: B0DPLPLR88
+Opinión media de los clientes: 4.4               4.4 de 5 estrellas         
+
+                         (316)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.4 de 5 estrellas
+Dimensiones del artículo (largo x ancho x alto): 14,1"l. x 2,8"an. x 10,8"al. pulgadas
+
+https://www.amazon.com/dp/B0DPLPLR88?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/81Feh+ggmWL._AC_SX425_.jpg
+
+11/5/2026, 3:16:03 p.m.

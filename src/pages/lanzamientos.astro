@@ -1,0 +1,36 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import CategoryLayout from '../layouts/CategoryLayout.astro';
+import CategoryGrid from '../components/CategoryGrid.astro';
+
+const heroImage = '/imagen/imagen-categorias/lanzamientos-categoria.jpg';
+
+const entries = (await getCollection('lanzamientos')) as CollectionEntry<'lanzamientos'>[];
+
+const normalizePublicImagePath = (value: unknown): string => {
+	const raw = String(value ?? '').trim();
+	if (!raw) return '';
+	if (/^https?:\/\//i.test(raw)) return raw;
+	const unified = raw.replace(/\\/g, '/');
+	if (unified.startsWith('public/')) return `/${unified.slice('public/'.length)}`;
+	if (!unified.startsWith('/')) return `/${unified}`;
+	return unified;
+};
+const articles = entries.map((entry: CollectionEntry<'lanzamientos'>) => ({
+  title: entry.data.title,
+  excerpt: entry.data.description ?? '',
+  image: normalizePublicImagePath(entry.data.heroImage),
+  slug: `/lanzamientos/${entry.slug}`,
+  category: 'Lanzamientos',
+  tags: entry.data.tags ?? []
+}));
+
+---
+
+<CategoryLayout 
+  title="Lanzamientos" 
+  description="Los últimos lanzamientos y novedades del mundo gaming. Descubre primero los nuevos productos, hardware y accesorios antes que nadie."
+  heroImage={heroImage}
+>
+	<CategoryGrid articles={articles} columns={5} />
+</CategoryLayout>

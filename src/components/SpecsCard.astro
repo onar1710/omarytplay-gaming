@@ -1,0 +1,50 @@
+---
+interface SpecItem {
+	label: string;
+	value: string;
+}
+
+interface Props {
+	title?: string;
+	items: SpecItem[];
+}
+
+const { title: _title, items } = Astro.props;
+---
+
+<section class="my-10">
+	<div class="relative flex flex-col overflow-hidden rounded-2xl border border-gaming-green-primary/60 bg-black shadow-[0_0_0_1px_rgba(57,255,20,0.25),0_18px_40px_rgba(0,0,0,0.55)]">
+		<div class="absolute inset-0 z-0 opacity-35" style="background: radial-gradient(circle at 20% 20%, rgba(57,255,20,0.55), transparent 45%), radial-gradient(circle at 80% 0%, rgba(57,255,20,0.35), transparent 50%), radial-gradient(circle at 60% 90%, rgba(57,255,20,0.25), transparent 55%);"></div>
+		<div class="absolute -inset-24 z-0 opacity-20 blur-3xl" style="background: conic-gradient(from 180deg at 50% 50%, rgba(57,255,20,0.0), rgba(57,255,20,0.35), rgba(57,255,20,0.0));"></div>
+
+		<img
+			src="/especificaciones-tecnicas.jpg"
+			alt="Especificaciones técnicas"
+			class="relative z-10 w-full h-36 sm:h-44 md:h-52 object-cover shrink-0"
+			loading="lazy"
+		/>
+
+		<div class="relative z-10 p-5 sm:p-6 specs-card">
+			<div class="rounded-xl overflow-hidden border !border-white/15 !bg-black">
+				<table class="w-full text-left !bg-black">
+					<tbody>
+						{items.map((it, idx) => (
+							<tr class={idx % 2 === 0 ? '!bg-black hover:!bg-white/5' : '!bg-white/5 hover:!bg-white/10'}>
+								<th class="w-1/2 align-top px-4 py-3 text-sm font-semibold !text-white border-b !border-white/10">
+									{it.label}
+								</th>
+								<td class="w-1/2 align-top px-4 py-3 text-sm !text-white border-b !border-white/10">
+									{it.value}
+								</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</div>
+
+			<p class="mt-4 text-xs !text-white leading-relaxed">
+				Datos basados en especificaciones del fabricante. La compatibilidad final puede variar según CPU, RAM y versiones de BIOS.
+			</p>
+		</div>
+	</div>
+</section>

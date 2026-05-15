@@ -1,0 +1,83 @@
+RAIJINTEK Ampere 1200, 80PLUS Platinum, ATX3.1, 1200W, fuente de alimentación modular completa, 7 años de garantía (0R30B00012)
+
+ASIN: B0CYTLX52X
+
+US$144.90
+
+3.9 de 5
+(8)
+
+Raijintek
+
+Solo queda(n) 6 en stock (hay más unidades en camino).
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Sistemas de Alimentación
+
+La certificación 80 PLUS Platinum garantiza
+Ventilador inteligente de arranque-parada
+Estándares Intel ATX 3.1
+Listo para PCIe Gen 5.1
+Tamaño compacto de 5.512 in (profundidad) × 3.386 in (altura) × 5.906 in (ancho)
+
+Dispositivos compatibles: Computadora de escritorio, placa base, tarjeta grafica, procesador, etc.
+Entradas analógicas rgb: ATX, PCI Express
+Vataje de salida: 1200 Vatios
+Factor de forma: ATX
+Vataje: 1200 vatios
+Método Enfriamiento: Aire
+Diseño de la unidad de alimentación: Completamente modular
+Cantidad de conectores: 2
+Número de ventiladores: 1
+Voltaje de entrada máximo: 240 Voltios (CA)
+Voltaje de entrada mínimo: 100 Voltios (CA)
+Tipo de conector bus del sistema: 20+4 pines
+Duración de la disponibilidad de piezas de recambio en la UE: 5 Años
+Nombre Modelo: AMPERE 1200W
+Marca: Raijintek
+Fabricante: RAIJINTEK
+Nº de pieza del fabricante: 0R30B00012
+Número de modelo: 0R30B00012
+Descripción de la garantía: 7 años de garantía
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Clasificación en los más vendidos de Amazon: nº2,192 en Sistemas de Alimentación de Computadoras
+ASIN: B0CYTLX52X
+Opinión media de los clientes: 3.9               3.9 de 5 estrellas         
+
+                         (8)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       3.9 de 5 estrellas
+Dimensiones Artículo: 3,94 x 1,97 x 0,5 pulgadas
+Unidad de peso: 5,51 Libras
+
+https://www.amazon.com/dp/B0CYTLX52X?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71NF2Tt9pZL._AC_SX425_.jpg
+
+11/5/2026, 12:51:44 a.m.

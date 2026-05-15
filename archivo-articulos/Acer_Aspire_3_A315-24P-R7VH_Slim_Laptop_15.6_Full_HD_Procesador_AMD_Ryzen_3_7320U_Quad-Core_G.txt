@@ -1,0 +1,133 @@
+Acer Aspire 3 A315-24P-R7VH Slim Laptop | 15.6" Full HD | Procesador AMD Ryzen 3 7320U Quad-Core | Gráficos AMD Radeon | LPDDR5 de 8 GB | SSD NVMe de 128 GB | Wi-Fi 6 | Windows 11 Home
+
+ASIN: B0BS4BP8FB
+
+US$338.95
+
+4.2 de 5
+(4,607)
+
+Acer
+
+
+
+Electrónica > Computadoras y Accesorios > Computadoras y Tablets > Laptops > Laptops Tradicionales
+
+Diseño funcional: Viaja con facilidad y luce genial con el diseño delgado y ligero del Aspire 3.
+Rendimiento listo para usar: El Aspire 3 está listo para usar con el último procesador AMD Ryzen 3 7320U con gráficos Radeon, ideal para toda la familia, con rendimiento y productividad como base.
+Visiblemente impresionante: Experimente detalles nítidos y colores nítidos en la pantalla IPS Full HD de 15,6" con relación de aspecto 16:9 y biseles estrechos.
+Especificaciones internas: Memoria integrada LPDDR5 de 8 GB; 128 GB de almacenamiento de unidad de estado sólido NVMe para almacenar tus archivos y medios
+La cámara frontal HD utiliza la tecnología TNR (Temporal Noise Reduction) de Acer para obtener imágenes de alta calidad en condiciones de poca luz. Tecnología Acer PurifiedVoice con reducción de ruido AI filtra cualquier sonido adicional para una comunicación clara en reuniones en línea.
+
+Elige el Aspire 3 listo para usar con los últimos procesadores Ryzen™ serie 7000, hechos para multitarea práctica y productividad. Con la facilidad de uso en su núcleo, esta laptop familiar está lista cuando lo esté. Esta Aspire 3 puede hacer frente a cualquier trabajo, sin importar cuán complejo sea. La creatividad se eleva a nuevas alturas con imágenes nítidas y claras que se muestran en la pantalla IPS Full HD de 15.6 pulgadas, mientras que el bisel delgado te proporciona más espacio para trabajar donde sea que te llegue la inspiración. Es la compañero perfecta para llevar contigo donde quiera que vayas. Con Windows 11 Home en modo S, experimentarás arranques rápidos, un menú de inicio familiar pero ampliado, y excelentes formas nuevas de hacer las cosas. Y con las actualizaciones automáticas habilitadas, obtendrás todas las últimas funciones y seguridad sin problemas. Trabaja, juega y comparte todo en un solo dispositivo (NX.KJBAA.001).
+
+Color: Plateado
+Capacidad del disco duro: 128 GB
+Sistema operativo: Windows 11 S
+Características del producto: Teclado retroiluminado
+Tarjeta gráfica: Integrado
+Procesador de gráficos: Gráficos AMD Radeon
+Tecnología del disco duro: SSD
+Unidad de peso: 3,92 Libras
+Fabricante del procesador: AMD
+Usos específicos del producto: Estudiante, Multimedia, Personal
+Capacidad de cámara web: Sí
+Memoria RAM: Lpddr 5
+Factor de forma: Subportátil
+Interfaz del disco duro: Solid State
+Voltaje: 240 Voltios
+Descripción de la cámara: Frente
+Tipo de RAM de la tarjeta gráfica: Compartida
+Dispositivos compatibles: Ratón,Altavoz,Auriculares
+Tipo de garantía: Limitada
+Dimensiones del artículo (largo x ancho x grueso): 14,29"l. x 0,74"an. x 9,35"Espesor pulgadas
+Dispositivo óptico: Sin unidad óptica
+Salida de vídeo: Hdmi, Displayport
+Tamaño de pantalla: 15,6 Pulgadas
+Resolución: 1080p
+Resolución de pantalla: 1920 x 1080 píxeles
+Tipo de pantalla: LCD
+Resolución máxima: 1920x1080
+Tecnología de la pantalla: TFT LCD
+Pantalla a color: Sí
+Acabado de la pantalla: Mate
+Tipo de batería/pila: Ión de Litio
+Vida útil de la batería: 11 Horas
+Duración de la batería en suspensión: 11 Horas
+Energía de la batería/pilas: 48 Vatios-hora
+Puertos USB: 2
+Interfaz Hardware: Bluetooth
+Número de puertos: 5
+Puertos HDMI: 1
+Tipo de procesador: Ryzen 3
+Velocidad del procesador: 4,1 GHz
+Nº de procesadores: 4
+Marca del procesador: AMD
+Número Modelo CPU: Ryzen 3 7320U
+Generación de modelos de CPU: 11.ª generación
+Máxima velocidad del modelo de CPU: 4,1 GHz
+Marca: Acer
+Nombre Modelo: Laptop
+Año Modelo: 2023
+Número de modelo: NX.JK8AA.001
+Contenido de la caja: Adaptador de CA, Cable de alimentación., Ordenador portátil.
+Fabricante: Acer
+Número de serie: 3
+UPC: 195133155014
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Descripción de la garantía: Garantía limitada de un año para viajeros internacionales (ITW)
+Clasificación en los más vendidos de Amazon: nº973 en Computadoras y Accesorios (Ver el Top 100 en Computadoras y Accesorios)  nº78 en Computadoras Laptops Tradicionales
+ASIN: B0BS4BP8FB
+Opinión media de los clientes: 4.2               4.2 de 5 estrellas         
+
+                         (4,607)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.2 de 5 estrellas
+Memoria RAM Instalada: 8 GB
+Velocidad Reloj Memoria: 3200 MHz
+Capacidad máxima de la memoria RAM: 8 GB
+Velocidad Memoria: 2400 MHz
+Tipo RAM: DDR5 RAM
+Tamaño Memoria Caché Instalada: 4 Modificador desconocido
+Tecnología de conexión: Bluetooth, HDMI, USB
+Tecnología inalámbrica: Bluetooth, Wi-Fi
+Conexión inalámbrica: 802.11ax, Bluetooth
+¿Compatible Bluetooth?: Sí
+Generación del wifi: Wifi 6
+Tipo de interfaz 1 - Tipo de interfaz 5: Teclado
+Descripción del teclado: Retroiluminado
+Tipo de salida de audio: Altavoces, Auriculares
+Grabación de audio: No
+
+https://www.amazon.com/dp/B0BS4BP8FB?tag=omarytplay02-20
+
+https://m.media-amazon.com/images/I/61gKkYQn6lL._AC_SX569_.jpg
+
+11/5/2026, 4:25:35 p.m.

@@ -1,0 +1,179 @@
+---
+title: "Cómo activar 240Hz en Monitor Sceptre de 24.5 cuando solo detecta 60Hz"
+description: "Solución paso a paso para activar 240Hz o 165Hz en el monitor Sceptre de 24.5 pulgadas. Cables correctos, configuración en Windows, NVIDIA y AMD, y ajustes del OSD."
+pubDate: 2026-05-02
+category: "Tutoriales"
+tags: ["Monitor Sceptre de 24.5"]
+heroImage: "/imagen-articulos/como-activar-240hz-monitor-sceptre-24-5.jpg"
+author: "OMAR YT PLAY"
+productType: "Monitor Sceptre 24.5"
+---
+
+Conectar un monitor Sceptre de 24.5 pulgadas esperando disfrutar de 240Hz y descubrir que Windows solo permite seleccionar 60Hz es una frustración más común de lo que parece. La caja del producto anuncia una frecuencia de refresco alta, el marketing promete fluidez total en juegos competitivos, pero al abrir la configuración de pantalla las opciones simplemente no están ahí. Esto no significa que el monitor sea defectuoso ni que la tarjeta gráfica sea incompatible en la mayoría de los casos. El problema casi siempre tiene una explicación técnica con solución clara, y por lo general involucra el cable utilizado, el puerto al que se conectó o un ajuste que falta en el software de la tarjeta gráfica.
+
+Entender por qué ocurre este problema y resolverlo paso a paso es el objetivo de lo que se explicará a continuación. Cada causa posible se abordará de forma ordenada, desde lo más básico hasta lo más específico, para que cualquier usuario pueda identificar exactamente dónde está el cuello de botella y corregirlo sin perder tiempo.
+
+## Entender qué limita la frecuencia de refresco real
+
+La frecuencia máxima que un monitor puede mostrar no depende solo de su panel. Depende de una cadena completa de factores que deben estar alineados: el **puerto del monitor**, el **cable de conexión**, el **puerto de la tarjeta gráfica**, los **drivers de video** y la **configuración del sistema operativo**. Si alguno de estos eslabones no soporta la frecuencia objetivo, Windows simplemente no mostrará la opción.
+
+Un monitor Sceptre de 24.5 pulgadas con panel de 240Hz requiere condiciones específicas para alcanzar esa tasa de refresco completa. Conectarlo con el cable equivocado o al puerto equivocado es como intentar pasar agua por una manguera demasiado estrecha: el flujo se limita sin que el monitor tenga ningún defecto.
+
+## Cables y puertos: la causa más frecuente del problema
+
+La gran mayoría de usuarios que reportan no poder activar más de 60Hz o 144Hz en su monitor Sceptre están conectándolo mediante **HDMI con un cable genérico o el cable incluido en la caja**. Este es el punto de partida obligatorio para cualquier diagnóstico.
+
+### Diferencia entre HDMI y DisplayPort en este modelo
+
+Los monitores Sceptre de 24.5 pulgadas con frecuencia de 240Hz generalmente cuentan con los siguientes puertos:
+
+| Puerto del monitor | Cable requerido | Frecuencia máxima real | Notas importantes |
+|---|---|---|---|
+| HDMI 1 o HDMI 2 | HDMI 2.0 de alta velocidad | Hasta 165Hz a 1080p | El cable incluido en caja puede limitar a 144Hz o menos |
+| DisplayPort 1 | DisplayPort 1.4 certificado | Hasta 240Hz a 1080p | Es el único puerto que garantiza 240Hz estables |
+| DisplayPort 2 | DisplayPort 1.4 certificado | Hasta 240Hz a 1080p | Verificar que la GPU tenga DisplayPort 1.4 |
+| Adaptador HDMI a DisplayPort | No recomendado | Generalmente 60Hz | Evitar completamente para gaming de alta tasa |
+
+**Para alcanzar 240Hz, el uso de DisplayPort 1.4 es prácticamente obligatorio.** Esto aplica tanto si la tarjeta gráfica es NVIDIA como AMD. El puerto HDMI, incluso en su versión 2.0, suele limitarse a 165Hz en la mayoría de configuraciones de 1080p en estos monitores.
+
+### ¿Qué cable DisplayPort comprar?
+
+No todos los cables DisplayPort son iguales. Para 240Hz a 1080p se necesita un cable que cumpla con la certificación **DisplayPort 1.4** o superior. Algunos criterios para elegir bien:
+
+- Buscar cables etiquetados explícitamente como **"DisplayPort 1.4"** o **"DP 1.4"**, no solo "DisplayPort".
+- Verificar que soporte **HBR3** (High Bit Rate 3), que es el modo de transmisión necesario para altas frecuencias.
+- Longitudes razonables: cables de más de 3 metros sin calidad adecuada pueden degradar la señal. Para distancias cortas (1.5 a 2 metros), cualquier cable certificado de buena marca funcionará sin problemas.
+- Marcas confiables como Cable Matters, Ivanky, Rankie o incluso los de Amazon Basics en su versión certificada suelen ofrecer resultados consistentes.
+
+Un cable DisplayPort 1.4 de calidad cuesta entre 8 y 15 dólares. Es una inversión mínima comparada con el precio del monitor.
+
+## Configurar la frecuencia en Windows
+
+Una vez conectado con el cable y puerto correctos, el siguiente paso es verificar que Windows reconozca la frecuencia disponible.
+
+### Pasos en Windows 10 y Windows 11
+
+1. Clic derecho en el escritorio y seleccionar **Configuración de pantalla**.
+2. Desplazarse hasta **Configuración avanzada de pantalla** o **Propiedades de pantalla avanzada**.
+3. En el menú desplegable de **Frecuencia de actualización**, verificar las opciones disponibles.
+4. Si aparece 240Hz, seleccionarlo y hacer clic en **Mantener cambios**.
+
+Si la opción de 240Hz no aparece en este menú, el problema no está en Windows. Está aguas arriba: en el cable, el puerto o los drivers. Antes de asumir que algo falla, vale la pena reiniciar el equipo después de cambiar el cable, ya que Windows a veces no actualiza las opciones de frecuencia hasta un reinicio completo.
+
+## Configurar la frecuencia desde el panel de control de la GPU
+
+En ocasiones, Windows no muestra todas las frecuencias disponibles, pero el software de la tarjeta gráfica sí puede detectarlas y forzarlas. Esto es especialmente útil cuando el sistema operativo parece "no ver" la opción completa.
+
+### Para tarjetas gráficas NVIDIA
+
+1. Clic derecho en el escritorio y abrir **NVIDIA Control Panel**.
+2. Ir a **Cambiar resolución** en el menú lateral.
+3. En la sección de resolución, buscar la resolución nativa del monitor (1920x1080 para la mayoría de modelos Sceptre de 24.5").
+4. Justo debajo, aparece un desplegable de **Tasa de actualización (Hz)**. Abrirlo y verificar si 240Hz aparece como opción.
+5. Si aparece, seleccionarlo y aplicar.
+
+Si en la sección estándar no aparece 240Hz, se puede intentar crear una **resolución personalizada**:
+
+- En el menú lateral de NVIDIA Control Panel, ir a **Cambiar resolución** → **Personalizar** → **Crear resolución personalizada**.
+- Establecer 1920x1080 como resolución y 240 como frecuencia de actualización.
+- Hacer clic en **Probar**. Si el monitor muestra imagen correctamente, se puede guardar.
+
+### Para tarjetas gráficas AMD
+
+1. Clic derecho en el escritorio y abrir **AMD Software: Adrenalin Edition**.
+2. Ir a la pestaña **Pantalla (Display)**.
+3. Buscar la sección de **Resolución personalizada** o **Configuraciones de pantalla**.
+4. Verificar si la frecuencia de 240Hz aparece disponible.
+5. Si no aparece, se puede crear una **resolución personalizada**: establecer 1920x1080 y 240Hz, luego aplicar y probar.
+
+En ambos casos, si la GPU no soporta la frecuencia por hardware (algo raro con tarjetas gráficas de los últimos años), ni la configuración personalizada funcionará.
+
+## Verificar los ajustes del OSD del monitor
+
+El OSD (On-Screen Display) es el menú de configuración que se accede directamente desde los botones físicos del monitor. Algunos modelos Sceptre tienen opciones internas que pueden afectar la frecuencia de refresco disponible.
+
+### Revisión recomendada del OSD
+
+- Presionar el botón de menú en el monitor para abrir el OSD.
+- Navegar hasta la sección de **Configuración de imagen** o **Configuración de juego**.
+- Buscar opciones relacionadas con **Overclock**, **Frecuencia de refresco** o **Modo de juego**.
+- Si existe un modo **Overclock** o una opción para seleccionar la frecuencia, activarlo o establecerlo en el valor máximo disponible.
+- Algunos modelos tienen una opción llamada **"OD" (Overdrive)** que no es lo mismo que la frecuencia, pero que puede estar confundiendo al usuario. Esta opción controla el tiempo de respuesta, no la frecuencia de refresco.
+- Verificar que el **modo de entrada (Input)** esté configurado en el puerto correcto y no en modo automático, ya que en algunos casos el auto-detect puede causar problemas de handshake.
+
+Después de ajustar cualquier configuración en el OSD, es recomendable apagar y encender el monitor para que los cambios surtan efecto.
+
+## Actualizar drivers de la tarjeta gráfica
+
+Drivers desactualizados pueden impedir que el sistema operativo detecte correctamente las capacidades del monitor. Esto es más común de lo que se piensa, especialmente cuando se instala un monitor nuevo sin actualizar el software de la GPU.
+
+### Proceso de actualización
+
+**Para NVIDIA:**
+- Abrir **GeForce Experience** o visitar la página oficial de NVIDIA para descargar los drivers más recientes.
+- Seleccionar el modelo exacto de la tarjeta gráfica, el sistema operativo y descargar la versión **Game Ready Driver**.
+- Durante la instalación, elegir la opción **Instalación limpia** para eliminar configuraciones residuales que puedan interferir.
+
+**Para AMD:**
+- Abrir **AMD Software** y buscar actualizaciones, o visitar la página oficial de AMD.
+- Descargar el driver más reciente para el modelo específico de GPU.
+- Realizar una instalación limpia cuando se presente la opción.
+
+Después de instalar los drivers actualizados, **reiniciar el equipo** es obligatorio para que todos los cambios se apliquen correctamente.
+
+## Verificar la compatibilidad de la tarjeta gráfica
+
+Aunque la mayoría de tarjetas gráficas de los últimos años soportan 240Hz sin problemas, vale la pena confirmar que la GPU instalada sea compatible con esta frecuencia a 1080p.
+
+Las tarjetas gráficas que soportan 240Hz a 1920x1080 incluyen:
+
+- **NVIDIA**: GTX 1060 y superiores (todas las RTX de cualquier generación).
+- **AMD**: RX 580 y superiores (todas las RX 5000, 6000 y 7000 series).
+
+Tarjetas más antiguas como la GTX 950 o la R9 380 pueden presentar limitaciones según el puerto y el cable utilizado, pero incluso estas suelen alcanzar al menos 144Hz con DisplayPort.
+
+Si la tarjeta gráfica es integrada (Intel HD Graphics, AMD Vega integrado), la frecuencia máxima puede estar limitada. En ese caso, vale la pena consultar las especificaciones oficiales del procesador para confirmar el límite real.
+
+## Problemas menos comunes pero posibles
+
+Si después de revisar cable, puerto, drivers y OSD el monitor sigue sin mostrar 240Hz, existen algunas causas adicionales menos frecuentes:
+
+- **Cable defectuoso**: incluso un cable nuevo puede estar dañado. Probar con otro cable DisplayPort 1.4 descarta esta posibilidad.
+- **Puerto del monitor dañado**: intentar conectar en el segundo puerto DisplayPort disponible, si el modelo lo tiene.
+- **Extensión o splitter de señal**: cualquier dispositivo intermedio entre la GPU y el monitor puede limitar la frecuencia. Conectar directamente de la tarjeta gráfica al monitor.
+- **Resolución incorrecta**: asegurarse de que la resolución seleccionada sea 1920x1080. Resoluciones superiores o inferiores pueden no ofrecer 240Hz como opción.
+- **Windows actualizó y cambió la configuración**: después de una actualización importante de Windows, la frecuencia puede haberse reseteado a 60Hz. Revisar siempre después de actualizaciones del sistema.
+
+## Resumen del proceso completo
+
+Para que quede claro el orden de acción más efectivo:
+
+1. **Conectar el monitor con un cable DisplayPort 1.4 certificado** directamente desde la GPU hasta el monitor. No usar HDMI ni adaptadores.
+2. **Reiniciar el equipo** después de conectar el cable.
+3. **Verificar la frecuencia en Windows** desde Configuración avanzada de pantalla.
+4. **Si no aparece, revisar el panel de control de la GPU** (NVIDIA o AMD) y forzar la frecuencia o crear una resolución personalizada.
+5. **Actualizar los drivers de la tarjeta gráfica** con una instalación limpia.
+6. **Revisar el OSD del monitor** para opciones de overclock o frecuencia.
+7. **Confirmar que la GPU soporte 240Hz** a 1080p.
+
+En la enorme mayoría de los casos, el problema se resuelve en los primeros dos pasos. La clave está en entender que **HDMI no es suficiente para 240Hz en estos monitores** y que el cable incluido en la caja rara vez es el adecuado para la frecuencia máxima.
+
+## Preguntas frecuentes
+
+**¿El cable HDMI que viene en la caja del Sceptre sirve para 240Hz?**
+Generalmente no. Los cables incluidos suelen ser HDMI estándar o HDMI 2.0, que en estos monitores alcanzan como máximo 144Hz o 165Hz a 1080p. Para 240Hz se requiere DisplayPort 1.4.
+
+**¿Puedo usar un adaptador de HDMI a DisplayPort para obtener 240Hz?**
+No es recomendable. Los adaptadores pasivos de HDMI a DisplayPort limitan la frecuencia a 60Hz en la mayoría de casos. Los adaptadores activos pueden funcionar, pero suelen ser costosos y no garantizan estabilidad. La solución correcta es usar DisplayPort nativo en ambos extremos.
+
+**¿Mi tarjeta gráfica GTX 1060 soporta 240Hz?**
+Sí, la GTX 1060 soporta 240Hz a 1080p a través de su puerto DisplayPort 1.4. Es importante usar el puerto DisplayPort de la tarjeta, no el HDMI.
+
+**¿Puedo activar 240Hz usando un hub o un switch HDMI/DisplayPort?**
+Los hubs y switches de señal suelen ser un cuello de botella para altas frecuencias. Se recomienda conexión directa entre la GPU y el monitor para alcanzar la frecuencia máxima sin interferencias.
+
+**¿Qué pasa si en Windows solo aparecen 60Hz y 120Hz?**
+Esto indica que el cable o el puerto no está transmitiendo suficiente ancho de banda. Cambiar a un cable DisplayPort 1.4 certificado y conectar al puerto DisplayPort del monitor suele resolverlo inmediatamente.
+
+**¿El overclock del monitor daña el panel?**
+Los monitores que incluyen una función de overclock en su OSD están diseñados para funcionar a esa frecuencia. Activar esta opción no daña el panel siempre que se use dentro de los parámetros que el fabricante ofrece en el menú del monitor.

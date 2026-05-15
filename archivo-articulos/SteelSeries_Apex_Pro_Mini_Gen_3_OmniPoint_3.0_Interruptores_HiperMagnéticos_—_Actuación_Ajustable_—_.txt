@@ -1,0 +1,89 @@
+SteelSeries Apex Pro Mini Gen 3 OmniPoint 3.0 Interruptores HiperMagnéticos — Actuación Ajustable — Activación Rápida — Ajustes Predefinidos Listos para Juegos — Modo de Protección — Toque Rápido/SOCD
+
+ASIN: B0F11HCGST
+
+US$164.99
+
+4.8 de 5
+(103)
+
+SteelSeries
+
+Disponible
+
+Sin categoría
+
+EL TECLADO MÁS RÁPIDO DEL MUNDO — Supera los límites con los revolucionarios interruptores OmniPoint 3.0 con Rapid Trigger, Modo de Protección, Rapid Tap y ajustabilidad completa.
+OMNIPOINT 3.0 — Más que solo rápido, nuestros interruptores de efecto Hall recientemente rediseñados tienen una activación 20 veces más rápida y un tiempo de respuesta 11 veces más rápido, con 40 niveles de activación ajustable
+Preajustes listos para el juego: obtén una ventaja competitiva en tu juego favorito con solo unos pocos clics utilizando la configuración del teclado lista para juegos de GG QuickSet
+LATENCIA REDUCIDA — Rapid Trigger y Rapid Tap registran las pulsaciones de teclas más rápido para un juego más receptivo y mejor puntería.
+Modo de protección: una característica exclusiva de SteelSeries - protege tus pulsaciones de teclas reduciendo la sensibilidad de las teclas circundantes cuando se presiona la tecla deseada, evitando entradas accidentales
+
+El teclado más rápido del mundo, ahora es más inteligente. Mantente un paso por delante de todos los demás con el teclado para juegos con interruptor magnético Hall Effect más rápido y primer del mundo. Con interruptores hipermagnéticos ajustables OmniPoint 3.0 mejorados, cambia el rango de actuación de 0.004 in a 0.157 in, adaptándose a juegos de ritmo rápido o escritura deliberada y precisa. Esto da como resultado una actuación 20 veces más rápida y tiempos de respuesta 11 veces más rápidos. Rapid Trigger es un cambio de juego, eliminando la latencia al restablecer cada tecla tan pronto como levante el dedo, lo que permite contra-strafing súper sensible y pulsaciones repetidas. Un ajuste exclusivo de SteelSeries, el modo de protección, reduce aún más las posibilidades de escribir mal al reducir la sensibilidad de las teclas que rodean la prensa actual. Gestiona este arsenal de configuraciones con un solo clic gracias a GG QuickSet — ajustes preestablecidos para los mejores juegos, lo que te permite omitir todos los retoques. Rapid Tap prioriza la pulsación de teclas más reciente en un par seleccionado sin necesidad de soltar la tecla anterior, lo que permite una entrada más rápida. Con hasta 5 pares de teclas, serás más sensible que nunca, ya sea contra-strafing, mirando o cancelando diapositivas. No sería un producto SteelSeries sin RGB elegante y nuestra nueva iluminación específica de la llave, por lo que puedes brillar cuando explotes enemigos. El RGB también puede sincronizarse con otros dispositivos a través de Prism. Hemos elevado aún más la experiencia de escritura con espuma amortiguadora de sonido de triple capa y lubricación por tecla para que sea súper suave. Con teclas PBT Double Shot, espera una vida útil de durabilidad. Todo esto mientras ahorra un precioso espacio en el escritorio en el potente factor de forma Mini.
+
+Dispositivos compatibles: PC
+Tecnología de conexión: USB-C
+Características del producto: Gaming
+Soporte de color de retroiluminación del teclado: RGB
+Fuente de energía: USB
+Tipo de interruptor: Mecánico
+Distribución del teclado: QWERTY
+Orientación de la manecilla: Ambidiestra
+Modelo de switch de teclado mecánico: steelseries_omnipoint
+Familia de sistema operativo compatible: Ventanas
+Número de teclas: 61
+Color: Negro
+Nombre de estilo: Gen 3 con cable
+Temática: Arcoíris
+Material externo: Aluminio
+Marca: SteelSeries
+Descripción del teclado: Videojuegos
+Usos recomendados para producto: Teclado
+Contenido de la caja: Apex Pro Mini Gen 3 US, Cable USB-C a USB-A trenzado desmontable, Extractor de teclas, Guía de información del producto, Reposamuñecas.
+Número de modelo: 64913
+Nombre Modelo: Apex Pro Gen 3
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Fabricante: SteelSeries
+UPC: 810164140265
+Número de pieza del fabricante: 64913
+Peso del producto: 1,2 Libras
+Descripción de la garantía: 1 Año
+ASIN: B0F11HCGST
+Opinión media de los clientes: 4.8               4.8 de 5 estrellas         
+
+                         (103)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.8 de 5 estrellas
+
+https://www.amazon.com/dp/B0F11HCGST?th=1
+
+https://m.media-amazon.com/images/I/61cQIVeqouL._AC_SX425_.jpg
+
+11/5/2026, 8:55:46 p.m.

@@ -1,0 +1,139 @@
+---
+title: "Por qué no funciona el micrófono de los Logitech G733: causas y soluciones"
+description: "Soluciona el micrófono de los Logitech G733 que no se escucha, suena bajo o se corta. Revisa mute, conexión, permisos de Windows, Discord, G HUB y Blue VO!CE paso a paso."
+pubDate: 2026-05-01
+category: "Tutoriales"
+tags: ["Auriculares Logitech G733"]
+heroImage: "/imagen-articulos/microfono-logitech-g733-no-funciona.jpg"
+author: "OMAR YT PLAY"
+productType: "Auriculares Logitech G733"
+---
+
+Cuando los Logitech G733 reproducen audio sin problemas pero el micrófono no capta la voz, la frustración aparece de inmediato. Los compañeros de partida dicen "no se te escucha", en Discord nadie responde a los llamados o en una videollamada el otro lado solo escucha silencio. Aunque el auricular funciona bien en la salida de sonido, algo impide que el micrófono transmita correctamente.
+
+Este problema tiene múltiples causas posibles: desde un botón de mute activado hasta permisos de Windows bloqueados, configuración incorrecta en aplicaciones o incluso un micrófono desmontable mal insertado. La buena noticia es que la mayoría se resuelve con verificaciones ordenadas que no requieren conocimientos técnicos avanzados.
+
+A continuación se presenta un diagnóstico completo para recuperar el micrófono de los Logitech G733, empezando siempre por lo más simple antes de avanzar hacia soluciones más complejas.
+
+## Verificar el botón de mute y la conexión física del micrófono
+
+Antes de tocar cualquier configuración de software, conviene revisar el estado físico del micrófono. Muchas veces la solución es más sencilla de lo que parece.
+
+**Botón de mute activado**: Los Logitech G733 cuentan con un botón de silencio en el auricular izquierdo. Si está presionado, el micrófono queda completamente desactivado. Algunos usuarios no notan este detalle, especialmente si el botón se accionó accidentalmente. Al presionarlo, debería escucharse un tono o verse un indicador que confirme el cambio de estado.
+
+**Micrófono desmontable mal conectado**: Este modelo incluye un micrófono extraíble que se inserta en el puerto del auricular izquierdo. Si no encaja de forma firme o está ligeramente inclinado, la conexión eléctrica falla y el micrófono no capta audio. La solución consiste en retirarlo por completo y volver a insertarlo hasta que asiente con un clic suave, asegurándose de que quede recto y sin juego.
+
+**Cable o conector dañado**: Aunque el micrófono es removible, el puerto donde se conecta puede acumular suciedad o presentar desgaste. Un soplido suave o una limpieza con aire comprimido puede resolver contactos defectuosos menores.
+
+## Confirmar que Windows reconoce el micrófono
+
+Si la revisión física no revela problemas, el siguiente paso es comprobar que el sistema operativo detecta el micrófono como dispositivo de entrada.
+
+Para verificarlo, se debe abrir **Configuración de Windows > Sistema > Sonido**. En la sección de entrada, los Logitech G733 deberían aparecer como opción disponible. Si no figuran, hay varias acciones posibles:
+
+- **Cambiar el receptor USB de puerto**: A veces un puerto USB defectuoso o con problemas de alimentación impide que el receptor inalámbrico se comunique correctamente con el sistema. Probar con otro puerto, preferiblemente uno trasero directamente en la placa base, puede resolver el problema.
+
+- **Reiniciar el servicio de audio**: Desde el Administrador de dispositivos, en la sección "Entradas y salidas de audio", se puede hacer clic derecho sobre los auriculares y seleccionar "Desactivar dispositivo" para luego reactivarlo. Esto fuerza al sistema a volver a reconocer el hardware.
+
+- **Reinstalar el receptor**: Desconectar el receptor USB, esperar diez segundos y volver a conectarlo permite que Windows lo detecte nuevamente desde cero.
+
+## Comprobar los permisos de privacidad del micrófono
+
+Windows incluye un sistema de permisos que puede bloquear el acceso al micrófono a nivel global o por aplicación. Si estos permisos están desactivados, ninguna app podrá usar el micrófono aunque esté correctamente conectado.
+
+Para revisarlo:
+
+1. Abrir **Configuración > Privacidad y seguridad > Micrófono**.
+2. Verificar que la opción **"Acceso al micrófono"** esté activada.
+3. Comprobar que el interruptor para **"Permitir que las aplicaciones de escritorio accedan al micrófono"** también esté encendido.
+
+Este último punto es crucial: muchas aplicaciones de escritorio como Discord, Zoom, OBS o los propios juegos se clasifican como "aplicaciones de escritorio" y requieren este permiso específico, independiente del permiso general.
+
+## Establecer el micrófono como dispositivo de entrada predeterminado
+
+Aunque Windows reconozca los Logitech G733, puede que no los tenga configurados como entrada principal. Esto ocurre frecuentemente cuando se han conectado otros micrófonos con anterioridad.
+
+En **Configuración > Sistema > Sonido**, dentro de la sección de entrada, se debe seleccionar explícitamente el micrófono de los Logitech G733. Adicionalmente, en **Panel de control > Sonido > pestaña Grabación**, se puede hacer clic derecho sobre el dispositivo y elegir **"Establecer como predeterminado"** y **"Establecer como predeterminado de comunicaciones"**.
+
+Esta distinción importa porque algunas aplicaciones usan el dispositivo predeterminado de comunicaciones mientras que otras toman el predeterminado general. Configurar ambos evita conflictos.
+
+## Revisar la configuración de entrada en Discord, Zoom y juegos
+
+Cuando el micrófono funciona en Windows pero falla en una aplicación específica, el problema suele estar en los ajustes de esa app.
+
+**En Discord**:
+
+- Abrir **Ajustes de usuario > Voz y video**.
+- En "Dispositivo de entrada", seleccionar directamente los Logitech G733 en lugar de "Predeterminado".
+- Desactivar la **"Cancelación de ruido de entrada"** y la **"Supresión de eco"** temporalmente para descartar que estos filtros estén cortando la voz.
+- Usar el botón **"Hacer prueba"** para verificar si el micrófono capta audio dentro de Discord.
+
+**En Zoom**:
+
+- Ir a **Configuración > Audio**.
+- Seleccionar los Logitech G733 como altavoz y micrófono.
+- Desmarcar la opción **"Silenciar micrófono al unirse a una reunión"** si está activada.
+
+**En juegos**:
+
+Muchos juegos como Fortnite, Valorant o Call of Duty tienen sus propios ajustes de chat de voz. Dentro del menú de audio del juego, se debe confirmar que el dispositivo de entrada esté seleccionado como los auriculares Logitech y no un micrófono diferente.
+
+## Ajustar los niveles en G HUB y revisar Blue VO!CE
+
+**Logitech G HUB** es el software oficial que gestiona los auriculares. Dentro de él, varios ajustes pueden estar afectando el rendimiento del micrófono.
+
+Al abrir G HUB y seleccionar los G733, se accede a la pestaña del micrófono donde se puede:
+
+- **Subir el nivel de ganancia**: Si el volumen del micrófono está demasiado bajo, la voz se captará de forma casi imperceptible. Ajustar la ganancia hacia arriba hasta que la barra de nivel reaccione al hablar.
+- **Revisar el ecualizador del micrófono**: Ciertos perfiles pueden atenuar frecuencias de la voz humana. Volver al perfil por defecto ayuda a descartar este factor.
+
+**Blue VO!CE** es la tecnología de procesamiento de voz integrada en G HUB para estos auriculares. Incluye filtros como compresor, puerta de ruido, de-esser y limiter. Si alguno de estos filtros tiene valores agresivos, puede cortar la voz o reducir el volumen de forma drástica.
+
+Para una prueba rápida, se recomienda desactivar todos los efectos de Blue VO!CE y verificar si el micrófono funciona sin procesamiento. Si al desactivarlos el problema se resuelve, se pueden reactivar uno por uno hasta identificar cuál genera el conflicto.
+
+## Probar el micrófono en otro dispositivo
+
+Si después de revisar Windows, las aplicaciones y G HUB el micrófono sigue sin funcionar, conviene probar los auriculares en otro ordenador. Esta prueba determina si el problema es del sistema actual o del hardware.
+
+Se debe conectar el receptor USB a otro PC, instalar G HUB si es necesario, y realizar una prueba de grabación básica con la aplicación de Voz de Windows o cualquier grabadora simple. Si el micrófono funciona en el otro equipo, el conflicto reside en la configuración del PC original. Si tampoco funciona, el micrófono desmontable o el propio auricular pueden presentar un fallo de hardware.
+
+## Señales de que el micrófono desmontable está dañado
+
+El micrófono de los Logitech G733 es un componente reemplazable, pero antes de solicitar un repuesto conviene identificar señales claras de daño:
+
+- **Sonido intermitente o estática**: Si al mover el cable del micrófono se producen cortes de audio o ruidos eléctricos, el cable interno puede estar deteriorado.
+- **Ninguna reacción en la barra de nivel**: Con el micrófono conectado y todos los ajustes correctos, si la barra de nivel de Windows o G HUB no se mueve al hablar directamente al micrófono, existe una falla en la cápsula del micrófono.
+- **Daño visible en el conector**: Si el conector del micrófono presenta curvaturas, oxidación o suciedad incrustada, la conexión eléctrica puede ser deficiente.
+
+En estos casos, Logitech ofrece el micrófono como accesorio de repuesto. Antes de adquirir uno nuevo, conviene revisar si el producto aún está en periodo de garantía.
+
+## Tabla rápida de diagnóstico
+
+| **Síntoma** | **Causa probable** | **Qué revisar primero** | **Solución** |
+|---|---|---|---|
+| No te escuchan en ninguna app | Mute activado o micrófono mal conectado | Botón de mute y conexión física | Desactivar mute y reinsertar micrófono |
+| Solo falla en Discord o juego | Entrada mal seleccionada en la app | Ajustes de entrada de la aplicación | Elegir Logitech G733 como micrófono |
+| Windows no detecta el micrófono | Puerto USB o permisos bloqueados | Puerto USB y privacidad de Windows | Cambiar puerto y permitir acceso |
+| La voz se escucha muy baja | Ganancia insuficiente o filtros activos | Volumen en G HUB y Blue VO!CE | Subir ganancia y desactivar filtros |
+| Se corta durante llamadas | Receptor USB o conflicto de drivers | Probar otro puerto y actualizar G HUB | Reinstalar dispositivo o actualizar software |
+
+## Conclusión
+
+El micrófono de los Logitech G733 puede dejar de funcionar por múltiples razones, pero la mayoría se resuelve siguiendo un orden lógico: revisar primero el estado físico y el mute, luego los permisos y la configuración de Windows, después los ajustes dentro de cada aplicación y finalmente el software G HUB con sus filtros de Blue VO!CE. Probar el equipo en otro dispositivo permite confirmar si el fallo es de software o hardware. Con este proceso estructurado, la gran mayoría de usuarios logra recuperar el funcionamiento del micrófono sin necesidad de soporte técnico externo.
+
+## Preguntas frecuentes
+
+**¿Por qué los Logitech G733 reproducen sonido pero el micrófono no funciona?**
+El audio de salida y la entrada de voz son circuitos independientes. Que funcione la reproducción no garantiza que el micrófono esté activo. La causa más común es el botón de mute presionado o el micrófono desmontable mal insertado.
+
+**¿Necesito tener Logitech G HUB instalado para que el micrófono funcione?**
+No es obligatorio, pero G HUB permite ajustar la ganancia, ecualización y los filtros de Blue VO!CE. Sin el software, el micrófono funciona con los ajustes por defecto de Windows.
+
+**¿Los filtros de Blue VO!CE pueden cortar mi voz?**
+Sí. La puerta de ruido mal configurada puede silenciar la voz cuando se habla en tono bajo. El compresor y el limiter con valores extremos también pueden alterar la captación. Desactivarlos temporalmente es la forma más rápida de descartar este problema.
+
+**¿Qué hago si el micrófono solo falla en Discord?**
+En Discord, ir a Ajustes > Voz y video, seleccionar manualmente los Logitech G733 como dispositivo de entrada y desactivar temporalmente la cancelación de ruido y la supresión de eco para comprobar si estos filtros están causando el problema.
+
+**¿Cómo sé si el micrófono desmontable está dañado?**
+Si al probar los auriculares en otro PC el micrófono tampoco funciona, y la barra de nivel no reacciona ante la voz ni en Windows ni en G HUB con todos los ajustes correctos, es probable que el micrófono tenga un fallo de hardware y necesite reemplazo.

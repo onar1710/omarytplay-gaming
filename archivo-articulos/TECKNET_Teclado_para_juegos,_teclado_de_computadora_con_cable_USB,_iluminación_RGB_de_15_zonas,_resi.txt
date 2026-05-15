@@ -1,0 +1,89 @@
+TECKNET Teclado para juegos, teclado de computadora con cable USB, iluminación RGB de 15 zonas, resistencia al agua IP32, 25 teclas anti-fantasma, panel de metal (interruptor silencioso para juegos)
+
+ASIN: B0D17C3ZVJ
+
+COP119,514.64
+
+4.4 de 5
+(4,103)
+
+TECKNET
+
+Disponible
+
+Videojuegos > PC > Accesorios > Teclados para Juegos
+
+Diseño ergonómico, experiencia de escritura mejorada: mejora tu experiencia de escritura con nuestro teclado de computadora con un ángulo de entrada ergonómico de 7 grados y un diseño de teclas escalonadas científicamente diseñado. Los reposamuñecas integrados mantienen una posición natural de la mano, reduciendo la fatiga de la mano. Construido con teclas de plástico ABS duraderas y una base de metal resistente, este teclado ofrece una retroalimentación táctil superior y una larga durabilidad.
+Teclado retroiluminado arcoíris de 15 zonas: personaliza tu teclado para juegos de PC con 7 modos de iluminación y 4 niveles de brillo. Incluso con poca luz, identifique fácilmente las teclas para mejorar la precisión y eficiencia de escritura. Elige entre 15 modos de color RGB para establecer el ambiente perfecto para tu aventura de escritura. Después de 30 minutos de inactividad, el teclado apagará la luz de fondo y entrará en modo de suspensión. Presione cualquier tecla o "Fn+PgDn" para activar los botones y la luz de fondo.
+Interruptor silencioso para juegos: experimenta un funcionamiento casi silencioso con nuestro interruptor de juego silencioso, ideal para entornos de oficina y configuraciones de juegos. La estructura clásica del interruptor de volcán garantiza durabilidad y una impresionante vida útil de 50 millones de pulsaciones.
+Resistencia a derrames IP32: nuestro teclado silencioso para juegos es resistente a derrames IP32, con 4 agujeros de drenaje en el reposamuñecas para evitar accidentes y mantener tu juego ininterrumpido. La limpieza es fácil con la cubierta extraíble para llaves.
+【25 teclas anti-fantasma y 12 teclas multimedia】Disfruta de respuestas rápidas y precisas durante los juegos con las teclas anti-fantasma del teclado RGB para juegos, lo que permite que 25 teclas funcionen simultáneamente. Controla las funciones de reproducción, pausa y salta directamente con las 12 teclas multimedia para una experiencia de juego perfecta. (Tenga en cuenta: las teclas multimedia no son compatibles con Mac)
+Soporte de por vida: si no estás satisfecho con nuestro producto o servicio, no dudes en ponerte en contacto con nosotros. Cada producto TECKNET viene con un soporte de por vida (requiere registro).
+
+Dispositivos compatibles: PC
+Tecnología de conexión: USB-A
+Características del producto: A prueba de derrames, Ergonómico, Interruptor silencioso para juegos, Teclas de acceso rápido y teclas multimedia
+Idioma: Inglés
+Fuente de energía: Con cable
+Tipo de interruptor: Mecánico
+Distribución del teclado: QWERTY
+Orientación de la manecilla: Ambidiestra
+Modelo de switch de teclado mecánico: volcano switch
+Versión mínima requerida del sistema operativo: Windows 10
+Familia de sistema operativo compatible: Ventanas
+Modelos de ordenador tablet compatibles: AAUB P30, AAUB X11, ACEPAD A130, ACEPAD A140
+Número de teclas: 104
+Color: Negro
+Nombre de estilo: Juego
+Temática: Arcoíris
+Marca: TECKNET
+Descripción del teclado: Interruptor silencioso para juegos
+Usos recomendados para producto: Edición de fotografías, Edición de vídeo, Empresa, Personal, Uso diario
+Contenido de la caja: Reposamuñecas.
+Número de modelo: TK-KB002
+Nombre Modelo: TK-KB002
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Fabricante: TECKNET
+Descripción de la garantía: 24 meses
+Clasificación en los más vendidos de Amazon: nº215 en Videojuegos (Ver el Top 100 en Videojuegos)  nº9 en Teclados para Juegos de PC
+ASIN: B0D17C3ZVJ
+Opinión media de los clientes: 4.4               4.4 de 5 estrellas         
+
+                         (4,103)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.4 de 5 estrellas
+Material externo: Metal Acrilonitrilo butadieno estireno
+Material de la placa del teclado: Metal
+
+https://www.amazon.com/dp/B0D17C3ZVJ?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/714WvRlURgL._AC_SX425_.jpg
+
+11/5/2026, 12:14:31 p.m.

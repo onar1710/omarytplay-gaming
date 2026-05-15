@@ -1,0 +1,102 @@
+---
+interface Props {
+	title: string;
+	excerpt?: string;
+	image?: string;
+	showImage?: boolean;
+	imageMode?: 'cover' | 'contain';
+	imageHeightClass?: string;
+	slug: string;
+	date?: string;
+	category?: string;
+	tags?: string[];
+	brand?: string;
+	productType?: string;
+	reviewsCount?: number;
+}
+
+const {
+	title,
+	excerpt = '',
+	image,
+	showImage = true,
+	imageMode = 'cover',
+	imageHeightClass = 'h-40 sm:h-32 md:h-28',
+	slug,
+	date,
+	category,
+	tags = [],
+	brand = '',
+	productType = '',
+	reviewsCount = 0
+} = Astro.props;
+
+const tagsAttr = Array.isArray(tags)
+	? tags
+			.map((t) => (t ?? '').toString().trim().toLowerCase())
+			.filter(Boolean)
+			.join('|')
+	: '';
+
+const imageFitClass = imageMode === 'contain' ? 'object-contain' : 'object-cover';
+---
+
+<article 
+	class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col h-full"
+	data-article-card
+	data-brand={brand}
+	data-product-type={productType}
+	data-tags={tagsAttr}
+	data-reviews-count={reviewsCount}
+>
+	{showImage && image && (
+		<a href={slug} class="block overflow-hidden">
+			<img
+				src={image}
+				alt={title}
+				class={`w-full ${imageHeightClass} ${imageFitClass} bg-white hover:opacity-95 transition`}
+				loading="lazy"
+			/>
+		</a>
+	)}
+	<div class="p-3 flex-1 flex flex-col">
+		<div class="flex items-center gap-1 mb-1">
+			{category && (
+				<span class="text-[10px] font-semibold text-gaming-green-dark bg-gaming-green-primary/10 px-1.5 py-0.5 rounded-full">
+					{category}
+				</span>
+			)}
+			{date && (
+				<span class="text-[10px] text-gray-500">{date}</span>
+			)}
+		</div>
+		
+		<h3 class="text-base font-bold text-gray-900 mb-1 leading-tight">
+			<a href={slug} class="hover:text-gaming-green-dark transition-colors">
+				{title}
+			</a>
+		</h3>
+		
+		{excerpt && (
+			<p class="text-gray-600 text-sm mb-2 line-clamp-2 flex-1 leading-relaxed">{excerpt}</p>
+		)}
+		
+		{tags.length > 0 && (
+			<div class="flex flex-wrap gap-0.5 mb-2">
+				{tags.slice(0, 2).map(tag => (
+					<span class="text-[10px] text-gray-500 bg-gray-100 px-1.5 py-0.5 rounded">{tag}</span>
+				))}
+			</div>
+		)}
+		
+		<a 
+			href={slug} 
+			class="inline-flex items-center text-xs text-gaming-green-dark font-semibold hover:underline mt-auto"
+		>
+			Leer más
+			<svg class="w-3 h-3 ml-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+				<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+			</svg>
+		</a>
+	</div>
+</article>

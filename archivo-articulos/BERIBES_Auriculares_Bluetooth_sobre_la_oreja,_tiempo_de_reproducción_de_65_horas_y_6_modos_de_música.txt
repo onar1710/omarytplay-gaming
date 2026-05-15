@@ -1,0 +1,108 @@
+BERIBES Auriculares Bluetooth sobre la oreja, tiempo de reproducción de 65 horas y 6 modos de música ecualizados, auriculares inalámbricos con micrófono, estéreo de alta fidelidad plegables y ligeros, graves profundos para el hogar, oficina, teléfono celular, PC, etc.
+
+ASIN: B09LYF2ST7
+
+US$19.97
+
+4.5 de 5
+(54,219)
+
+BERIBES
+
+Disponible
+
+Electrónica > Audífonos, auriculares y accesorios > Audífonos > Audífonos Externos
+
+🔥【3 modos de música opcionales】Adoptada la unidad de sonido dinámico dual de 1.575 in y 3 modos de ecualización, los auriculares inalámbricos Bluetooth negros BERIBES nacieron para audiófilos. Simplemente cambia los auriculares entre sonido equilibrado, graves extra potentes y modos de mejora de agudos medios. No importa si prefieres rock, jazz, Rhythm & Blues o música clásica, BERIBES siempre se ha comprometido a proporcionar a nuestros clientes una mejor calidad de sonido como el punto focal de nuestra ingeniería.
+🔥【65 horas de reproducción】Tecnología de bajo consumo de energía aplicada, los auriculares Bluetooth BERIBES con batería integrada de 500 mAh pueden reproducir continuamente más de 65 horas, en espera más de 950 horas después de una carga completa. Mediante el cable de audio de 0.138 in incluido, los auriculares inalámbricos sobre la oreja se pueden cambiar fácilmente al modo con cable cuando se apagan. Ya no hay problema de escasez de energía
+🔥【Comodidad durante todo el día】Hecho con materiales de primera calidad, los auriculares inalámbricos BERIBES de 0.4 libras para el trabajo son los auriculares más ligeros del mercado. La diadema ajustable hace que sea fácil adaptarse a todos los tamaños de cabezas sin dolores. Las orejeras de proteína viscoelástica más suaves y cómodas protegen tu oído a largo plazo
+🔥【Último Bluetooth 5.1 y micrófono】Lleva el último chip Bluetooth 5.1, después del arranque, 1-3 segundos para emparejar rápidamente el Bluetooth. Los auriculares Bluetooth Beribes con micrófono tienen un rango de transmisor más rápido y estable de hasta 33 pies. Dos dispositivos inteligentes se pueden conectar a los auriculares Beribes al mismo tiempo, te permite recoger una llamada desde tu teléfono cuando ves películas en tu iPad sin cambiar
+🔥【Protección después de la venta】El paquete incluye un auricular plegable de graves profundos, bolsa de transporte, cable de audio de respaldo de 0.138 in, cable de carga USB y manual de usuario (idioma español no garantizado). Proporciona un año de garantía de devolución de dinero y tres años de garantía, soporte de usuario sin preocupaciones de por vida, ponte en contacto con nosotros en cualquier momento si tienes alguna pregunta sobre el producto, te responderemos en 10 horas
+
+Marca: BERIBES
+Número de modelo: WH202A
+Nombre Modelo: WH202A
+Contenido de la caja: Blu-ray
+Descripción del rango de edad: Adolescente y superior
+Descripción de la garantía: 12 meses
+Tipo de embalaje: Retail Packaging
+Número de serie: 202
+UPC: 739750147627
+Fabricante: BERIBES
+Certificación de prueba externa: yes
+Nombre Tipo Artículo: Auriculares inalámbricos Bluetooth sobre la oreja
+Está autografiado: No
+Clasificación en los más vendidos de Amazon: nº58 en Electrónica (Ver el Top 100 en Electrónica)  nº3 en Audífonos Externos
+ASIN: B09LYF2ST7
+Opinión media de los clientes: 4.5               4.5 de 5 estrellas         
+
+                         (54,219)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.5 de 5 estrellas
+Colocación de los auriculares: Por encima de la oreja
+Factor de forma de los auriculares: Por Arriba de la Oreja
+Forma del auricular: Sobre la oreja
+Color: Negro
+Nombre de estilo: Auriculares Bluetooth sobre la oreja inalámbricos con micrófono
+Color de la funda de transporte: Negro
+Temática: Música, llamada y otros
+Personaje: Auriculares Bluetooth sobre la oreja inalámbricos con micrófono
+Tiempo de carga de la pila o batería: 2,5 Horas
+Duración media de la batería/pila: 65 Horas
+Unidad de medida para impedancia: 32 Ohmios
+Control de ruidos: Aislamiento Acústico
+Sensibilidad: 116,4 dB
+Tipo de controlador de audio: Controlador dinámico
+Tamaño del controlador de audio: 40 Milímetros
+Rango de frecuencia: 20 Hz - 30000 Hz
+Material externo: Metal, Plástico
+Usos específicos del producto: Deporte, Música, Viaje
+Usos recomendados para producto: Música, Llamadas, Viajes
+Dispositivos compatibles: Dispositivos con Bluetooth
+Característica Cable: Desmontable
+Nivel de resistencia al agua: No resistente al agua
+Material de la funda de transporte: Lo más probable es que un material duradero como nailon, poliéster o cuero.
+Características del producto: 6 modos de ecualización, 65 horas de reproducción de graves inmersivos, Carga rápida USB, diseño elástico ajustable y plegable, Compatibilidad móvil, computadora u otra amplia compatibilidad, Conexión de cable de audio inalámbrica o de 0.138 in, conexión de emparejamiento rápido estable Bluetooth 6.0, Ligero 0.38 libras, diálogo de micrófono integrado
+Total Puertos USB 2.0: 1
+Conector de audio (jack): Enchufe de 3.5 mm
+Tecnología de conexión: Alámbrico, Inalámbrico
+Tecnología inalámbrica: Bluetooth
+Rango de Bluetooth: 10 Metros
+Versión Bluetooth: 6.0
+Tipo de control: Control con pulsador
+Método de control: Botón pulsador
+Tipo de controlador: Botón
+Total del paquete según la medida elegida para referenciar precio: 1 Conteo
+
+https://www.amazon.com/dp/B09LYF2ST7?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71F2ccIPPLL._AC_SX425_.jpg
+
+11/5/2026, 4:41:59 p.m.

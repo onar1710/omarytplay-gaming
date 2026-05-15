@@ -1,0 +1,105 @@
+Logitech Ratón inalámbrico M185, 2.4 GHz con mini receptor USB, duración de la batería de 12 meses, seguimiento óptico de 1000 DPI, PC/Mac/computadora portátil ambidiestro, color gris Swift
+
+ASIN: B004YAVF8I
+
+US$14.90
+
+4.5 de 5
+(41,866)
+
+Logitech
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Accesorios para Computadora > Teclados, Mouse y Periféricos > Mouse
+
+Ratón compacto: con una forma cómoda y contorneada, este mouse inalámbrico ambidiestro Logitech se siente muy bien en la mano derecha o izquierda y es muy superior a un panel táctil
+Duradero y fiable: este mouse inalámbrico USB cuenta con una rueda de desplazamiento línea por línea, hasta 1 año de duración de la batería (2) gracias a una función de modo de suspensión inteligente, y viene con la batería AA incluida
+Compatibilidad universal: tu mouse Logitech funciona con tu PC con Windows, Mac o computadora portátil, por lo que no importa qué tipo de computadora tengas hoy o compres mañana, tu mouse será compatible
+Simplicidad Plug and Play: simplemente conecte el pequeño receptor nano USB y comience a trabajar en segundos con una conexión fuerte y confiable al mouse inalámbrico de su computadora de hasta 33 pies/32.8 ft (5)
+Mejor que el panel táctil: Haga más cosas agregando M185 a su computadora portátil; según un estudio reciente, los usuarios de computadoras portátiles que eligieron este mouse sobre un panel táctil fueron un 50% más productivos (3) y trabajaron un 30% más rápido (4)
+Pequeño y portátil: el tamaño compacto y el suave control del cursor hacen que este mouse sea adecuado para manos pequeñas a medianas, espacios de trabajo u oficinas reducidos y escritorios ocupados
+Las piezas de plástico en M185 incluyen plástico reciclado posconsumo certificado (77% para negro y 49% para carbón/gris, negro/azul brillante y negro/rojo brillante (6))
+Huella de carbono del producto: 8.8 lbs CO2e
+Nota: En el caso del ratón inalámbrico, el receptor USB se proporcionará dentro o junto con el mouse
+Conectar y usar inalámbrico: obtenga una conexión confiable desde un conveniente nano receptor que permanece en su computadora
+Duración de la batería de 1 año: Vaya por un año completo sin cambiar la batería (la duración de la batería puede variar según el usuario y las condiciones informáticas)
+Logitech Fiabilidad: fabricado por el líder mundial para ratones y respaldado por una garantía limitada de hardware de 3 años
+Forma contorneada: te da más comodidad y control
+Para computadoras Windows y Mac: sin problemas de software o configuración: comience a usar el mouse de inmediato
+
+Logitech Ratón inalámbrico M185. Un mouse simple y confiable con conexión inalámbrica plug-and-play, una duración de la batería de 1 año y garantía limitada de hardware de 3 años. (La vida útil de la batería puede variar según las condiciones del usuario y de la computación). Requisitos del sistema: Windows Vista Windows 7 Windows 8 Windows 10 | Mac OS X 10.5 o posterior|Chrome OS|Linux kernel 2.6+|Puerto USB.
+
+Tecnología de conexión: USB
+Características del producto: Inalámbrico
+Detección Movimiento: Óptica
+Cantidad de botones: 1
+Orientación de la manecilla: Ambidiestra
+Dispositivos compatibles: Ordenador de sobremesa
+Sistema operativo: Mac OS X
+Duración media de la batería/pila: 12 Meses
+Número Pilas: 1 AA necesaria(s), incluida(s)
+Plataforma de hardware: Mac, PC
+Fuente de energía: A Batería
+Sensibilidad máxima del ratón: 1000 Puntos por pulgada
+Versión mínima requerida del sistema operativo: ChromeOS 137, Mac OS 13 Ventura, Windows 11
+Rango: Pies
+Color: Swift Gris
+Nombre de estilo: Receptor USB
+Peso del producto: 30 Gramos
+Dimensiones del artículo L x A: 1,54"l. x 3,89"an. pulgadas
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Marca: Logitech
+Nombre Modelo: 910-002225
+Usos recomendados para producto: Personal
+Número de modelo: 910-002225
+Contenido de la caja: Periféricos de computadora^Ratones^Ratones de computadora^
+Baterías/pilas incluidas: Sí
+¿Se necesitan baterías?: Sí
+Fabricante: Logitech, Inc
+UPC: 097855074126
+Número de identificación de comercio global: 00097855074126
+Número de pieza del fabricante: 910-002225
+Descripción de la garantía: 3 años limitado
+Nombre Tipo Artículo: Ratón inalámbrico Logitech M185 (910-002225)
+Clasificación en los más vendidos de Amazon: nº1 en Mouse
+ASIN: B004YAVF8I
+Opinión media de los clientes: 4.5               4.5 de 5 estrellas         
+
+                         (41,866)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.5 de 5 estrellas
+Material externo: Metal
+
+https://www.amazon.com/-/es/Logitech-inal%C3%A1mbrico-seguimiento-computadora-ambidiestro/dp/B004YAVF8I/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_3/130-6699452-6430747?pd_rd_w=MdX6N&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=THHC36MR8D5GME9NDTPN&pd_rd_wg=JuPCu&pd_rd_r=802b6912-79bd-46b7-9d8f-e66af8a11c4e&pd_rd_i=B004YAVF8I&th=1
+
+https://m.media-amazon.com/images/I/51WN5aXZWIL._AC_SX425_.jpg
+
+11/5/2026, 12:40:28 a.m.

@@ -1,0 +1,97 @@
+AOC Gaming Q27G41ZE - Monitor de juegos de 27 pulgadas QHD IPS 2560x1440, 240Hz 0.3ms MPRT, sin marco en 3 lados, 1x HDMI 2.0, 1x Display Port, compatible con G-Sync, HDR, 3 años sin punto brillante
+
+ASIN: B0FF5HXGJK
+
+US$159.99
+
+4.6 de 5
+(258)
+
+AOC
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Monitores
+
+Pantalla IPS QHD de 27": disfrute de detalles impresionantes y colores vibrantes con una resolución Quad HD de 2560x1440 en un panel IPS de 27 pulgadas, ofreciendo amplios ángulos de visión y una calidad de imagen precisa.
+FRECUENCIA DE ACTUALIZACIÓN DE 240 HZ Y TIEMPO DE RESPUESTA DE 0.3 MS: Lleva el juego competitivo al siguiente nivel con una frecuencia de actualización ultrarrápida de 240 Hz (a través de DisplayPort) y un tiempo de respuesta ultrarrespondente de 0.3 ms MPRT para un mínimo de desenfoque y máxima claridad.
+SOPORTE ADAPTIVO-SYNC: Di adiós al desgarro de pantalla y al retraso de entrada con Adaptive-Sync para un rendimiento fluido e ininterrumpido en las GPU AMD y NVIDIA.
+MONTAJE VESA Y AJUSTE DE INCLINACIÓN: Personaliza tu configuración con un rango de inclinación de -3° a +21° y soporte de montaje VESA de 100 x 100 mm para un posicionamiento ergonómico.
+CARACTERÍSTICAS DE JUEGO MEJORADAS: Incluye control de sombra, preajustes de modo de juego y un menú OSD gráfico fácil de usar para un ajuste rápido e intuitivo del rendimiento.
+Alto brillo y contraste: brillo de 300 nits y una relación de contraste de 1000:1 ofrecen imágenes vibrantes y negros ricos en cualquier entorno.
+Conectividad versátil: cuenta con 1 puerto DisplayPort 1.4 y 2 puertos HDMI 2.0, junto con salida de audio para una integración perfecta en cualquier configuración de juego.
+DISEÑO ELEGANTE SIN MARCO: Diseño de tres lados sin marco con un acabado texturizado en negro y rojo para una estética de juegos moderna e inmersiva.
+
+El AOC GAMING Q27G41ZE está diseñado para jugadores que exigen alta resolución, alta velocidad y alta precisión. Con un panel IPS de 27" con resolución QHD de 2560x1440, esta pantalla ofrece una experiencia visual más nítida e inmersiva, mientras que una frecuencia de actualización de 240 Hz y MPRT de 0.3 ms garantizan una respuesta de élite. Disfruta de una acción suave y sin tartamudeos gracias a la tecnología Adaptive-Sync, mientras que las funciones de juego integradas de AOC, como los ajustes preestablecidos del modo de juego, el control de sombras y un OSD gráfico intuitivo, te permiten ajustar el rendimiento sobre la marcha. Con un diseño sin marco de 3 caras, compatibilidad de montaje VESA y ajuste de inclinación, este monitor ofrece atractivo estético y flexibilidad ergonómica. Ya sea que estés inmerso en los deportes electrónicos competitivos o explorando mundos detallados, el Q27G41ZE ofrece el color, la claridad y el control que necesitas.
+
+Ratio de aspecto: 16:09
+Acabado de la pantalla: Brillante
+Contraste: 1000:1
+Frecuencia de refresco: 240 Hz
+Tipo de pantalla: LED
+Tecnología de pantalla: IPS, QHD
+Brillo: 300 candela_per_square_meter
+Pantalla a color: Sí
+Tecnología de mejora de la calidad de imagen: IPS, sincronización adaptativa
+Tamaño de pantalla: 27 Pulgadas
+Dimensiones del artículo (profundidad x ancho x alto): 7,46"prof. x 24,17"an. x 17,7"al. pulgadas
+Unidad de peso: 6,15 Kilogramos
+Resolución: QHD Ultra Wide 1440p
+Resolución máxima: 2560 x 1440 Pixels
+Resolución de pantalla: 2560x1440
+Puertos HDMI: 2
+Salidas de vídeo: 3
+Características del producto: Filtro de luz azul, Inclinación Ajustable, Sin marco, Sin parpadeo, Sincronización adaptable
+Color: Negro
+Tipo de soporte vesa: Montaje en Bastidor
+Dispositivos compatibles: Ordenador de escritorio, Ordenador portátil, Smartphone, Tablet, Videoconsola
+Marca: AOC
+Número de modelo: Q27G41ZE
+Nombre Modelo: Q27G41ZE
+Descripción de la garantía: 3 Años Fabricante
+UPC: 685417742783
+Fabricante: AOC
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Clasificación en los más vendidos de Amazon: nº805 en Electrónica (Ver el Top 100 en Electrónica)  nº28 en Monitores de Computadora
+ASIN: B0FF5HXGJK
+Opinión media de los clientes: 4.6               4.6 de 5 estrellas         
+
+                         (258)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.6 de 5 estrellas
+Tecnología de conexión: HDMI, DisplayPort
+Interfaz Hardware: DisplayPort, HDMI
+Adaptive Sync: Compatible con G-Sync, FreeSync
+
+https://www.amazon.com/dp/B0FF5HXGJK?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71svBc2TCpL._AC_SX425_.jpg
+
+11/5/2026, 4:10:23 p.m.

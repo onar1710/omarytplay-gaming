@@ -1,0 +1,94 @@
+Logitech G203 - Mouse cableado para juegos, 8,000 DPI, efecto óptico arcoíris LIGHTSYNC RGB, 6 botones programables, memoria integrada, mapeo de pantalla, compatible con computadoras y laptops PC/Mac
+
+ASIN: B07YN73XN6
+
+US$23.99
+
+4.6 de 5
+(19,155)
+
+Logitech G
+
+Disponible
+
+Videojuegos > PC > Accesorios > Ratones para Juegos
+
+Da el salto al nivel gamer con el sensor óptico de 8,000 DPI sin filtrado ni suavizado para mayor control y precisión en comparación con los ratones de computadora estándar, gracias al mouse con cable G203
+Personaliza la iluminación RGB del mouse gamer G203 a través de Logitech G HUB con colores, ajustes preestablecidos o tus propios diseños; sincronízalo con otros equipos LIGHTSYNC, haz que reaccione a los cambios de color en pantalla o que parpadee al ritmo de la música para una experiencia inmersiva
+El diseño de seis botones ofrece comodidad y control; con Logitech G HUB, asigna comandos, controles o combinaciones de teclas para personalizar y simplificar tu experiencia de juego
+Con el software Logitech G HUB, personaliza la configuración de sensibilidad de este mouse gamer para PC según tu estilo de juego y cambia rápidamente entre hasta 5 ajustes de DPI con el botón central de ciclo de DPI
+Los botones primarios mecánicos están tensados con resortes de metal duraderos para un rendimiento y una respuesta confiables, con clics precisos y retroalimentación nítida
+Conexión mediante USB Tipo A; longitud del cable: 6.89 ft (2.1 m)
+
+G203 LIGHTSYNC está listo para jugar con un sensor de 8.000 DPI y un RGB LIGHTSYNC vibrante y personalizable. LIGHTSYNC RGB se puede personalizar con efectos de onda de color o patrones en ~ 16. 8 millones de colores para adaptarse a tu estilo de juego, configuración y estado de ánimo. * Un diseño clásico de 6 botones te lleva directamente al juego y se puede programar para simplificar tareas. G203 está diseñado para maximizar la diversión en tu juego. * LIGHTSYNC RGB se puede personalizar con efectos de onda de color o patrones en ~ 16. 8 millones de colores para adaptarse a tu estilo de juego, configuración y estado de ánimo. *
+
+ASIN: B07YN73XN6
+Baterías/pilas incluidas: Sí
+Cantidad de botones: 6
+Características del producto: Iluminación RGB Lightsync
+Clasificación en los más vendidos de Amazon: nº169 en Videojuegos (Ver el Top 100 en Videojuegos)  nº12 en Consolas, Juegos y Accesorios de Mac  nº17 en Ratones para Juegos de PC
+Color: Blanco
+Contenido de la caja: Manual de usuario
+Descripción de la garantía: 2 años de garantía limitada de hardware
+Detección Movimiento: Óptica
+Dimensiones del artículo L x A: 1,5"l. x 2,4"an. pulgadas
+Dispositivos compatibles: Ordenador de sobremesa
+Fabricante: Logitech
+Fuente de energía: Eléctrico con cable
+Marca: Logitech G
+Material externo: Metal
+Nombre Modelo: Logitech G 203 HERO LightSync - Blanco
+Nombre de estilo: Solo ratón
+Número de identificación de comercio global: 00097855155955
+Número de modelo: 910-005791
+Número de pieza del fabricante: 910-005791
+Opinión media de los clientes: 4.6               4.6 de 5 estrellas         
+
+                         (19,155)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.6 de 5 estrellas
+Orientación de la manecilla: Derecha
+Patrón: Ratón
+Plataforma de hardware: Mac, PC
+Rango: 16.4 ft
+Sensibilidad máxima del ratón: 8000 Puntos por pulgada
+Sistema operativo: macOS, Windows
+Tecnología de conexión: USB
+Temática: Gaming
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+UPC: 097855155955
+Usos recomendados para producto: Videojuegos
+¿Se necesitan baterías?: No
+
+https://www.amazon.com/-/es/Logitech-G203-programables-compatible-computadoras/dp/B07YN73XN6/ref=sr_1_3?crid=2H2K9BF6YJE2K&dib=eyJ2IjoiMSJ9.Z4tQGDEHRRr4n4Sk-Q0fz8EkqiQP_3vRss0Ej0YMezypkj4U7l6vFngsygPMuwAsCeiQVuNeSFLokQvImAefIb_jmY9C1H41CkzhJhWVXQG37RwIoy4ZltJt0FHNMKUZsOHi24dJEHnbEhcI3OYP9MskhYN8-Z-Wy6y7kqoID04fWx8iM6vUJfgwgYQlgjR6kpC2A4ZRvrIlHsbES02mhDeM9aPQX9qmX-upRT5geMw.JJUko54d9JOUSjJW2zHz0C3QjauyzeXspxYuRe5aF-k&dib_tag=se&keywords=logitech-g203&qid=1778454401&sprefix=%2Caps%2C233&sr=8-3&th=1
+
+https://m.media-amazon.com/images/I/512M0CAOftL._AC_SY300_SX300_QL70_FMwebp_.jpg
+
+10/5/2026, 11:39:55 p.m.

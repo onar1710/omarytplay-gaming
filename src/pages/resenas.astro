@@ -1,0 +1,143 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import CategoryLayout from '../layouts/CategoryLayout.astro';
+import CategoryGrid from '../components/CategoryGrid.astro';
+
+const heroImage = '/imagen/imagen-categorias/resena-categoria.jpg';
+
+const entries = await getCollection('resenas');
+const safeEntries = entries.filter((entry: CollectionEntry<'resenas'>): entry is CollectionEntry<'resenas'> => Boolean(entry?.data));
+
+const normalizeTag = (value: unknown) => String(value ?? '').trim().toLowerCase();
+
+const tagOptions = new Map<string, string>();
+for (const entry of safeEntries) {
+	for (const t of entry.data.tags ?? []) {
+		const label = String(t ?? '').trim();
+		const value = normalizeTag(label);
+		if (!value) continue;
+		if (!tagOptions.has(value)) tagOptions.set(value, label);
+	}
+}
+
+const sortedTagOptions = Array.from(tagOptions.entries()).sort((a, b) =>
+	a[1].localeCompare(b[1], 'es', { sensitivity: 'base' })
+);
+
+const articles = safeEntries.map((entry: CollectionEntry<'resenas'>) => ({
+  title: entry.data.title,
+  excerpt: entry.data.description ?? '',
+  image: entry.data.heroImage,
+	imageMode: 'contain',
+	imageHeightClass: 'h-32 sm:h-28 md:h-24',
+  slug: `/resenas/${entry.slug}`,
+  category: 'Reseñas',
+  tags: entry.data.tags ?? [],
+	brand: (entry.data.tags?.[0] ?? '').toString(),
+	productType: (entry.data.productType ?? '').toString(),
+	reviewsCount: entry.data.reviewsCount ?? 0
+}));
+
+---
+
+<CategoryLayout 
+  title="Reseñas" 
+  description="Análisis y reseñas detalladas de los mejores productos gaming, periféricos, hardware y accesorios. Opiniones honestas y pruebas de rendimiento."
+  heroImage={heroImage}
+>
+	<div slot="heroControls" class="mt-5">
+		<div class="max-w-5xl mx-auto text-center">
+			<div class="flex flex-wrap justify-center items-end gap-3">
+				<div class="min-w-[160px] text-left">
+				<label for="filter-brand" class="block text-xs font-semibold text-white/90 mb-1">Por marca</label>
+				<select id="filter-brand" class="h-10 w-full rounded-md border border-white bg-white px-3 text-sm text-gray-900 shadow-sm">
+					<option value="">Todas</option>
+					<option value="Logitech">Logitech</option>
+				</select>
+				</div>
+				<div class="min-w-[180px] text-left">
+				<label for="filter-type" class="block text-xs font-semibold text-white/90 mb-1">Tipo de producto</label>
+				<select id="filter-type" class="h-10 w-full rounded-md border border-white bg-white px-3 text-sm text-gray-900 shadow-sm">
+					<option value="">Todos</option>
+					{sortedTagOptions.map(([value, label]) => (
+						<option value={value}>{label}</option>
+					))}
+				</select>
+				</div>
+				<div class="min-w-[190px] text-left">
+				<label for="sort-by" class="block text-xs font-semibold text-white/90 mb-1">Por mayor valoraciones</label>
+				<select id="sort-by" class="h-10 w-full rounded-md border border-white bg-white px-3 text-sm text-gray-900 shadow-sm">
+					<option value="default">Relevancia</option>
+					<option value="reviews-desc">Mayor valoraciones</option>
+				</select>
+				</div>
+				<button id="filters-reset" type="button" class="h-10 rounded-md bg-white px-4 text-sm font-semibold text-gray-900 shadow-sm hover:bg-white/90">
+				Limpiar
+				</button>
+			</div>
+		</div>
+	</div>
+
+	<CategoryGrid articles={articles} columns={5} />
+</CategoryLayout>
+
+<script>
+	const brandSelect = document.getElementById('filter-brand') as HTMLSelectElement | null;
+	const typeSelect = document.getElementById('filter-type') as HTMLSelectElement | null;
+	const sortSelect = document.getElementById('sort-by') as HTMLSelectElement | null;
+	const resetBtn = document.getElementById('filters-reset') as HTMLButtonElement | null;
+	const grid = document.querySelector('.grid') as HTMLElement | null;
+
+	function normalize(value: unknown) {
+		return String(value ?? '').trim().toLowerCase();
+	}
+
+	function getCards() {
+		return Array.from(document.querySelectorAll('[data-article-card]')) as HTMLElement[];
+	}
+
+	function applyFilters() {
+		const selectedBrand = normalize(brandSelect?.value);
+		const selectedType = normalize(typeSelect?.value);
+		const cards = getCards();
+
+		for (const card of cards) {
+			const cardBrand = normalize(card.getAttribute('data-brand'));
+			const cardTags = normalize(card.getAttribute('data-tags'));
+			const matchBrand = !selectedBrand || cardBrand === selectedBrand;
+			const matchType = !selectedType || cardTags.split('|').includes(selectedType);
+			card.style.display = matchBrand && matchType ? '' : 'none';
+		}
+
+		applySort();
+	}
+
+	function applySort() {
+		if (!grid) return;
+		const sortValue = sortSelect?.value ?? 'default';
+		const cards = getCards().filter((el) => el.style.display !== 'none');
+		if (sortValue !== 'reviews-desc') return;
+
+		cards.sort((a, b) => {
+			const ar = Number(a.getAttribute('data-reviews-count') || 0);
+			const br = Number(b.getAttribute('data-reviews-count') || 0);
+			return br - ar;
+		});
+
+		for (const card of cards) {
+			grid.appendChild(card);
+		}
+	}
+
+	brandSelect?.addEventListener('change', applyFilters);
+	typeSelect?.addEventListener('change', applyFilters);
+	sortSelect?.addEventListener('change', applyFilters);
+	resetBtn?.addEventListener('click', () => {
+		if (brandSelect) brandSelect.value = '';
+		if (typeSelect) typeSelect.value = '';
+		if (sortSelect) sortSelect.value = 'default';
+		applyFilters();
+	});
+
+	applyFilters();
+</script>

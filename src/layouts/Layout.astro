@@ -1,0 +1,289 @@
+---
+import '../styles/global.css';
+import Seo from '../components/Seo.astro';
+import Menu from '../components/Menu.astro';
+import Footer from '../components/Footer.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+const { seo } = Astro.props;
+
+const lanzamientosEntries = (await getCollection('lanzamientos')) as CollectionEntry<'lanzamientos'>[];
+const topBarItems = [...lanzamientosEntries]
+	.sort((a, b) => {
+		const ap = a.data.pubDate ? a.data.pubDate.getTime() : 0;
+		const bp = b.data.pubDate ? b.data.pubDate.getTime() : 0;
+		return bp - ap;
+	})
+	.slice(0, 12)
+	.map((entry) => ({
+		title: entry.data.title,
+		href: `/lanzamientos/${entry.slug}`
+	}));
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/logo.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<Seo {...seo} />
+		
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+		
+		<style>
+			@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap');
+
+			:root {
+				--font-sans: 'Segoe UI', 'SF Pro Display', system-ui, sans-serif;
+				--font-condensed: 'Roboto Condensed', 'Segoe UI Condensed', system-ui, sans-serif;
+				--gaming-green-primary: #39FF14;
+			}
+
+			html,
+			body {
+				margin: 0;
+				width: 100%;
+				height: 100%;
+			}
+
+			.top-categories-bar {
+				background-color: var(--gaming-green-primary);
+				border-bottom: 2px solid #32CD32;
+			}
+
+			@media screen and (max-width: 768px) {
+				.top-categories-bar {
+					height: auto;
+				}
+
+				.top-categories-bar > div > div {
+					height: 2rem;
+					padding: 0.25rem;
+				}
+
+				.category-link {
+					font-size: 12px !important;
+					padding: 3px 6px !important;
+					letter-spacing: 0.25px !important;
+				}
+
+				.separator {
+					font-size: 12px;
+				}
+			}
+
+			.category-link {
+				background: linear-gradient(
+					135deg,
+					#1a1a1a 0%,
+					#4a4a4a 25%,
+					#1a1a1a 50%,
+					#4a4a4a 75%,
+					#1a1a1a 100%
+				);
+				background-size: 200% 200%;
+				-webkit-background-clip: text;
+				background-clip: text;
+				-webkit-text-fill-color: transparent;
+				text-decoration: none;
+				font-weight: 900;
+				font-size: 14px;
+				text-transform: uppercase;
+				letter-spacing: 0.5px;
+				transition: all 0.3s ease;
+				padding: 4px 8px;
+				border-radius: 4px;
+				animation: letter-pulse 2s ease-in-out infinite, metallic-shine 3s ease-in-out infinite;
+				position: relative;
+			}
+
+			.category-link::after {
+				content: '';
+				position: absolute;
+				width: 0;
+				height: 2px;
+				bottom: 0;
+				left: 0;
+				background: linear-gradient(
+					135deg,
+					#1a1a1a 0%,
+					#4a4a4a 25%,
+					#1a1a1a 50%,
+					#4a4a4a 75%,
+					#1a1a1a 100%
+				);
+				background-size: 200% 200%;
+				transition: width 0.3s ease;
+			}
+
+			.category-link:hover::after {
+				width: 100%;
+			}
+
+			.category-link:nth-child(1) {
+				animation-delay: 0s;
+			}
+
+			.category-link:nth-child(3) {
+				animation-delay: 0.3s;
+			}
+
+			.category-link:nth-child(5) {
+				animation-delay: 0.6s;
+			}
+
+			.category-link:hover {
+				background-color: rgba(0, 0, 0, 0.1);
+				transform: translateY(-2px) scale(1.05);
+				animation: none;
+			}
+
+			.separator {
+				animation: separator-pulse 2s ease-in-out infinite;
+			}
+
+			.separator:nth-child(2) {
+				animation-delay: 0.15s;
+			}
+
+			.separator:nth-child(4) {
+				animation-delay: 0.45s;
+			}
+
+			@keyframes letter-pulse {
+				0%, 100% {
+					opacity: 1;
+					transform: scale(1);
+				}
+				50% {
+					opacity: 0.8;
+					transform: scale(1.02);
+				}
+			}
+
+			@keyframes separator-pulse {
+				0%, 100% {
+					opacity: 0.5;
+				}
+				50% {
+					opacity: 1;
+				}
+			}
+
+			@keyframes metallic-shine {
+				0% {
+					background-position: 0% 50%;
+				}
+				50% {
+					background-position: 100% 50%;
+				}
+				100% {
+					background-position: 0% 50%;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<!-- Top Categories Bar -->
+		<div class="top-categories-bar">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="flex items-center justify-center h-8">
+					{topBarItems.length > 0 ? (
+						<div class="w-full max-w-6xl overflow-hidden">
+							<div class="topbar-marquee" aria-label="Últimos lanzamientos">
+								<div class="topbar-marquee-track">
+									{topBarItems.concat(topBarItems).map((item) => (
+										<a href={item.href} class="topbar-marquee-item">
+											<span class="topbar-pill">LANZAMIENTO</span>
+											<span class="topbar-title">{item.title}</span>
+										</a>
+									))}
+								</div>
+							</div>
+						</div>
+					) : (
+						<a href="/lanzamientos" class="category-link">Lanzamientos</a>
+					)}
+				</div>
+			</div>
+		</div>
+		<Menu />
+		<main class="min-h-screen">
+			<slot />
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.topbar-marquee {
+		overflow: hidden;
+		position: relative;
+		height: 32px;
+	}
+
+	.topbar-marquee-track {
+		display: flex;
+		align-items: center;
+		gap: 18px;
+		width: max-content;
+		animation: topbar-marquee-scroll 28s linear infinite;
+		will-change: transform;
+	}
+
+	.topbar-marquee-item {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+		text-decoration: none;
+		white-space: nowrap;
+		padding: 0 6px;
+	}
+
+	.topbar-marquee-item:hover .topbar-title {
+		text-decoration: underline;
+		text-decoration-color: rgba(0, 0, 0, 0.35);
+	}
+
+	@keyframes topbar-marquee-scroll {
+		0% {
+			transform: translateX(0);
+		}
+		100% {
+			transform: translateX(-50%);
+		}
+	}
+
+	.topbar-pill {
+		display: inline-flex;
+		align-items: center;
+		height: 18px;
+		padding: 0 10px;
+		border-radius: 9999px;
+		background: rgba(0, 0, 0, 0.85);
+		color: var(--gaming-green-primary);
+		font-weight: 900;
+		font-size: 11px;
+		letter-spacing: 0.8px;
+	}
+
+	.topbar-title {
+		color: #111827;
+		font-weight: 900;
+		font-size: 13px;
+		letter-spacing: 0.2px;
+		white-space: nowrap;
+	}
+
+	@media screen and (max-width: 768px) {
+		.topbar-title {
+			font-size: 12px;
+		}
+	}
+</style>

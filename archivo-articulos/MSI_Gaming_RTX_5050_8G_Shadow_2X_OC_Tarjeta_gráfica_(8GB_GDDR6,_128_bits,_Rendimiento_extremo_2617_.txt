@@ -1,0 +1,88 @@
+MSI Gaming RTX 5050 8G Shadow 2X OC Tarjeta gráfica (8GB GDDR6, 128 bits, Rendimiento extremo: 2617 MHz, DisplayPort x3 2.1a, HDMI 2.1b, Arquitectura NVIDIA Blackwell)
+
+ASIN: B0FFVFD58L
+
+COP1,117,064
+
+4.8 de 5
+(146)
+
+MSI
+
+Solo queda(n) 3 en stock (hay más unidades en camino).
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Tarjetas Gráficas
+
+Impulsado por la arquitectura NVIDIA Blackwell y DLSS 4
+Relojes de núcleo: Rendimiento extremo: 2617 MHz (MSI Center), Boost: 2602 MHz
+Ventilador TORX 5.0: Las aspas del ventilador conectadas por arcos de anillo trabajan para estabilizar y mantener un flujo de aire de alta presión
+Tubo de calor diseñado para una transferencia de calor eficiente, el tubo de calor extrae eficazmente la energía térmica de la GPU, mejorando el rendimiento general de enfriamiento
+Placa trasera de refuerzo: La placa trasera de refuerzo cuenta con una rejilla de ventilación que permite que el aire de escape pase directamente a través
+
+MSI SHADOW ofrece un diseño centrado en el rendimiento que ofrece la experiencia de juego que los jugadores desean, por lo que es la opción ideal al actualizar o construir una plataforma de juego.
+
+Coprocesador Gráfico: NVIDIA GeForce RTX 5050
+Memoria RAM Gráfica: 8 GB
+Velocidad Reloj GPU: 2617 MHz
+Interfaz Salida Vídeo: DisplayPort
+RAM Gráfica: GDDR6
+Dispositivos compatibles: Ordenador de escritorio
+Interfaz Tarjeta Gráfica: PCI Express
+Velocidad Reloj Memoria: 2617 MHz
+Número de ventiladores: 2
+Resolución máxima de pantalla: 3840 x 2160
+Resolución máxima de la pantalla: 3840x2160
+Dimensiones del artículo L x A: 7,8"l. x 4,7"an. pulgadas
+Marca: MSI
+Fabricante del procesador: NVIDIA
+Usos recomendados para producto: Tarjeta gráfica
+Contenido de la caja: Tarjeta gráfica; guía de instalación rápida (idioma español no garantizado).
+Nombre Modelo: Shadow 2X
+Descripción Gráficos: NVIDIA GeForce RTX 5050
+Fabricante: MSI
+UPC: 824142438336
+Número de pieza del fabricante: G5050-8S2C
+Número de modelo: RTX 5050 8G SHADOW 2X OC
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Descripción de la garantía: 3 Años Fabricante
+Peso del producto: 1,75 Libras
+Clasificación en los más vendidos de Amazon: nº184 en Tarjetas Gráficas para Computadoras
+ASIN: B0FFVFD58L
+Opinión media de los clientes: 4.8               4.8 de 5 estrellas         
+
+                         (146)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.8 de 5 estrellas
+
+https://www.amazon.com/dp/B0FFVFD58L?tag=omarytplay02-20
+
+https://m.media-amazon.com/images/I/71HQSXg4qVL._AC_SX425_.jpg
+
+11/5/2026, 2:23:41 p.m.

@@ -1,0 +1,92 @@
+---
+title: "ASRock PRO-650B: qué hacer si tu PC no enciende después de instalar la fuente"
+description: "Soluciona problemas de encendido con la fuente ASRock PRO-650B. Guía paso a paso para diagnosticar conexiones, cables CPU 8 pines, cortos y señales de falla antes de solicitar garantía."
+pubDate: 2026-05-06
+category: "Tutoriales"
+tags: ["ASRock PRO-650B"]
+heroImage: "/imagen-articulos/asrock-pro-650b-pc-no-enciende.jpg"
+author: "OMAR YT PLAY"
+productType: "ASRock PRO-650B"
+---
+
+Instalar una nueva fuente de poder como la ASRock PRO-650B y encontrarse con que el equipo no responde puede generar frustración inmediata. Antes de considerar que el componente llegó defectuoso o iniciar un proceso de devolución, es fundamental realizar una serie de verificaciones sistemáticas. La mayoría de los casos de encendido fallido tras un cambio de PSU responden a **errores de conexión, cables omitidos o configuraciones básicas** pasadas por alto durante la instalación.
+
+La ASRock PRO-650B es una unidad de 650W con certificación 80 Plus Bronze, diseñada para alimentar configuraciones de gama media con estabilidad. Sin embargo, al igual que cualquier fuente de poder, requiere que todos sus conectores estén correctamente asentados y que el sistema no presente cortocircuitos que activen las protecciones de seguridad. A continuación se presenta un protocolo de diagnóstico ordenado por prioridad, desde las verificaciones más simples hasta pruebas avanzadas de hardware.
+
+## Verificación inicial de alimentación básica
+
+El primer paso consiste en descartar problemas externos antes de abrir nuevamente el gabinete. Muchos usuarios overlook elementos básicos que impiden el flujo de energía hacia la unidad.
+
+**Interruptor trasero de la fuente**: La ASRock PRO-650B incluye un switch de encendido/apagado en su panel posterior. Verifica que esté en la posición **"I" (encendido)** y no en "O" (apagado). Es un error común tras instalar la fuente en el chasis, especialmente si el switch quedó accesible en una posición difícil de visualizar.
+
+**Cable de corriente y toma eléctrica**: Asegúrate de que el cable de alimentación C13 esté firmemente insertado tanto en la fuente como en el regleta o toma de pared. Prueba con otro cable si tienes disponible, ya que algunos cables genéricos presentan fallas internas. Verifica que la toma eléctrica tenga corriente conectando otro dispositivo.
+
+**Prueba de voltaje**: Si tienes acceso a un multímetro, puedes verificar que haya voltaje presente en los pines del cable de corriente. Sin embargo, este paso es opcional si cuentas con indicadores LED en la placa base que confirmen recepción de energía standby.
+
+## Revisión de conectores principales de alimentación
+
+Una vez confirmado que la fuente recibe corriente, el siguiente nivel de diagnóstico implica verificar que todos los conectores obligatorios estén correctamente insertados. La instalación apresurada suele omitir conectores secundarios o dejarlos mal asentados.
+
+**Conector ATX de 24 pines**: Este es el conector principal que alimenta la placa base. Debe insertarse completamente hasta escuchar un "click" de retención. **Verifica que ningún pin quede fuera del socket** y que el clip de seguridad esté trabado contra el conector hembra de la motherboard. Una conexión floja aquí resulta en absoluta ausencia de respuesta al presionar el botón de encendido.
+
+**Cable CPU de 8 pines (EPS12V)**: Este es el paso más crítico y frecuentemente olvidado. La ASRock PRO-650B incluye un conector EPS de 8 pines (divisible en 4+4) destinado exclusivamente a alimentar el procesador. Ubica el socket correspondiente en la esquina superior izquierda de la placa base (generalmente etiquetado como "CPU_PWR1" o similar). **Sin esta conexión, la placa no completará el POST** y el sistema no arrancará. Asegúrate de utilizar el cable correcto, no los conectores PCIe que comparten formato similar pero tienen pines diferentes.
+
+## Diagnóstico de componentes y periféricos
+
+Si los conectores principales están correctos pero la PC aún no enciende, el problema puede residir en componentes conectados que causan cortocircuitos o consumos anómalos.
+
+**Conectores PCIe de la tarjeta gráfica**: Las GPUs modernas requieren alimentación suplementaria de 6 u 8 pines (o múltiples). Verifica que los cables PCIe de la ASRock PRO-650B estén correctamente conectados a la tarjeta gráfica. **No utilices cables SATA o Molex adaptados** para alimentar la GPU, ya que esto puede activar protecciones de sobrecorriente en la fuente.
+
+**Botón power del gabinete y header frontal**: Desconecta temporalmente los cables del panel frontal (power switch, reset, LEDs) y realiza un puente manual entre los pines PWR_SW de la placa base usando un destornillador de punta plana. Si la PC enciende de esta manera, el problema reside en el botón físico del case o en la polaridad de los conectores frontales.
+
+**Configuración de memoria RAM**: Intenta el encendido con un solo módulo de RAM instalado en el slot DIMM_A2 (generalmente el segundo contando desde el CPU). Los módulos de memoria defectuosos o mal asentados pueden impedir el arranque. Limpia los contactos dorados con una goma de borrar si es necesario y verifica que encajen completamente hasta escuchar el click de los seguros laterales.
+
+## Detección de cortocircuitos y prueba mínima
+
+Cuando un sistema no muestra signos de vida ni siquiera para entrar al BIOS, existe la posibilidad de un cortocircuito entre la placa base y el gabinete, o un componente defectuoso que impide el arranque.
+
+**Prueba de encendido fuera del case**: Extrae la placa base del gabinete y colócala sobre una superficie no conductora (caja de cartón, tapete antiestático). Conecta únicamente: CPU con disipador, un módulo de RAM, y la GPU si el procesador no cuenta con gráficos integrados. Conecta los cables ATX 24 pines, CPU 8 pines y PCIe si aplica. **Si el sistema arranca fuera del gabinete**, existe un cortocircuito con los standoffs metálicos o el panel trasero del case.
+
+**Verificación de standoffs**: Asegúrate de que los tornillos separadores (standoffs) coincidan exactamente con los orificios de la placa base. Un standoff adicional sin tornillo puede crear un corto contra la soldadura de la motherboard.
+
+**Prueba mínima de componentes**: Desconecta todos los periféricos no esenciales: unidades SSD/HDD adicionales, ventiladores extra (deja solo el del CPU), iluminación RGB, y dispositivos USB. Intenta el encendido con la configuración más básica posible. Si funciona, reconecta componentes uno por uno hasta identificar el causante del fallo.
+
+## Señales de una unidad defectuosa
+
+Aunque la ASRock PRO-650B pasa controles de calidad rigurosos, es posible recibir una unidad con fallo de fábrura. Ciertos síntomas indican daño interno que requiere reemplazo bajo garantía.
+
+**Indicadores críticos de falla**: Un olor a quemado o componente electrónico recalentado al conectar la fuente indica daño en los condensadores o circuitos internos. Los **chasquidos o pitidos repetitivos** provenientes de la unidad sugieren protecciones activándose por fallo de voltaje. Si los ventiladores giran un instante y se detienen inmediatamente, o si no hay absolutamente ninguna señal de vida ni siquiera tras verificar todas las conexiones anteriores, la unidad probablemente esté dañada.
+
+**Prueba con multímetro**: Si tienes conocimientos técnicos, puedes verificar voltajes en el conector ATX 24 pines buscando el cable verde (PS_ON) y cualquier cable negro (tierra). Al puentear estos cables con un clip, la fuente debería encender sus ventiladores si está operativa. **No realices esta prueba si deseas mantener la garantía**, ya que implica manipulación interna.
+
+## Proceso de garantía y soporte técnico
+
+La línea PRO de fuentes ASRock incluye **cobertura de garantía de 3 años** desde la fecha de compra. Antes de contactar soporte, documenta todos los pasos de diagnóstico realizados, fotografías de las conexiones y el número de serie ubicado en la etiqueta lateral de la unidad.
+
+Para iniciar una reclamación de garantía, visita el portal oficial de ASRock y localiza la sección de soporte para la serie PRO. Necesitarás la factura de compra y una descripción detallada del comportamiento observado. **No intentes reparar la fuente por tu cuenta**, ya que esto anulará la garantía y puede resultar peligroso dado los altos voltajes almacenados en los condensadores internos incluso desconectada.
+
+## Conclusión
+
+Diagnosticar una PC que no enciende tras instalar la ASRock PRO-650B requiere paciencia y un enfoque metódico. La mayoría de los casos se resuelven verificando el **cable CPU de 8 pines olvidado**, el switch trasero apagado o el botón frontal mal conectado. Solo después de descartar todas las variables de instalación debe considerarse un defecto de fábrica. Mantener la calma y seguir un checklist ordenado ahorra tiempo innecesario en devoluciones y garantiza que el sistema funcione correctamente una vez identificado el punto de falla.
+
+## Preguntas frecuentes
+
+**¿Por qué los ventiladores giran un segundo y se apagan con la ASRock PRO-650B?**
+
+Este comportamiento suele indicar protección de sobrecorriente activada por un cortocircuito, conexión incorrecta de pines frontales, o alimentación insuficiente al CPU por cable EPS desconectado. Verifica especialmente el conector de 8 pines cerca del socket del procesador.
+
+**¿Es normal que la fuente haga ruido al encender?**
+
+Un "click" suave al conectar el cable de corriente es normal (relé de protección), pero zumbidos continuos, chasquidos repetitivos o pitidos agudos indican falla interna. Desconecta inmediatamente si observas estos síntomas.
+
+**¿Puedo usar cables modulares de otra marca con la PRO-650B?**
+
+No se recomienda. Los cables modulares no son estandarizados entre fabricantes. Utiliza únicamente los cables incluidos con la ASRock PRO-650B para evitar daños a la placa base o componentes por pinout incompatible.
+
+**¿La fuente debería encender sin estar conectada a la placa base?**
+
+Algunas unidades requieren carga mínima para arrancar, pero la PRO-650B debería girar su ventilador si puenteas el cable verde (PS_ON) con cualquier negro (tierra) en el conector ATX 24 pines. Esta prueba técnica solo debe realizarse si se tienen conocimientos avanzados.
+
+**¿Cuánto tiempo tarda ASRock en procesar una garantía?**
+
+Generalmente entre 10 y 15 días hábiles desde la recepción del producto en sus centros de servicio, dependiendo de la región y disponibilidad de stock de reemplazo.

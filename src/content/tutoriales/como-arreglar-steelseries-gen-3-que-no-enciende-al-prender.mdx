@@ -1,0 +1,135 @@
+---
+title: "Cómo arreglar el SteelSeries Gen 3 que no enciende al prender la PC"
+description: "Solución paso a paso para el teclado SteelSeries Gen 3 que no responde al encender la computadora. Arregla el problema de energía USB sin desconectar el cable cada vez."
+pubDate: 2026-05-14
+category: "Soluciones"
+tags: ["teclado SteelSeries Gen 3"]
+heroImage: "/imagen-articulos/steelseries-gen-3-no-enciende-pc.jpg"
+author: "OMAR YT PLAY"
+productType: "Teclado SteelSeries Gen 3"
+---
+
+Encender la computadora y encontrarse con un teclado completamente muerto es una experiencia frustrante que muchos usuarios del **SteelSeries Gen 3** conocen de primera mano. Las luces RGB no se encienden, las teclas no responden y el único "arreglo" parece ser desconectar el cable USB y volverlo a conectar manualmente, una y otra vez, cada mañana.
+
+Este problema no tiene relación con un defecto de fabricación del teclado ni con un cable dañado en la mayoría de los casos. La causa raíz suele estar en cómo Windows gestiona la energía de los puertos USB o en configuraciones de la BIOS que impiden que el periférico reciba alimentación al arrancar el sistema.
+
+A continuación se explica el diagnóstico completo y las soluciones definitivas para que el **SteelSeries Gen 3** encienda correctamente cada vez que se prende la PC, sin necesidad de tocar el cable.
+
+## ¿Por qué el SteelSeries Gen 3 no enciende al arrancar la PC?
+
+Antes de tocar cualquier configuración, conviene entender qué ocurre bajo el capó. Cuando una computadora entra en modo de suspensión, hibernación o se apaga por completo, Windows y la placa base gestionan la alimentación eléctrica de los puertos USB de formas distintas.
+
+En algunos casos, el sistema operativo decide **suspender selectivamente** los puertos USB para ahorrar energía. En otros, la BIOS tiene activada una función llamada **ERP Ready** (también conocida como EuP Ready) que corta por completo la alimentación de los puertos cuando el equipo está apagado.
+
+El **SteelSeries Gen 3**, al ser un teclado magnético con controladores de firmware integrados, requiere una inicialización eléctrica específica al recibir energía. Si el puerto USB no entrega esa energía de forma estable al arrancar, el teclado queda en un estado dormido del que no se despierta sin una reconexión física.
+
+## Verificación física: el puerto USB importa más de lo que parece
+
+El primer paso —y el más sencillo— es revisar a qué puerto USB está conectado el teclado. No todos los puertos traseros de una placa base se comportan igual.
+
+### Puertos USB 3.0 (azules) vs. USB 2.0 (negros o blancos)
+
+Muchas placas base modernas incluyen puertos **USB 3.0 identificados por el color azul**. Aunque estos puertos ofrecen mayor velocidad de transferencia, su gestión de energía en el arranque puede ser irregular. Algunos chipsets no entregan voltaje estable a los puertos USB 3.0 durante el proceso de encendido en frío, lo que provoca exactamente el síntoma que describe el usuario: el teclado permanece apagado hasta que se reconecta manualmente.
+
+**La solución más rápida es mover el cable del teclado a un puerto USB 2.0**, generalmente los de color negro o blanco en la parte trasera de la placa base. Estos puertos suelen tener una alimentación más consistente durante el arranque porque dependen directamente del chipset y no del controlador USB 3.0 adicional.
+
+### ¿Y los puertos frontales del gabinete?
+
+Los puertos USB frontales del gabinete están conectados a la placa base mediante cables internos. Esta conexión adicional puede introducir resistencia eléctrica o inestabilidad. Si el teclado está conectado al panel frontal, **conviene moverlo directamente a los puertos traseros** de la placa base, preferiblemente a un USB 2.0.
+
+### Probar con otro cable USB-C
+
+Aunque es menos frecuente, un cable USB-C dañado o de baja calidad puede causar problemas de inicialización. Si se dispone de otro cable compatible, probar con él descarta por completo esta posibilidad.
+
+## Configuración de Windows: desactivar la suspensión selectiva de USB
+
+Si el cambio de puerto no resuelve el problema, el siguiente paso es revisar cómo Windows gestiona la energía de los puertos USB. El sistema operativo incluye una función llamada **suspensión selectiva de USB** que desconecta automáticamente los puertos cuando considera que no están en uso.
+
+En la práctica, Windows puede interpretar que el teclado está inactivo tras un período de suspensión o hibernación y cortarle la alimentación. Al despertar el equipo, el sistema no siempre reactiva ese puerto de forma correcta.
+
+### Pasos para desactivar la suspensión selectiva de USB
+
+1. Abrir el **Panel de control** de Windows.
+2. Navegar hasta **Hardware y sonido → Opciones de energía**.
+3. Hacer clic en **Cambiar configuración del plan** junto al plan de energía activo.
+4. Seleccionar **Cambiar configuración avanzada de energía**.
+5. En la lista que aparece, buscar la entrada **Configuración de USB** y expandirla.
+6. Dentro se encuentra **Configuración de suspensión selectiva de USB**. Cambiar el valor a **Deshabilitado** tanto para "Con batería" como para "Enchufado" si se trata de un portátil.
+7. Hacer clic en **Aplicar** y luego en **Aceptar**.
+
+Este cambio le indica a Windows que **nunca debe cortar la alimentación de los puertos USB** por iniciativa propia. Tras aplicarlo, conviene reiniciar la computadora y verificar si el teclado enciende normalmente al arrancar.
+
+### Verificar también las opciones de energía en el Administrador de dispositivos
+
+Otra medida complementaria consiste en evitar que el administrador de dispositivos apague los controladores USB para ahorrar energía:
+
+1. Clic derecho en el botón de inicio y seleccionar **Administrador de dispositivos**.
+2. Expandir la sección **Controladores de bus serie universal**.
+3. Hacer clic derecho en cada **Concentrador USB raíz** y seleccionar **Propiedades**.
+4. En la pestaña **Administración de energía**, desmarcar la casilla **Permitir que el equipo apague este dispositivo para ahorrar energía**.
+5. Repetir el proceso en todos los concentradores USB raíz listados.
+
+## Configuración en BIOS: ERP Ready y la alimentación en reposo
+
+Cuando ni el cambio de puerto ni la configuración de Windows resuelven el problema, la causa probablemente reside en la BIOS de la placa base. Existe una función diseñada para cumplir con normativas europeas de eficiencia energética llamada **ERP Ready** (o **EuP Ready** en algunas placas).
+
+Cuando esta función está **habilitada**, la placa base corta prácticamente toda la alimentación eléctrica cuando el equipo está apagado o en suspensión. Los puertos USB no reciben energía, lo que impide que el teclado se inicialice al encender la PC.
+
+### Cómo acceder a la BIOS
+
+1. Reiniciar la computadora.
+2. Durante el arranque, presionar repetidamente la tecla **Supr**, **F2** o **F12** (varía según el fabricante de la placa base).
+3. Una vez dentro de la BIOS, buscar la sección de **Configuración de energía**, **Avanzado** o **Platform Power**.
+
+### Qué buscar y ajustar
+
+La ubicación exacta varía entre fabricantes, pero las opciones relevantes suelen llamarse:
+
+- **ERP Ready** o **EuP Ready**: si está habilitada, **desactivarla** para permitir que los puertos USB reciban energía en standby.
+- **Power On By USB** o **USB Wake Support**: asegurarse de que esté **habilitada** para que el sistema reconozca dispositivos USB durante el arranque.
+- **Deep Sleep** o **S4/S5 State**: en algunas placas, esta opción controla si los puertos USB mantienen alimentación cuando el PC está apagado. Configurarla en **Enabled in S4 and S5** o el equivalente disponible.
+
+### Advertencia importante sobre ERP Ready
+
+Desactivar ERP Ready puede aumentar ligeramente el consumo eléctrico del equipo en reposo. Sin embargo, la diferencia es mínima en la mayoría de los sistemas domésticos y el beneficio directo es que **el teclado recibirá alimentación constante desde el puerto USB**, eliminando el problema de encendido por completo.
+
+Tras guardar los cambios en la BIOS y reiniciar, el **SteelSeries Gen 3** debería encender sus luces RGB y estar funcional tan pronto como la computadora llegue al escritorio de Windows.
+
+## Resumen del flujo de solución
+
+Para simplificar el proceso, el orden recomendado de acciones es el siguiente:
+
+| Paso | Acción | Dónde se realiza |
+|------|--------|------------------|
+| 1 | Cambiar a un puerto USB 2.0 trasero | Panel trasero de la placa base |
+| 2 | Probar con otro cable USB-C | Conexión física del teclado |
+| 3 | Desactivar suspensión selectiva de USB | Panel de control → Opciones de energía |
+| 4 | Desmarcar ahorro de energía en controladores USB | Administrador de dispositivos |
+| 5 | Desactivar ERP Ready / Deep Sleep en BIOS | Configuración de energía de la BIOS |
+
+En la mayoría de los casos, **el paso 1 o el paso 3 resuelven el problema**. Solo en placas base con configuraciones de energía más agresivas es necesario llegar a la BIOS.
+
+## Conclusión
+
+El hecho de que el **SteelSeries Gen 3** no encienda al prender la computadora no indica un defecto del teclado. Es un problema de gestión de energía que afecta a muchos periféricos USB de alta gama y que se soluciona de forma definitiva con los ajustes correctos.
+
+Comenzar por un puerto USB 2.0 trasero y desactivar la suspensión selectiva de USB en Windows cubre la gran mayoría de los casos. Si el problema persiste, ajustar la configuración de la BIOS —particularmente desactivar ERP Ready— garantiza que el teclado reciba alimentación estable en todo momento.
+
+Con estas correcciones aplicadas, la desconexión y reconexión manual del cable deja de ser necesaria. El teclado enciende junto con la computadora, como debería desde el primer día.
+
+## Preguntas frecuentes
+
+**¿El SteelSeries Gen 3 tiene algún defecto de fábrica que cause este problema?**
+No. Se trata de un comportamiento relacionado con la gestión de energía de la placa base y de Windows, no con un fallo del teclado. Muchos usuarios lo experimentan y lo resuelven con los ajustes descritos.
+
+**¿Puedo usar un hub USB externo para solucionar el problema?**
+Un hub USB con alimentación propia (powered hub) podría resolver el problema al entregar energía constante al teclado. Sin embargo, es una solución adicional cuando los ajustes de software son gratuitos y más efectivos a largo plazo.
+
+**¿Desactivar ERP Ready es seguro para mi computadora?**
+Sí. La única consecuencia es un consumo eléctrico ligeramente mayor en estado de reposo. No afecta al rendimiento ni a la estabilidad del sistema.
+
+**¿Este problema ocurre solo con el SteelSeries Gen 3?**
+No exclusivamente. Otros teclados magnéticos y periféricos gaming con firmware avanzado pueden presentar el mismo comportamiento si la alimentación USB no es estable al arrancar.
+
+**¿Necesito instalar SteelSeries GG para que el teclado funcione al inicio?**
+No. El software SteelSeries GG es necesario para configurar macros, perfiles y actualizaciones de firmware, pero no influye en si el teclado recibe o no alimentación al encender la PC. El problema es eléctrico, no de software.

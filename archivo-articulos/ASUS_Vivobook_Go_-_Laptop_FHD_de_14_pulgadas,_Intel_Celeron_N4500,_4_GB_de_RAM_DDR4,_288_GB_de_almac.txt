@@ -1,0 +1,112 @@
+ASUS Vivobook Go - Laptop FHD de 14 pulgadas, Intel Celeron N4500, 4 GB de RAM DDR4, 288 GB de almacenamiento (128 GB eMMC + 160 GB de estación de acoplamiento), gráficos Intel UHD, teclado numérico
+
+ASIN: B0FCRRGHTQ
+
+US$229.00
+
+4 de 5
+(353)
+
+Asus
+
+Solo queda(n) 2 en stock (hay más unidades en camino).
+
+Electrónica > Computadoras y Accesorios > Computadoras y Tablets > Laptops > Laptops Tradicionales
+
+【Pantalla FHD de 14"】Las actividades profesionales y personales se beneficiarán de la atractiva luminosidad y brillo.
+【Procesador Intel Celeron N4500】Sumérgete en un mundo de potencia y eficiencia, donde una plataforma de ultrabajo voltaje optimiza el uso de energía.
+【4 GB de RAM DDR4】Capacidad de multitarea sin esfuerzo que te permite tener una mayor eficiencia en el trabajo.【288 GB de almacenamiento】128 GB eMMC + estación de acoplamiento de 160 GB, benefíciate de un almacenamiento ultrarrápido con gran capacidad, que te permite almacenar una gran colección de archivos, aplicaciones y contenido multimedia.
+【Gráficos Intel UHD】Disfruta de colores vibrantes y detalles nítidos que dan vida a tu contenido cotidiano.【Teclado numérico】Trabaja cómodamente con un teclado numérico integrado.
+【Windows 11 S】Experimenta el Windows más seguro jamás construido con tiempos de arranque rápidos, mayor capacidad de respuesta y mayor protección contra phishing y malware. 12.8 x 8.5 x 0.7 pulgadas, 2.87 libras. 【Puertos】1 x USB-A 2.0, 1 x USB-A 3.2, 1 x USB-C 3.2, 1x HDMI 1.4, 1x conector combinado de auriculares/micrófono.【Estación de acoplamiento de regalo】1 estación de acoplamiento 7 en 1 con 128GB de almacenamiento, 1 tarjeta MicroSD de 32GB con adaptador, 1 cable de datos Type-C, 1 cable de carga 3 en 1, 1 paño de limpieza.
+
+ASUS Vivobook Go 14 Laptop de 14" FHD
+
+Color: Negro (Star Black)
+Capacidad del disco duro: 128 GB
+Sistema operativo: Windows 11 Home
+Características del producto: Teclado numérico
+Tarjeta gráfica: Integrado
+Procesador de gráficos: Intel UHD Graphics
+Tecnología del disco duro: SSD
+Unidad de peso: 2,87 Libras
+Usos específicos del producto: Estudiante, Negocios
+Capacidad de cámara web: Sí
+Factor de forma: Clamshell
+Interfaz del disco duro: Solid State
+Tipo de RAM de la tarjeta gráfica: Compartida
+Dispositivos compatibles: Pantallas externas, ratones, teclados, dispositivos de almacenamiento, auriculares, estaciones de acoplamiento
+Dimensiones del artículo (largo x ancho x grueso): 19"l. x 12"an. x 3"Espesor pulgadas
+Salida de vídeo: HDMI
+Tamaño de pantalla: 14 Pulgadas
+Resolución: 1080p
+Resolución de pantalla: 1920 x 1080 píxeles
+Tipo de pantalla: LED
+Resolución máxima: 1920x1080 Pixels
+Tecnología de la pantalla: LED
+Tecnología de conexión: Wi-Fi, USB, HDMI, conector de audio
+Tecnología inalámbrica: Wi-Fi
+Conexión inalámbrica: 802.11ac
+¿Compatible Bluetooth?: Sí
+Tipo de interfaz 1 - Tipo de interfaz 5: Panel Táctil
+Descripción del teclado: Teclado numérico
+Tipo de procesador: Celeron N
+Velocidad del procesador: 1,1 GHz
+Nº de procesadores: 2
+Marca del procesador: Intel
+Número Modelo CPU: Intel Celeron N4500
+Generación de modelos de CPU: 6ª generación
+Marca: Asus
+Nombre Modelo: ASUS Vivobook
+Número de modelo: ASUS Vivobook
+Contenido de la caja: Estación de acoplamiento, tarjeta MicroSD de 32 GB, cable de datos tipo C, cable de carga 3 en 1, paño de limpieza
+Fabricante: ASUS
+UPC: 195553229371
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Nombre Tipo Artículo: Portátiles
+Clasificación en los más vendidos de Amazon: nº11,568 en Computadoras y Accesorios (Ver el Top 100 en Computadoras y Accesorios)  nº2,656 en Computadoras Laptops Tradicionales
+ASIN: B0FCRRGHTQ
+Opinión media de los clientes: 4.0               4.0 de 5 estrellas         
+
+                         (353)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.0 de 5 estrellas
+Memoria RAM Instalada: 4 GB
+Memoria RAM: DDR4
+Capacidad máxima de la memoria RAM: 4 GB
+Velocidad Memoria: 3200 MHz
+Tipo RAM: DDR4 SDRAM
+Puertos USB: 3
+Número de puertos: 5
+
+https://www.amazon.com/dp/B0FCRRGHTQ?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/81OhTa5MLXL._AC_SX425_.jpg
+
+11/5/2026, 3:00:35 p.m.

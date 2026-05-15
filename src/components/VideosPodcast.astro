@@ -1,0 +1,86 @@
+---
+const videos = [
+  {
+    title: "Análisis: Elden Ring Shadow of the Erdtree",
+    youtubeId: "dQw4w9WgXcQ",
+    thumbnail: "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400&h=225&fit=crop",
+    duration: "25:30",
+    views: "125K",
+    link: "/videos/elden-ring-analysis"
+  },
+  {
+    title: "Top 10 Mejores Juegos de 2026",
+    youtubeId: "dQw4w9WgXcQ",
+    thumbnail: "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=225&fit=crop",
+    duration: "18:45",
+    views: "89K",
+    link: "/videos/top-10-2026"
+  },
+  {
+    title: "Tutorial: Cómo optimizar tu PC para gaming",
+    youtubeId: "dQw4w9WgXcQ",
+    thumbnail: "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=400&h=225&fit=crop",
+    duration: "32:15",
+    views: "67K",
+    link: "/videos/pc-optimization"
+  },
+  {
+    title: "Podcast Ep.45: El futuro de los videojuegos",
+    youtubeId: "dQw4w9WgXcQ",
+    thumbnail: "https://images.unsplash.com/photo-1478737270239-2f02b77ac6d5?w=400&h=225&fit=crop",
+    duration: "58:20",
+    views: "45K",
+    link: "/podcast/ep-45-futuro-gaming"
+  }
+];
+---
+
+<section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <div class="flex items-center justify-between mb-8">
+    <h2 class="text-4xl font-black text-gray-900 font-condensed tracking-tight">
+      Vídeos & Podcast
+    </h2>
+    <a href="/videos" class="btn-secondary">
+      Ver todos
+    </a>
+  </div>
+  
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+    {videos.map((video) => (
+      <div class="card overflow-hidden group">
+        <div class="relative overflow-hidden">
+          <img 
+            src={video.thumbnail} 
+            alt={video.title} 
+            class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+          <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <a 
+              href={video.link}
+              class="bg-white/90 text-gray-900 p-4 rounded-full hover:bg-white transition-all duration-200 transform hover:scale-110"
+            >
+              <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </a>
+          </div>
+          <span class="absolute bottom-2 right-2 bg-black/80 text-white text-xs font-light px-2 py-1 rounded">
+            {video.duration}
+          </span>
+        </div>
+        
+        <div class="p-4">
+          <h3 class="text-lg font-bold mb-2 font-condensed tracking-tight line-clamp-2 text-black">
+            <a href={video.link} class="group-hover:text-[#228B22] transition-colors">
+              {video.title}
+            </a>
+          </h3>
+          
+          <p class="text-sm text-gray-500 font-light">
+            {video.views} vistas
+          </p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>

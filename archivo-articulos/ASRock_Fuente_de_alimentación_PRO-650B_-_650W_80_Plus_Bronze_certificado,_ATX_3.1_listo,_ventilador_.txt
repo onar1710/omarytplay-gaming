@@ -1,0 +1,85 @@
+ASRock Fuente de alimentación PRO-650B - 650W 80 Plus Bronze certificado, ATX 3.1 listo, ventilador de 4.724 in, circuito de protección completa, garantía de 3 años
+
+ASIN: B0FST7VT5D
+
+US$44.99
+
+4.5 de 5
+(16)
+
+ASRock
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Sistemas de Alimentación
+
+Eficiencia 80 PLUS Bronze: proporciona una potencia confiable de 650 W con certificación 80 PLUS Bronze para un funcionamiento energéticamente eficiente
+Compatible con ATX 3.1: cumple con los últimos estándares ATX 3.1 con capacidad de excursión de energía del 200% para componentes de próxima generación
+Salida estable de 12 V: entrega 54.1 A en el rail +12 V para un rendimiento consistente con CPUs y tarjetas gráficas modernas
+Protecciones integrales: incluye OCP, OVP, UVP, OPP, OTP y SCP para la seguridad total del sistema
+Enfriamiento silencioso de 120 mm: diseño de ventilador equilibrado que mantiene niveles bajos de ruido durante el funcionamiento
+Componentes de calidad: construida con condensadores completamente taiwaneses para mayor durabilidad y confiabilidad
+Diseño de cables planos: facilita una gestión de cables ordenada y mejora el flujo de aire dentro del chasis
+Factor de forma ATX estándar: las dimensiones de 140x150x86 mm garantizan compatibilidad con la mayoría de las cajas de PC
+Garantía de 3 años: respaldada por el soporte confiable del fabricante para tu tranquilidad
+Nota de compatibilidad: no incluye conector PCIe 5.1; adecuada para configuraciones de rango medio sin tarjetas gráficas de gama alta
+
+La fuente de alimentación ASRock PRO-650B ofrece un rendimiento confiable de 650 W con eficiencia 80 PLUS Bronze, por lo que es una excelente opción para constructores conscientes del presupuesto. Cumple con el último estándar ATX 3.1, esta fuente de alimentación maneja excursiones de potencia de hasta un 200% y proporciona un funcionamiento estable con componentes modernos. El riel de +12V ofrece 54.1A de potencia continua, suficiente para la mayoría de las configuraciones de sistemas de rango medio. Si bien esta unidad no incluye un conector PCIe 5.1, cuenta con un conector PCIe 6+2pin tradicional junto con múltiples conectores periféricos y SATA para una compatibilidad integral del sistema. Construido con condensadores totalmente taiwaneses y protecciones de circuito integrales, el PRO-650B garantiza la seguridad del sistema mientras funciona silenciosamente con su ventilador de refrigeración de 4.724 in. El diseño del cable plano simplifica la instalación y mejora el flujo de aire del chasis. Ideal para sistemas de oficina, construcciones de juegos de nivel básico y computadoras de productividad general, esta fuente de alimentación ofrece un rendimiento confiable a un precio accesible. Respaldado por una garantía de 3 años y una clasificación MTBF de 100.000 horas, el PRO-650B proporciona un excelente valor para construcciones orientadas al presupuesto. Verifica los requisitos de energía de tu sistema antes de comprar y ponte en contacto con nosotros a través de Amazon para cualquier necesidad de soporte técnico.
+
+Dispositivos compatibles: Computadora Personal
+Entradas analógicas rgb: ATX, SATA
+Vataje de salida: 650 Vatios
+Factor de forma: ATX
+Vataje: 650 vatios
+Método Enfriamiento: Aire
+Diseño de la unidad de alimentación: No modular
+Voltaje de entrada máximo: 120 Voltios (CA)
+Voltaje de entrada mínimo: 120 Voltios (CA)
+Tipo de conector bus del sistema: ATX
+Duración de la disponibilidad de piezas de recambio en la UE: 3 Años
+Nombre Modelo: PRO-650B
+Marca: ASRock
+Fabricante: ASRock
+Número de modelo: 90-UXR065-BNUAA2
+Descripción de la garantía: 3 Años Fabricante
+Clasificación en los más vendidos de Amazon: nº41 en Sistemas de Alimentación de Computadoras
+ASIN: B0FST7VT5D
+Opinión media de los clientes: 4.5               4.5 de 5 estrellas         
+
+                         (16)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.5 de 5 estrellas
+Dimensiones Artículo: 5,51 x 5,91 x 3,39 pulgadas
+
+https://www.amazon.com/ASRock-PRO-650B-Power-Supply-Protection/dp/B0FST7VT5D?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/615IN3x3nsL._AC_SX425_.jpg
+
+11/5/2026, 3:11:40 p.m.

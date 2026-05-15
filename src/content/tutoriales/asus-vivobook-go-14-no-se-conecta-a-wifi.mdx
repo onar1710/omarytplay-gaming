@@ -1,0 +1,109 @@
+---
+title: "ASUS Vivobook Go 14 no se conecta a WiFi: solución"
+description: "Soluciona problemas de WiFi en ASUS Vivobook Go 14. Guía paso a paso para cuando no detecta redes, se desconecta o marca sin internet en Windows 11 sin formatear."
+pubDate: 2026-05-08
+category: "Tutoriales"
+tags: ["ASUS Vivobook Go 14"]
+heroImage: "/imagen-articulos/asus-vivobook-go-14-wifi-solucion.jpg"
+author: "OMAR YT PLAY"
+productType: "ASUS Vivobook Go 14"
+---
+
+La interrupción del servicio de internet en un portátil diseñado para la movilidad genera una frustración inmediata, especialmente cuando se requiere conectividad para videollamadas, entregas de trabajo o clases en línea. El ASUS Vivobook Go 14, equipado nativamente con Windows 11, puede presentar escenarios donde el **WiFi no funciona**, no aparecen redes disponibles o la conexión se cae constantemente. Antes de considerar un daño físico en la tarjeta inalámbrica o un defecto de fábrica, existe un protocolo de diagnóstico por capas que permite restaurar la conectividad sin formatear el equipo.
+
+## Diferenciar entre fallo de red y problema del portátil
+
+El primer paso consiste en determinar si el origen del inconveniente reside en la infraestructura de red o en la configuración del ASUS Vivobook Go 14. Conectar otros dispositivos (smartphones, tablets u otros ordenadores) a la misma red WiFi permite identificar si el router funciona correctamente. Si únicamente el portátil presenta **problemas de red**, el diagnóstico debe enfocarse en el adaptador inalámbrico y el sistema operativo.
+
+En caso de que todos los dispositivos pierdan internet, reiniciar el router desconectándolo de la corriente durante treinta segundos suele restablecer la señal. Cuando el router opera normalmente pero el Vivobook Go 14 muestra **sin internet** o no detecta redes, es necesario profundizar en la configuración interna.
+
+## Soluciones inmediatas para restaurar la conexión
+
+Antes de modificar configuraciones avanzadas, ejecutar acciones básicas puede resolver bloqueos temporales del adaptador WiFi.
+
+### Activación y desactivación del modo avión
+
+El modo avión desactiva todas las comunicaciones inalámbricas. Acceder al centro de notificaciones de Windows 11 mediante el icono de red en la barra de tareas y alternar el modo avión durante cinco segundos obliga al sistema a reinicializar los módulos de radiofrecuencia. Posteriormente, desactivar el modo avión permite que el adaptador busque nuevamente las redes disponibles.
+
+### Reinicio del adaptador inalámbrico
+
+Dentro de **Configuración > Red e Internet > WiFi**, desactivar el interruptor de WiFi, esperar diez segundos y volver a activarlo refresca la conexión sin reiniciar el equipo completo. Este proceso resuelve **desconexiones intermitentes** causadas por conflictos temporales en la pila de red de Windows 11.
+
+## Restablecer la configuración de red en Windows 11
+
+Cuando el ASUS Vivobook Go 14 **no aparece red WiFi** específica o marca errores de autenticación continuos, la corrupción en el perfil de red guardada suele ser la causante.
+
+### Olvidar y reconectar la red
+
+Acceder a **Configuración > Red e Internet > WiFi > Administrar redes conocidas**, seleccionar la red problemática y elegir **Olvidar** elimina el perfil almacenado. Posteriormente, buscar la red nuevamente e introducir la contraseña establece una conexión limpia, solucionando errores de caché en la configuración de seguridad.
+
+### Restablecimiento completo de adaptadores de red
+
+Windows 11 incluye una opción para reinstalar todos los adaptadores de red y volver a configurar los componentes. Navegar a **Configuración > Red e Internet > Configuración de red avanzada > Restablecimiento de red** y seleccionar **Restablecer ahora** elimina todas las tarjetas de red y reinicia los protocolos. El equipo requerirá un reinicio y será necesario volver a configurar las conexiones WiFi guardadas, aunque este proceso resuelve la mayoría de los **errores de adaptador WiFi** causados por actualizaciones fallidas del sistema.
+
+## Actualizar o reinstalar drivers del adaptador WiFi
+
+Los controladores desactualizados o corruptos representan la causa principal por la que el **ASUS Vivobook Go 14 no detecta WiFi**. Windows 11 actualiza automáticamente muchos componentes, pero los drivers específicos del hardware requieren atención particular.
+
+### Uso de MyASUS para actualizaciones oficiales
+
+La aplicación **MyASUS**, preinstalada en el Vivobook Go 14, ofrece actualizaciones certificadas para el adaptador inalámbrico. Abrir MyASUS, acceder a la sección de **Actualización del cliente** y verificar disponibilidad de nuevos drivers para el módulo de red asegura compatibilidad óptima con Windows 11. Instalar únicamente los paquetes marcados como críticos o relacionados con la conectividad inalámbrica evita sobrecargar el sistema.
+
+### Reinstalación mediante Administrador de dispositivos
+
+Si el adaptador aparece con un triángulo amarillo o no aparece en la lista, acceder al **Administrador de dispositivos**, expandir la sección **Adaptadores de red**, clic derecho sobre el dispositivo WiFi (generalmente Intel Wireless o Realtek) y seleccionar **Desinstalar dispositivo** permite eliminar el driver corrupto. Reiniciar el equipo obliga a Windows 11 a reinstalar automáticamente el controlador genérico compatible, restaurando la funcionalidad básica. Posteriormente, descargar el driver específico desde el sitio oficial de ASUS garantiza el rendimiento completo del hardware.
+
+## Desactivar el ahorro de energía del adaptador
+
+Una configuración común que provoca que el **WiFi se desconecta** o funcione de forma intermitente es la gestión de energía de Windows 11. El sistema suspende el adaptador inalámbrico para prolongar la duración de la batería, causando que el **ASUS Vivobook Go 14 pierda conexión** al retomar la actividad.
+
+Dentro del **Administrador de dispositivos**, ubicar el adaptador WiFi, acceder a **Propiedades > Administración de energía** y desmarcar la casilla **Permitir que el equipo apague este dispositivo para ahorrar energía** mantiene el adaptador activo constantemente, eliminando cortes inesperados durante el uso del portátil.
+
+## Comandos de red para reparar conectividad avanzada
+
+Cuando las soluciones gráficas no resuelven el problema, utilizar la línea de comandos permite reparar la pila TCP/IP y limpiar la caché de DNS.
+
+Abrir el **Símbolo del sistema** como administrador y ejecutar secuencialmente los siguientes comandos:
+
+```
+ipconfig /release
+ipconfig /renew
+ipconfig /flushdns
+netsh winsock reset
+netsh int ip reset
+```
+
+El comando `ipconfig /release` libera la dirección IP actual, mientras que `/renew` solicita una nueva al router. `Flushdns` elimina registros corruptos de nombres de dominio. Los comandos `netsh` restablecen el catálogo Winsock y la configuración IP a sus valores predeterminados. Tras ejecutarlos, reiniciar el equipo aplica los cambios y resuelve conflictos donde el **ASUS Vivobook Go 14 WiFi es lento** o presenta latencia anormal.
+
+## Verificación de hardware y controles físicos
+
+Antes de concluir que existe un daño físico interno, verificar los controles físicos del equipo resulta fundamental.
+
+### Teclas de función y modo avión físico
+
+Muchos modelos del Vivobook Go 14 incorporan una combinación de teclas para activar o desactivar rápidamente la radio WiFi. Presionar **Fn + F2** (o la tecla con el icono de antena/antena tachada) habilita o deshabilita el módulo inalámbrico. Observar el **LED indicador** en el lateral del portátil ayuda a confirmar si el hardware está activo (generalmente luz blanca o azul) o desactivado (luz naranja o apagada).
+
+### Estado del adaptador en BIOS
+
+En casos extremos donde el adaptador no aparece ni en el Administrador de dispositivos, acceder a la BIOS del equipo (reiniciar y presionar F2 durante el arranque) y verificar que el **WiFi/Wireless** se encuentre habilitado en la configuración de dispositivos integrados descarta bloqueos a nivel de firmware.
+
+## Conclusión
+
+Resolver problemas de **ASUS Vivobook Go 14 sin internet** requiere un enfoque metódico que descarte primero fallos externos y luego intervenga la configuración de Windows 11, los drivers del adaptador y los ajustes de energía. La mayoría de los casos de **ASUS Vivobook Go 14 no se conecta a WiFi** se solucionan mediante el restablecimiento de la configuración de red o la actualización de controladores a través de MyASUS. Solo cuando ninguna solución de software restablece la conectividad y el adaptador no aparece en el Administrador de dispositivos incluso después de mostrar dispositivos ocultos, debe considerarse la posibilidad de un defecto físico que requiera servicio técnico especializado.
+
+## Preguntas frecuentes
+
+**¿Por qué mi ASUS Vivobook Go 14 se desconecta solo del WiFi?**
+Generalmente se debe a la administración de energía de Windows 11 que suspende el adaptador para ahorrar batería. Desactivar esta opción en las propiedades del dispositivo dentro del Administrador de dispositivos soluciona el problema.
+
+**¿Cómo actualizo el driver WiFi si no tengo internet en el portátil?**
+Descargar el controlador desde otro dispositivo con acceso a la red, utilizando el sitio oficial de ASUS y el modelo específico del Vivobook Go 14. Transferir el archivo mediante USB e instalarlo manualmente en el equipo.
+
+**¿Qué hacer si el ASUS Vivobook Go 14 no detecta ninguna red WiFi?**
+Verificar que la tecla de función WiFi (Fn+F2) esté activada y el LED correspondiente encendido. Si persiste, reinstalar el driver del adaptador desde el Administrador de dispositivos o utilizar el restablecimiento de red de Windows 11.
+
+**¿Es normal que el WiFi funcione lento después de actualizar a Windows 11?**
+No es lo habitual, pero puede ocurrir si el driver anterior no es completamente compatible. Actualizar el driver específico para Windows 11 desde MyASUS o la página de soporte de ASUS restaura la velocidad normal de conexión.
+
+**¿El restablecimiento de red borrará mis archivos personales?**
+No. El restablecimiento de red únicamente elimina las configuraciones de conexión guardadas (contraseñas de WiFi, perfiles VPN) y reinstala los adaptadores. Los documentos, fotos y aplicaciones permanecen intactos.

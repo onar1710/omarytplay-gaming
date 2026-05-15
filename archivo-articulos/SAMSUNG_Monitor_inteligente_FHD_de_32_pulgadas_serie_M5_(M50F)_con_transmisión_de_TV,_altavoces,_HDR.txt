@@ -1,0 +1,102 @@
+SAMSUNG Monitor inteligente FHD de 32 pulgadas serie M5 (M50F) con transmisión de TV, altavoces, HDR10, concentrador de juegos, múltiples puertos, rastreador de entrenamiento, herramientas de
+
+ASIN: B0FKK8W46F
+
+US$219.99
+
+3.8 de 5
+(200)
+
+Samsung
+
+Disponible
+
+Electrónica > Computadoras y Accesorios
+
+Descubre todas tus apps de streaming favoritas reunidas en un solo lugar. Navega y mira contenido directamente desde tu monitor con total facilidad
+Sintoniza una gran variedad de canales gratuitos, incluidos los canales de Samsung TV Plus, para ver noticias, deportes, películas, programas para niños y mucho más, todo en tu Smart Monitor. Con contenido nuevo que se agrega de forma continua, siempre habrá algo más por descubrir
+Accede al reino definitivo del gaming. En Samsung Gaming Hub, puedes jugar los títulos más populares de los principales socios de streaming, sin necesidad de PC ni consola. Descubre nuevos juegos o vuelve a jugar tus favoritos de siempre, todo en un solo lugar
+Sumérgete en cada escena con audio fiel a la realidad. Adaptive Sound utiliza inteligencia de escena de audio para analizar las escenas en tiempo real y optimizar el sonido según el tipo de contenido
+Transmite tu contenido en la pantalla grande sin esfuerzo. Conecta tu celular fácilmente y disfruta de videos, fotos y documentos en tu Smart Monitor
+
+El Smart Monitor M5 (M50F) de Samsung es un monitor de escritorio y TV todo en uno. Transmita contenido directamente desde el monitor o sintonice los canales de TV en vivo. Maximice su multitarea con un solo mouse y teclado en todos los dispositivos. El Samsung Gaming Hub permite un juego instantáneo de los mejores socios de transmisión sin necesidad de PC o consola. Workspace le brinda un acceso más rápido y fácil a sus herramientas de trabajo y múltiples puertos incluyendo USB-C, elimina la necesidad de adaptadores. SmartThings IoT hub es una manera fácil de administrar dispositivos en diferentes habitaciones, sin pausar el entretenimiento. ¹Las funciones, los servicios y la disponibilidad de las aplicaciones pueden variar según el país y la región. Es posible que Samsung TV Plus y Universal Guide no estén disponibles en algunas regiones. Algunas funciones pueden requerir suscripciones separadas. La interfaz de usuario está sujeta a cambios sin previo aviso. Smart Monitor no incluye un sintonizador de TV, que no es necesario para aplicaciones de transmisión. Se requiere conexión a Internet. Las especificaciones del control remoto varían según el país y la región. La compatibilidad con el control del teclado y el mouse varía según la aplicación. El acceso a toda la gama de funciones inteligentes, como servicios basados en red, aplicaciones (incluidos juegos y servicios de transmisión) y la funcionalidad del hogar inteligente requiere una cuenta de Samsung Sin iniciar sesión, la funcionalidad se limita a dispositivos externos, p. ej. a través de HDMI. ²Gaming Hub está disponible en países limitados, con disponibilidad de aplicaciones que varía según el país. La interfaz de usuario está sujeta a cambios sin previo aviso. Acceder a Gaming Hub es gratuito. Es posible que se requiera una suscripción para acceder al contenido ofrecido por los proveedores de secuencias de juegos en Gaming Hub. Es posible que deba descargar aplicaciones dependiendo del juego o servicio. Es posible que se requiera un controlador separado dependiendo del juego específico que esté jugando en el Gaming Hub. Requiere conexión a Internet. ³Contenido en pantalla simulado con fines de demostración. Microsoft 365 requiere una cuenta de Microsoft. Algunas características de Microsoft 365 requieren una suscripción.
+
+Ratio de aspecto: 16:09
+Acabado de la pantalla: Mate
+Contraste: 3,000:1
+Frecuencia de refresco: 60 Hz
+Tipo de pantalla: LED
+Tecnología de pantalla: LCD
+Ángulo de visión: 178 Grados
+Brillo: 98.4 in Candela
+Valor de la gama de colores: 0.72
+Pantalla a color: Sí
+Tecnología de mejora de la calidad de imagen: HDR10
+Tamaño de pantalla: 32 Pulgadas
+Dimensiones del artículo (profundidad x ancho x alto): 7,87"prof. x 28,16"an. x 20,7"al. pulgadas
+Unidad de peso: 10,36 Libras
+Resolución: FHD 1080p
+Resolución máxima: 1920 x 1080 Pixels
+Resolución de pantalla: 1920 x 1080
+Voltaje: 240 Voltios
+Tecnología de conexión: Bluetooth, HDMI, Wi-Fi, usb
+Interfaz Hardware: Bluetooth 5, HDMI
+Características del producto: Altavoces integrados, Alto rango dinámico, Altura Ajustable, Asistencia de voz múltiple, Inclinación Ajustable
+Usos específicos del producto: Entretenimiento, Multimedia, Videojuegos
+Color: Negro
+Tipo de soporte vesa: Montaje en escritorio
+Dispositivos compatibles: Android, Mac, Ordenador de escritorio, iPhone
+Tipo de garantía: 1 año de garantía limitada
+Forma: Plana
+Marca: Samsung
+Número de modelo: LS32FM502ENXZA
+Nombre Modelo: 115G (M)
+Descripción de la garantía: 1 Año Fabricante
+UPC: 198957077005
+Fabricante: Samsung
+Contenido de la caja: Cable de alimentación, cable HDMI, Mando a distancia., Soporte.
+Clasificación en los más vendidos de Amazon: nº4,922 en Electrónica (Ver el Top 100 en Electrónica)
+ASIN: B0FKK8W46F
+Opinión media de los clientes: 3.8               3.8 de 5 estrellas         
+
+                         (200)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       3.8 de 5 estrellas
+Tiempo de respuesta: 4 Milisegundos
+Puertos HDMI: 2
+Puertos USB: 2
+Salidas de vídeo: 1
+Total Puertos USB 3.0: 1
+
+https://www.amazon.com/dp/B0FKK8W46F?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71x56Bs9rqL._AC_SX425_.jpg
+
+11/5/2026, 3:20:20 p.m.

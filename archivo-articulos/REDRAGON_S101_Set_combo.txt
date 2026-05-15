@@ -1,0 +1,86 @@
+REDRAGON S101 Set combo
+
+ASIN: B00NLZUM36
+
+US$39.99
+
+4.5 de 5
+(51,337)
+
+Redragon
+
+Disponible
+
+Videojuegos > PC > Accesorios > Teclados para Juegos
+
+Fácil de usar: Experimenta características premium sin el precio premium. Este juego completo con cable incluye un teclado retroiluminado RGB de tamaño completo y un mouse para juegos de alta precisión, que ofrece todo lo que necesitas para jugar, trabajar o estudiar. Perfecto para jugadores primerizos, estudiantes y usuarios conscientes del presupuesto que buscan una actualización duradera y receptiva desde periféricos básicos.
+Disfruta de un juego con iluminación dinámica: sumérgete en tu juego con iluminación dinámica. El teclado cuenta con 6 modos de retroiluminación vibrantes, y el mouse cuenta con 10 efectos de iluminación. Personaliza fácilmente colores, brillo y patrones utilizando el software intuitivo (descargable en redragon.com). Graba secuencias de comandos complejas con las 5 teclas macro dedicadas para obtener una ventaja competitiva en cualquier juego.
+Diseño de maratón: diseñado para sesiones de maratón. Las teclas de membrana de tacto suave proporcionan una retroalimentación satisfactoria mientras permanecen notablemente silenciosas, ideales para espacios compartidos, juegos nocturnos o uso de oficina. El reposamuñecas ergonómico incluido reduce la fatiga, y el teclado anti-ghosting garantiza que cada pulsación de teclas se registre instantáneamente, incluso durante una acción intensa.
+Fácil de usar y fácil de usar: disfruta directamente de la diversión con la verdadera compatibilidad plug-and-play para Windows 10/11. La iluminación personalizada y la configuración de DPI se guardan directamente en el hardware, lo que significa que permanecen como los configuraste, incluso después de reiniciar su PC. Ajuste la sensibilidad del ratón sobre la marcha (800-7200 DPI) con un botón dedicado para precisión en cualquier tarea.
+Fácil de usar y fácil de usar: construido para durar y funcionar sin problemas. Hemos escuchado comentarios para garantizar un rendimiento confiable. Este combo está rigurosamente probado para su durabilidad y ofrece una amplia compatibilidad con las principales computadoras y computadoras portátiles. Es el kit de confianza y lleno de funciones que ofrece emoción a los jugadores jóvenes y funcionalidad confiable para los usuarios cotidianos.
+
+Tecnología de conexión: Usb
+Características del producto: Retroiluminación RGB, ergonómico, reposamuñecas, botones programables
+Dispositivos compatibles: Computadora Personal
+Detección Movimiento: Óptica
+Soporte de color de retroiluminación del teclado: RGB
+¿Se necesitan baterías?: No
+Fuente de energía: Cable eléctrico
+Distribución del teclado: QWERTY
+Familia de sistema operativo compatible: Linux, Mac OS, Ventanas
+Versión mínima requerida del sistema operativo: Mac OS 10.15 Catalina, Windows 10
+Orientación de la manecilla: Ambidextro
+Sistema operativo: Linux, Win xp, Win 2000, Win vista, Win7, Win8
+Número de teclas: 114
+Color: Negro
+Duración de la disponibilidad de piezas de recambio en la UE: 7 Años
+Marca: Redragon
+Descripción del teclado: Teclado RGB para juegos con teclas programables
+Usos recomendados para producto: Gaming
+Fabricante: Redragon
+Total del paquete según la medida elegida para referenciar precio: 2.0 Conteo
+UPC: 780411789670
+Número de identificación de comercio global: 00780411789670
+Número de modelo: S101-3
+Número de pieza del fabricante: S101
+Descripción de la garantía: NO
+Clasificación en los más vendidos de Amazon: nº92 en Videojuegos (Ver el Top 100 en Videojuegos)  nº1 en Teclados para Juegos de Mac  nº3 en Teclados para Juegos de PC
+ASIN: B00NLZUM36
+Opinión media de los clientes: 4.5               4.5 de 5 estrellas         
+
+                         (51,337)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.5 de 5 estrellas
+
+https://www.amazon.com/dp/B00NLZUM36?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/81OG51gWHVL._AC_SX425_.jpg
+
+11/5/2026, 4:51:57 p.m.

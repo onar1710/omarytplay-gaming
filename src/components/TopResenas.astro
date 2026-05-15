@@ -1,0 +1,117 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+type Card = {
+	title: string;
+	category: string;
+	image: string;
+	excerpt: string;
+	author: string;
+	date: string;
+	link: string;
+	productType: string;
+	reviewsCount: number;
+};
+
+const normalizePublicImagePath = (value: unknown): string => {
+	const raw = String(value ?? '').trim();
+	if (!raw) return '';
+	if (/^https?:\/\//i.test(raw)) return raw;
+	const unified = raw.replace(/\\/g, '/');
+	if (unified.startsWith('public/')) return `/${unified.slice('public/'.length)}`;
+	if (!unified.startsWith('/')) return `/${unified}`;
+	return unified;
+};
+
+function formatDate(value: Date | undefined): string {
+	if (!value) return '';
+	try {
+		return value.toLocaleDateString('es-ES', { year: 'numeric', month: 'short', day: '2-digit' });
+	} catch {
+		return '';
+	}
+}
+
+const resenasRaw = (await getCollection('resenas')) as Array<CollectionEntry<'resenas'> | undefined | null>;
+const resenas = resenasRaw.filter((e): e is CollectionEntry<'resenas'> => Boolean(e?.data));
+
+const sorted = [...resenas].sort((a, b) => {
+	const ar = typeof a.data.reviewsCount === 'number' ? a.data.reviewsCount : 0;
+	const br = typeof b.data.reviewsCount === 'number' ? b.data.reviewsCount : 0;
+	if (br !== ar) return br - ar;
+
+	const ap = a.data.pubDate ? a.data.pubDate.getTime() : 0;
+	const bp = b.data.pubDate ? b.data.pubDate.getTime() : 0;
+	return bp - ap;
+});
+
+const usedProductTypes = new Set<string>();
+const cards: Card[] = [];
+
+for (const entry of sorted) {
+	if (cards.length >= 6) break;
+	const productType = String(entry.data.productType ?? '').trim();
+	if (!productType) continue;
+	if (usedProductTypes.has(productType)) continue;
+	usedProductTypes.add(productType);
+
+	cards.push({
+		title: entry.data.title,
+		category: 'Reseñas',
+		image: normalizePublicImagePath(entry.data.heroImage),
+		excerpt: entry.data.description ?? '',
+		author: entry.data.author ?? 'OMAR YT PLAY',
+		date: formatDate(entry.data.pubDate),
+		link: `/resenas/${entry.slug}`,
+		productType,
+		reviewsCount: typeof entry.data.reviewsCount === 'number' ? entry.data.reviewsCount : 0
+	});
+}
+---
+
+<section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+	<div class="flex items-center justify-between mb-8">
+		<h2 class="text-4xl font-black text-gray-900 font-condensed tracking-tight">
+			Reseñas Mejor Valoradas
+		</h2>
+		<a href="/resenas" class="btn-secondary">
+			Ver todas
+		</a>
+	</div>
+
+	<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+		{cards.map((article) => (
+			<article class="card overflow-hidden group">
+				<div class="relative overflow-hidden h-24 md:h-28 lg:h-32">
+					{article.image ? (
+						<img
+							src={article.image}
+							alt={article.title}
+							class="absolute inset-0 w-full h-full object-contain bg-white"
+						/>
+					) : (
+						<div class="w-full h-full bg-gradient-to-br from-gray-200 to-gray-100" />
+					)}
+					<span class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-light px-3 py-1 rounded-full">
+						{article.productType}
+					</span>
+				</div>
+
+				<div class="p-6">
+					<h3 class="text-xl font-bold mb-3 font-condensed tracking-tight line-clamp-2 text-black">
+						<a href={article.link} class="group-hover:text-[#228B22] transition-colors">
+							{article.title}
+						</a>
+					</h3>
+
+					<p class="text-gray-600 mb-4 line-clamp-2 font-light">{article.excerpt}</p>
+
+					<div class="flex items-center justify-between text-sm text-gray-500">
+						<span class="font-light">{article.author}</span>
+						<span class="font-light">{article.date}</span>
+					</div>
+				</div>
+			</article>
+		))}
+	</div>
+</section>

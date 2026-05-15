@@ -1,0 +1,60 @@
+---
+import Layout from './Layout.astro';
+
+interface Props {
+	title: string;
+	description?: string;
+	heroImage?: string;
+}
+
+const { title, description = '', heroImage } = Astro.props;
+---
+
+<Layout>
+	<main class="min-h-screen bg-gray-50">
+		<!-- Hero Section with Image -->
+		<div class="relative w-full h-72 md:h-80 lg:h-96 overflow-hidden">
+			{heroImage ? (
+				<img 
+					src={heroImage} 
+					alt={title}
+					class="absolute inset-0 w-full h-full object-cover"
+				/>
+				<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-black/20"></div>
+				<div class="absolute inset-0 flex items-end">
+					<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pb-4 sm:pb-10">
+						<h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-3 font-condensed drop-shadow-lg">{title}</h1>
+						{description && (
+							<p class="text-base md:text-lg text-white/90 max-w-3xl drop-shadow-md">{description}</p>
+						)}
+						<slot name="heroControls" />
+					</div>
+				</div>
+			) : (
+				<div class="absolute inset-0 bg-gradient-to-br from-gray-800 to-gray-900"></div>
+				<div class="absolute inset-0 flex items-end">
+					<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pb-4 sm:pb-10">
+						<h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-3 font-condensed">{title}</h1>
+						{description && (
+							<p class="text-base md:text-lg text-white/80 max-w-3xl">{description}</p>
+						)}
+						<slot name="heroControls" />
+					</div>
+				</div>
+			)}
+		</div>
+
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+			<!-- Content Slot -->
+			<slot />
+		</div>
+	</main>
+</Layout>
+
+<style>
+	@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap');
+	
+	.font-condensed {
+		font-family: 'Roboto Condensed', 'Segoe UI Condensed', system-ui, sans-serif;
+	}
+</style>

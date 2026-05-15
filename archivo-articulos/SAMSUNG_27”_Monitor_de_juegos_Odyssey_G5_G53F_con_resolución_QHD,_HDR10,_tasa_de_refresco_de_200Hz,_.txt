@@ -1,0 +1,104 @@
+SAMSUNG 27” Monitor de juegos Odyssey G5 G53F con resolución QHD, HDR10, tasa de refresco de 200Hz, panel IPS, AMD FreeSync™ Premium, ecualizador negro, cambio automático de fuente, LS27FG532ENXZA
+
+ASIN: B0FNPSLCFL
+
+US$179.99
+
+4.5 de 5
+(243)
+
+Samsung
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Monitores
+
+El monitor para juegos Odyssey G5 QHD de 27" de Samsung ofrece visuales brillantes y una acción increíblemente rápida.
+La resolución QHD (2560x1440) cuenta con imágenes increíblemente detalladas y nítidas.
+Con un amplio ángulo de visión de 178°, el panel IPS ofrece consistentemente tonos precisos y radiantes.
+Frecuencia de actualización de 200 Hz y tiempo de respuesta de 1 ms (MPRT) permiten reacciones rápidas para una jugabilidad ultra suave, y AMD FreeSync Premium reduce la irregularidad, el retraso en pantalla y el desgarro de imagen.
+HDR10 proporciona reflejos más brillantes y sombras matizadas para mayor profundidad.
+El ecualizador negro mejora la visibilidad en las sombras más profundas, mientras que el Punto de Objetivo Virtual aumenta la precisión del objetivo del jugador.
+Auto Source Switch+ permite la conmutación instantánea entre dispositivos conectados.
+
+El monitor para juegos Odyssey G5 QHD de 27" de Samsung ofrece imágenes brillantes y una acción ultrarrápida sin igual para un juego emocionante. La resolución QHD (2560 x 1440) cuenta con imágenes increíblemente detalladas y nítidas con 1,7 veces la densidad de píxeles de Full HD. Con su amplio ángulo de visión de 178°, el panel IPS ofrece constantemente un color preciso y radiante en varios puntos de vista. La frecuencia de actualización de 200 Hz y el tiempo de respuesta de 1 ms (MPRT) permiten reacciones rápidas para juegos ultra fluidos, y AMD FreeSync™ Premium reduce la corteza, el retraso de pantalla y el desgarro de imágenes, incluso durante las sesiones de juego más intensas. Las escenas se sienten más realistas con HDR10, que proporciona reflejos más brillantes y sombras matizadas para mayor profundidad. El ecualizador negro mejora la visibilidad en las sombras más profundas, mientras que el Punto de Objetivo Virtual aumenta la precisión del objetivo del jugador cuando la acción alcanza su punto máximo. Auto Source Switch+ permite la conmutación instantánea entre dispositivos conectados.
+
+Ratio de aspecto: 16:09
+Acabado de la pantalla: Mate
+Contraste: 1000:1
+Frecuencia de refresco: 200 Hz
+Tipo de pantalla: IPS
+Tecnología de pantalla: IPS
+Ángulo de visión: 178 Grados
+Brillo: 300 cd/㎡ Candelas por metro cuadrado
+Valor de la gama de colores: 0.72
+Pantalla a color: Sí
+Tecnología de mejora de la calidad de imagen: Panel IPS, FreeSync Premium
+Tamaño de pantalla: 27 Pulgadas
+Dimensiones del artículo (profundidad x ancho x alto): 8,55"prof. x 24,14"an. x 18,23"al. pulgadas
+Unidad de peso: 8,59 Libras
+Resolución: QHD 1440p
+Resolución máxima: 2560 x 1440 Pixels
+Resolución de pantalla: 2560x1440
+Consumo energético: 48 Vatios
+Voltaje: 240 Voltios
+Puertos HDMI: 2
+Salidas de vídeo: 3
+Características del producto: Alto rango dinámico, Inclinación Ajustable
+Usos específicos del producto: Edición de fotografías y vídeos, Videojuegos, sobremesa
+Color: Negro
+Tipo de soporte vesa: Montaje en escritorio
+Tipo de garantía: 1 año de garantía limitada
+Forma: Plana
+Marca: Samsung
+Número de modelo: S27FG532EN
+Nombre Modelo: G53F
+Descripción de la garantía: 1 Año Fabricante
+UPC: 198957224348
+Fabricante: Samsung
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Contenido de la caja: 1 HDMI, 1 x DP, 1 PC
+Clasificación en los más vendidos de Amazon: nº8,171 en Electrónica (Ver el Top 100 en Electrónica)  nº277 en Monitores de Computadora
+ASIN: B0FNPSLCFL
+Opinión media de los clientes: 4.5               4.5 de 5 estrellas         
+
+                         (243)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.5 de 5 estrellas
+Tiempo de respuesta: 1 Milisegundos
+Tecnología de conexión: DisplayPort, HDMI
+Interfaz Hardware: HDMI
+Adaptive Sync: FreeSync premium
+
+https://www.amazon.com/dp/B0FNPSLCFL?tag=omarytplay02-20
+
+https://m.media-amazon.com/images/I/81HRZfnHhYL._AC_SX425_.jpg
+
+11/5/2026, 4:57:45 p.m.

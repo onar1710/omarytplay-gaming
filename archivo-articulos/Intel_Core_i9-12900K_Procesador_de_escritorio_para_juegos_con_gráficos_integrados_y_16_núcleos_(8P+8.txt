@@ -1,0 +1,88 @@
+Intel Core i9-12900K Procesador de escritorio para juegos con gráficos integrados y 16 núcleos (8P+8E) hasta 5.2 GHz desbloqueado LGA1700 Serie 600 Chipset 125W
+
+ASIN: B09FXDLX95
+
+US$348.99
+
+4.6 de 5
+(2,384)
+
+Intel
+
+
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Procesadores CPU
+
+Diseñado para la próxima generación de videojuegos. Juega y realiza múltiples tareas sin compromisos gracias a la arquitectura híbrida de rendimiento de Intel en un procesador desbloqueado
+Gráficos integrados Intel UHD 770
+Compatible con tarjetas madre basadas en chipsets de las series 600 y 700 de Intel
+El procesador cuenta con el socket LGA-1700 para su instalación en la PCB
+30 MB de memoria caché L3 proporcionan una excelente tasa de aciertos en tiempos de acceso cortos, lo que mejora el rendimiento del sistema
+Los 10 nm permiten un mejor rendimiento por vatio, y la microarquitectura lo hace eficiente en consumo de energía
+La arquitectura Intel 7 permite un mejor rendimiento por vatio, y la microarquitectura lo hace eficiente en consumo de energía
+
+Procesadores Intel® Core™ i9 Esta familia de procesadores de escritorio cuenta con una arquitectura innovadora diseñada para un rendimiento inteligente (IA), pantalla inmersiva y gráficos, además de un ajuste mejorado y una capacidad de expansión para poner a los jugadores y entusiastas de PC en el control total de las experiencias del mundo real. Compatibilidad con chipset: busque placas base compatibles accediendo a la Herramienta de compatibilidad de productos Intel®, haga clic en Procesadores de escritorio y estación de trabajo y elija el procesador para encontrar placas base compatibles disponibles y otra información relacionada.
+
+Tipo de procesador: Core i9
+Velocidad del procesador: 3,2 GHz
+Zócalo del procesador: LGA 1700
+Caché secundaria: 12 MB
+Vataje: 125 vatios
+Tamaño Memoria Caché Instalada: 30 Modificador desconocido
+Nº de procesadores: 16
+Número de procesadores de subprocesos simultáneos: 24
+Recuento de núcleos de procesador: 16
+Plataforma: Windows 11
+Dimensiones del artículo L x A: 4,5"l. x 4"an. pulgadas
+Marca: Intel
+Marca del procesador: Intel
+Número de modelo: BX8071512900K
+UPC: 735858499613
+Fabricante: Intel
+Nº de pieza del fabricante: BX8071512900K
+Descripción de la garantía: 3 años del fabricante limitado
+Nombre Tipo Artículo: Procesador
+Número de identificación de comercio global: 00735858499613
+Contenido de la caja: Artículo
+Unidad de peso: 82 Gramos
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Clasificación en los más vendidos de Amazon: nº31 en Procesadores CPU
+ASIN: B09FXDLX95
+Opinión media de los clientes: 4.6               4.6 de 5 estrellas         
+
+                         (2,384)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.6 de 5 estrellas
+
+https://www.amazon.com/dp/B09FXDLX95?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/51klBAsxGHL._AC_SY450_.jpg
+
+11/5/2026, 3:44:08 p.m.

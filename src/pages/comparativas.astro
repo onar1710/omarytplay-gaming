@@ -1,0 +1,30 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import CategoryLayout from '../layouts/CategoryLayout.astro';
+import CategoryGrid from '../components/CategoryGrid.astro';
+
+const heroImage = '/imagen/imagen-categorias/comparativas-categoria.jpg';
+
+const entries = (await getCollection('comparativas')) as CollectionEntry<'comparativas'>[];
+const articles = entries.map((entry: CollectionEntry<'comparativas'>) => ({
+  title: entry.data.title,
+  excerpt: entry.data.description ?? '',
+  image: entry.data.heroImage,
+  slug: `/comparativas/${entry.slug}`,
+  category: 'Comparativas',
+  tags: entry.data.tags ?? []
+}));
+
+---
+
+<CategoryLayout 
+  title="Comparativas" 
+  description="Comparativas detalladas de productos gaming. Encuentra las mejores alternativas según tu presupuesto y necesidades específicas."
+  heroImage={heroImage}
+>
+  <CategoryGrid 
+    articles={articles} 
+    columns={5} 
+    emptyMessage="Próximamente comparativas. ¡Vuelve pronto!"
+  />
+</CategoryLayout>

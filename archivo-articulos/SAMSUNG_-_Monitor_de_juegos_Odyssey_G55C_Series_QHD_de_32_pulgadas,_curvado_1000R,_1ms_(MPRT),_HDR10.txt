@@ -1,0 +1,104 @@
+SAMSUNG - Monitor de juegos Odyssey G55C Series QHD de 32 pulgadas, curvado 1000R, 1ms (MPRT), HDR10, 165Hz, AMD Radeon FreeSync, cuidado de los ojos, sin resplandor, resolución nítida LS32CG550ENXZA
+
+ASIN: B0CRGJC5ZD
+
+US$264.99
+
+4.5 de 5
+(1,678)
+
+Samsung
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Monitores
+
+AUMENTA TU REALIDAD: Tu mundo de juegos, más realista que nunca. Con una densidad de píxeles 1.7 veces superior a la de Full HD, la resolución QHD ofrece imágenes increíblemente detalladas y nítidas. Experimenta una visión más amplia con más espacio para sumergirte en cada momento de acción
+REACCIONA EN TIEMPO REAL: Experimenta la emoción del juego mientras avanzas rápidamente a través de escenas con una frecuencia de actualización de 165 Hz que elimina el retraso para una acción fluida; Salta sobre los enemigos inmediatamente con un tiempo de respuesta de 1 ms (MPRT) para marcos con un mínimo de desenfoque¹
+EXALTA TUS SENTIDOS: Experimenta el siguiente nivel de juego emocionante; escenas vívidas envuelven aún más firmemente a tu alrededor con la pantalla curva 1000R, llenando tu visión periférica y metiéndote en la piel del personaje
+Mantente sincronizado con toda la acción: AMD Radeon FreeSync mantiene sincronizada la frecuencia de actualización de tu monitor y tarjeta gráfica para reducir el desgarro de la imagen, proporcionando una experiencia de entretenimiento superfluida. Observa películas y juega sin interrupciones
+DESCUBRE DETALLES OCULTOS QUE OTROS PIERDEN: Gráficos inspiradores con HDR10; un caleidoscopio de tonos da vida a las escenas de juego con una increíble vibración; descubre secretos escondidos en las sombras con negros oscuros profundos, blancos luminosos y resolución detallada
+OJOS FRESCOS GANAN MÁS: El modo Eye Saver minimiza la luz azul para ayudar a mantener tus ojos relajados y cómodos cuando juegas durante períodos prolongados; El Odyssey G5 también reduce el parpadeo irritante y cansado de la pantalla, para que puedas concentrarte durante más tiempo
+
+El monitor para juegos Odyssey G55C QHD de Samsung proporciona 1.7 veces la densidad de píxeles de Full HD con imágenes increíblemente detalladas, lo que hace que los juegos sean más realistas que nunca. Con frecuencia de actualización de 165 Hz y tiempo de respuesta de 1 ms (MPRT) para una acción ultra suave y marcos con un desenfoque mínimo. La pantalla 1000R llena tu visión periférica y te atrae al juego. AMD FreeSync™ mantiene sincronizados el monitor y la frecuencia de actualización de la tarjeta gráfica, y reduce el desgarro de la imagen para lograr escenas fluidas y fluidas. Experimente gráficos impresionantes con HDR10, proporcionando tonos casi ilimitados, para negros oscuros profundos y blancos luminosos. El modo Eye Saver minimiza la luz azul y reduce la fatiga ocular, lo que permite largos períodos de juego. ¹"1ms" significa un milisegundo que es el rango de promedio. tiempo de respuesta entre 1.00ms y 1.99ms truncado al número entero. Basado en MPRT medido en condiciones de prueba internas. Los resultados pueden variar según el contenido y la configuración del monitor (requiere la configuración del modo Extremo). MPRT (Tiempo de Respuesta de Imagen en Movimiento) mide el tiempo que tarda un píxel en pasar de un fotograma de imagen a otro (medición de desenfoque de movimiento).
+
+Ratio de aspecto: 16:09
+Acabado de la pantalla: Brillante
+Contraste: 2500:1
+Frecuencia de refresco: 165 Hz
+Tipo de pantalla: LED
+Tecnología de pantalla: LED
+Ángulo de visión: 178 Grados
+Brillo: 118.1 in Candelas por metro cuadrado
+Tamaño de píxel: 0.27
+Valor de la gama de colores: 0.99
+Pantalla a color: Sí
+Tecnología de mejora de la calidad de imagen: HDR10
+Tamaño de pantalla: 32 Pulgadas
+Dimensiones del artículo (profundidad x ancho x alto): 10,7"prof. x 28"an. x 21,01"al. pulgadas
+Unidad de peso: 11,5 Libras
+Resolución: QHD Wide 1440p
+Resolución máxima: 2560 x 1440 Pixels
+Resolución de pantalla: 2560x1440
+Tiempo de respuesta: 1 Milisegundos
+Tecnología de conexión: DisplayPort, HDMI
+Interfaz Hardware: DisplayPort, HDMI
+Adaptive Sync: FreeSync
+Características del producto: Alto rango dinámico, Curvada, Inclinación Ajustable, Sincronización adaptable
+Usos específicos del producto: Videojuegos
+Color: Negro
+Tipo de soporte vesa: Montaje en pared
+Tipo de garantía: 1 año de garantía limitada
+Forma: Curva
+Marca: Samsung
+Número de modelo: LS32CG550ENXZA
+Nombre Modelo: Odyssey G55C
+Descripción de la garantía: 1 Año Fabricante
+UPC: 887276807195
+Fabricante: Samsung
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Contenido de la caja: Cable DP, Cable de alimentación., Soporte.
+Clasificación en los más vendidos de Amazon: nº1,202 en Electrónica (Ver el Top 100 en Electrónica)  nº41 en Monitores de Computadora
+ASIN: B0CRGJC5ZD
+Opinión media de los clientes: 4.5               4.5 de 5 estrellas         
+
+                         (1,678)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.5 de 5 estrellas
+Consumo energético: 50 Vatios
+Voltaje: 240 Voltios
+Puertos HDMI: 1
+Salidas de vídeo: 2
+
+https://www.amazon.com/dp/B0CRGJC5ZD?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/81cYQ1dO5xL._AC_SX425_.jpg
+
+11/5/2026, 2:35:10 p.m.

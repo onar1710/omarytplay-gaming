@@ -1,0 +1,80 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import CategoryGrid from './CategoryGrid.astro';
+
+interface Props {
+	currentSlug: string;
+	tags?: string[];
+	limit?: number;
+	title?: string;
+	columns?: 2 | 3 | 4 | 5;
+}
+
+type TutorialEntry = CollectionEntry<'tutoriales'>;
+
+type ArticleCardItem = {
+	title: string;
+	excerpt?: string;
+	image?: string;
+	slug: string;
+	category?: string;
+	tags?: string[];
+	brand?: string;
+	productType?: string;
+	reviewsCount?: number;
+};
+
+const { currentSlug, tags = [], limit = 6, title = 'Tutoriales relacionados', columns = 3 } = Astro.props as Props;
+
+const normalize = (value: unknown) =>
+	String(value ?? '')
+		.trim()
+		.toLowerCase()
+		.normalize('NFD')
+		.replace(/[\u0300-\u036f]/g, '')
+		.replace(/\s+/g, ' ');
+
+function shuffle<T>(items: T[]): T[] {
+	const arr = [...items];
+	for (let i = arr.length - 1; i > 0; i--) {
+		const j = Math.floor(Math.random() * (i + 1));
+		[arr[i], arr[j]] = [arr[j], arr[i]];
+	}
+	return arr;
+}
+
+const normalizedTags = Array.from(new Set(tags.map((t) => normalize(t)).filter(Boolean)));
+
+const allTutoriales = (await getCollection('tutoriales')) as TutorialEntry[];
+
+const related =
+	normalizedTags.length > 0
+		? allTutoriales.filter((entry: TutorialEntry) => {
+			if (entry.slug === currentSlug) return false;
+			const entryTags = Array.isArray(entry.data.tags) ? entry.data.tags : [];
+			const normalizedEntryTags = entryTags.map((t: unknown) => normalize(t)).filter(Boolean);
+			return normalizedEntryTags.some((t: string) => normalizedTags.includes(t));
+		})
+		: [];
+
+const articles: ArticleCardItem[] = shuffle(related)
+	.slice(0, Math.max(0, Number(limit) || 0))
+	.map((entry: TutorialEntry) => ({
+		title: entry.data.title,
+		excerpt: entry.data.description ?? '',
+		image: entry.data.heroImage,
+		slug: `/tutoriales/${entry.slug}`,
+		category: 'Tutoriales',
+		tags: entry.data.tags ?? [],
+		brand: (entry.data.tags?.[0] ?? '').toString(),
+		productType: (entry.data.productType ?? '').toString(),
+		reviewsCount: 0
+	}));
+---
+
+{articles.length > 0 && (
+	<section class="mt-12">
+		<h2 class="text-2xl font-bold text-gray-900 mb-5">{title}</h2>
+		<CategoryGrid articles={articles} columns={columns} />
+	</section>
+)}

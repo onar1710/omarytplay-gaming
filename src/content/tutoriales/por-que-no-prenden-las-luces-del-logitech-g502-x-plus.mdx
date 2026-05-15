@@ -1,0 +1,161 @@
+---
+title: "Por qué no prenden las luces del Logitech G502 X Plus"
+description: "Soluciona el problema de la iluminación RGB del Logitech G502 X Plus. Aprende a activar LIGHTSYNC en G HUB, resolver conflictos con Dynamic Lighting y corregir luces que se apagan o no se guardan."
+pubDate: 2026-05-09
+category: "Tutoriales"
+tags: ["mouse Logitech G502 X Plus"]
+heroImage: "/imagen-articulos/logitech-g502-x-plus-rgb-no-funciona.jpg"
+author: "OMAR YT PLAY"
+productType: "Logitech G502 X Plus"
+---
+
+El Logitech G502 X Plus es uno de los mouse gaming más populares de la marca, y buena parte de su atractivo reside en su sistema de iluminación LIGHTSYNC RGB. Sin embargo, muchos usuarios se encuentran con una situación frustrante: el mouse funciona perfectamente para navegar y jugar, pero las luces simplemente no encienden, se apagan de forma inesperada o cambian a un efecto que no se configuró.
+
+Este problema tiene múltiples causas posibles y casi todas están relacionadas con software, perfiles o configuraciones del sistema operativo, no con un defecto físico del dispositivo. A continuación se explican las razones más frecuentes y las soluciones correspondientes para recuperar el control total de la iluminación.
+
+## Causas comunes por las que las luces del G502 X Plus no funcionan
+
+Antes de pensar en un fallo de hardware, conviene revisar los factores que más habitualmente impiden que el RGB funcione como se espera.
+
+- **LIGHTSYNC está desactivado en G HUB.** Si la iluminación se configuró como "Apagado" o se eliminó el efecto, el mouse no emitirá luz aunque el hardware esté en perfecto estado.
+- **Batería baja.** El G502 X Plus es inalámbrico y, cuando el nivel de batería desciende demasiado, el sistema reduce o apaga la iluminación para conservar energía.
+- **Perfil incorrecto cargado.** G HUB permite crear múltiples perfiles. Si el perfil activo no tiene efectos RGB asignados, las luces no aparecerán.
+- **Ahorro de energía activado.** Tanto el mouse como el sistema operativo pueden suspender la iluminación cuando el dispositivo entra en reposo.
+- **Conflicto con Windows Dynamic Lighting.** Windows incorpora su propio sistema de control de iluminación que puede interferir con G HUB.
+- **Firmware desactualizado o conexión deficiente.** Un firmware antiguo o una conexión LIGHTSPEED inestable pueden provocar comportamientos erráticos en el RGB.
+
+## Cómo activar la iluminación LIGHTSYNC en G HUB
+
+El primer paso consiste en verificar que la iluminación esté habilitada dentro de Logitech G HUB. Este es el punto de partida más importante y el que resuelve la mayoría de los casos.
+
+1. **Abrir Logitech G HUB** y hacer clic sobre la imagen del G502 X Plus en la pantalla principal.
+2. **Ir a la pestaña de Iluminación** (icono de bombilla o panel de luz en el menú lateral).
+3. **Comprobar que no esté seleccionada la opción "Apagado".** Si lo está, elegir un efecto como **Fixed**, **Color Cycle**, **Breathing** o cualquier otro disponible.
+4. **Ajustar el brillo.** Incluso con un efecto activo, el control deslizante de brillo puede estar al mínimo. Subirlo hasta el nivel deseado.
+5. **Guardar los cambios.** Algunos efectos requieren confirmación para aplicarse.
+
+Si después de estos pasos las luces siguen sin encender, el problema probablemente se encuentra en otra área del sistema.
+
+## Solucionar problemas de perfiles y memoria integrada
+
+El Logitech G502 X Plus almacena hasta **5 perfiles en su memoria integrada**, lo que permite usar los ajustes básicos sin tener G HUB abierto. No obstante, la iluminación avanzada solo funciona cuando el software está en ejecución.
+
+### Perfil incorrecto o vacío
+
+Si se crearon varios perfiles en G HUB, es posible que el perfil activo no tenga efectos de luz configurados. Para corregirlo:
+
+- Revisar qué perfil está seleccionado en la parte superior de la pantalla de G HUB.
+- Verificar que ese perfil tenga un efecto RGB asignado en la pestaña de iluminación.
+- Si se desea que el mismo efecto se aplique a todos los perfiles, usar la función de **asignar a todos los perfiles** disponible en el menú de iluminación.
+
+### Memoria integrada sin efectos
+
+Cuando el modo **On-Board Memory** está activado, G HUB deja de gestionar la iluminación en tiempo real. En ese caso:
+
+- Entrar en la sección de **On-Board Memory Mode** dentro de G HUB.
+- Verificar si está activado. Si es así, desactivarlo temporalmente para confirmar que los efectos funcionan con el software abierto.
+- Si se prefiere mantener la memoria integrada, entender que la personalización RGB avanzada queda limitada a los perfiles guardados internamente.
+
+## Ahorro de energía y suspensiones
+
+Uno de los motivos más frecuentes por los que las luces se apagan sin razón aparente tiene relación con las funciones de ahorro de energía.
+
+### Suspensión por inactividad del mouse
+
+El G502 X Plus incluye un **modo de suspensión** que se activa tras un periodo de inactividad. Cuando esto ocurre, la iluminación se apaga para conservar batería. Al mover el mouse, la luz debería volver a encender en pocos segundos.
+
+Si la iluminación no se recupera tras el reposo:
+
+- Comprobar el nivel de batería en G HUB. Si está por debajo del 15 %, cargar el mouse antes de continuar.
+- Revisar si el perfil activo tiene un efecto que requiere conexión constante con G HUB. Algunos efectos avanzados pueden tardar en reactivarse.
+
+### Ajustes de energía de Windows
+
+Windows puede desactivar puertos USB para ahorrar energía, lo cual afecta al receptor LIGHTSPEED y, en consecuencia, a la iluminación. Para revisarlo:
+
+1. Abrir el **Administrador de dispositivos**.
+2. Expandir la sección **Controladores USB** (o "Universal Serial Bus controllers").
+3. Hacer clic derecho en cada **Concentrador USB raíz**, seleccionar **Propiedades** y desmarcar la casilla **"Permitir que el equipo apague este dispositivo para ahorrar energía"** en la pestaña **Administración de energía**.
+
+Este ajuste evita que Windows desconecte el receptor y garantiza que el RGB se mantenga activo.
+
+## Conflictos con Windows Dynamic Lighting
+
+Desde versiones recientes, Windows incorporó una función llamada **Dynamic Lighting** que permite controlar la iluminación RGB de dispositivos compatibles directamente desde el sistema operativo. El Logitech G502 X Plus es compatible con esta función, lo cual puede generar un conflicto con G HUB.
+
+### Qué ocurre cuando Dynamic Lighting interfiere
+
+Cuando Dynamic Lighting está activado, Windows puede tomar el control de la iluminación y aplicar sus propios ajustes, ignorando los perfiles configurados en G HUB. Los síntomas incluyen:
+
+- Luces que cambian de color al reiniciar el equipo.
+- Efectos que no coinciden con lo seleccionado en G HUB.
+- Luces que se encienden en un color fijo sin poder modificarse.
+
+### Cómo desactivar Dynamic Lighting
+
+1. Abrir **Configuración de Windows**.
+2. Ir a **Personalización** y luego a **Dynamic Lighting** (también se puede buscar directamente en la barra de búsqueda).
+3. Buscar el Logitech G502 X Plus en la lista de dispositivos.
+4. Desactivar el control de iluminación desde esa pantalla, o bien establecer la prioridad para que G HUB tenga el control exclusivo.
+
+Con Dynamic Lighting deshabilitado, G HUB recupera el control total de la iluminación y los efectos vuelven a aplicarse de forma normal.
+
+## Actualizar firmware y verificar conexión
+
+Un firmware desactualizado o una conexión inestable entre el mouse y el receptor LIGHTSPEED puede provocar que la iluminación se comporte de manera errática.
+
+### Actualizar el firmware desde G HUB
+
+1. Conectar el mouse al cable USB incluido (modo con cable).
+2. Abrir G HUB y acceder a la pantalla del dispositivo.
+3. Buscar la sección de **actualizaciones de firmware** dentro de la configuración del mouse (icono de engranaje).
+4. Si hay una actualización disponible, seguirlas instrucciones en pantalla. **No desconectar el mouse durante el proceso.**
+
+### Verificar la conexión LIGHTSPEED
+
+- Asegurarse de que el receptor esté conectado a un **puerto USB directo del equipo**, no a un hub o extensión.
+- Mantener el receptor **cerca del mouse**, preferiblemente en el escritorio usando el adaptador incluido.
+- Probar con **otro puerto USB** si la conexión parece inestable.
+
+## Cuándo sospechar de un fallo físico
+
+Si se han revisado todos los puntos anteriores y la iluminación sigue sin funcionar, existe la posibilidad de un fallo en el hardware. Antes de llegar a esa conclusión, conviene realizar estas pruebas finales:
+
+- **Probar el mouse en otro equipo** sin G HUB instalado. Si el RGB funciona en otro PC, el problema está en la configuración del sistema original.
+- **Restablecer el mouse a valores de fábrica** desde G HUB (opción disponible en la configuración avanzada del dispositivo).
+- **Reinstalar Logitech G HUB** completamente, eliminando primero el software y reinstalando la versión más reciente desde la página oficial de Logitech.
+- **Conectar el mouse en modo cable** para descartar problemas de conexión inalámbrica.
+
+Si tras todas estas verificaciones las luces siguen sin encender en ningún equipo y en ningún modo de conexión, es probable que el LED o el circuito de iluminación presente un defecto. En ese caso, contactar con el **soporte de Logitech** para gestionar la garantía sería el paso correcto.
+
+## Conclusión
+
+La iluminación del Logitech G502 X Plus depende de una combinación de software, perfiles y configuraciones del sistema operativo. En la gran mayoría de los casos, el problema no es un fallo de hardware sino un perfil sin efectos, un conflicto con Dynamic Lighting o un ajuste de ahorro de energía que apaga el RGB.
+
+Revisar G HUB como punto de partida, verificar los perfiles activos, desactivar Dynamic Lighting y comprobar la batería y la conexión son los pasos que resuelven la mayoría de las incidencias. Solo cuando ninguna de estas soluciones funciona vale la pena considerar un fallo físico y recurrir al soporte técnico.
+
+## Preguntas frecuentes
+
+### ¿Por qué las luces del G502 X Plus se apagan solas después de un rato?
+
+El mouse entra en modo de suspensión por inactividad para ahorrar batería. Al moverlo, la iluminación debería volver a encenderse en unos segundos. Si no lo hace, revisar el nivel de batería y los ajustes de ahorro de energía de Windows.
+
+### ¿Las luces RGB funcionan sin Logitech G HUB instalado?
+
+El G502 X Plus puede almacenar perfiles básicos en su memoria integrada, pero la iluminación avanzada y los efectos personalizados requieren G HUB ejecutándose en segundo plano.
+
+### ¿Windows Dynamic Lighting puede apagar las luces del mouse?
+
+Dynamic Lighting no apaga las luces directamente, pero puede tomar el control de la iluminación y aplicar sus propios ajustes, ignorando los perfiles de G HUB. Desactivar esta función desde la Configuración de Windows suele resolver el conflicto.
+
+### ¿La iluminación RGB consume mucha batería?
+
+Sí, la iluminación LIGHTSYNC es uno de los factores que más afectan la autonomía del G502 X Plus. Reducir el brillo o usar efectos más simples ayuda a prolongar la duración de la carga.
+
+### ¿Qué hago si G HUB no muestra la pestaña de iluminación?
+
+Cerrar G HUB por completo desde el administrador de tareas y volver a abrirlo. Si el problema persiste, desinstalar el software, eliminar la carpeta de configuración residual y reinstalar la versión más reciente.
+
+### ¿Puedo usar el RGB del G502 X Plus en modo cable?
+
+Sí, conectar el mouse con el cable USB incluido no solo permite usarlo con cable sino también actualizar el firmware. La iluminación funciona de igual manera en ambos modos de conexión.

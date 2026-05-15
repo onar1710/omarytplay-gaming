@@ -1,0 +1,34 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import CategoryLayout from '../layouts/CategoryLayout.astro';
+import CategoryGrid from '../components/CategoryGrid.astro';
+
+const heroImage = '/imagen/imagen-categorias/tutoriales-categoria.jpg';
+
+const entries = (await getCollection('tutoriales')).sort((a: CollectionEntry<'tutoriales'>, b: CollectionEntry<'tutoriales'>) => {
+	const ad = a.data.pubDate?.valueOf?.() ?? 0;
+	const bd = b.data.pubDate?.valueOf?.() ?? 0;
+	return bd - ad;
+});
+const articles = entries.map((entry: CollectionEntry<'tutoriales'>) => ({
+  title: entry.data.title,
+  excerpt: entry.data.description ?? '',
+  image: entry.data.heroImage,
+  slug: `/tutoriales/${entry.slug}`,
+  category: 'Tutoriales',
+  tags: entry.data.tags ?? []
+}));
+
+---
+
+<CategoryLayout 
+  title="Tutoriales" 
+  description="Guías paso a paso, tutoriales prácticos y consejos para mejorar tu experiencia gaming. Aprende configuraciones, optimizaciones y trucos."
+  heroImage={heroImage}
+>
+  <CategoryGrid 
+    articles={articles} 
+    columns={5} 
+    emptyMessage="Próximamente tutoriales. ¡Vuelve pronto!"
+  />
+</CategoryLayout>

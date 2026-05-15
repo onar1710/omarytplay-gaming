@@ -1,0 +1,256 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import SpecsCard from '../../components/SpecsCard.astro';
+import TocCard from '../../components/TocCard.astro';
+import InterlinkInterno from '../../components/InterlinkInterno.astro';
+import ResenasRelacionadas from '../../components/ResenasRelacionadas.astro';
+
+export async function getStaticPaths() {
+	const entries = await getCollection('resenas');
+	return entries.map((entry: (typeof entries)[number]) => ({
+		params: { slug: entry.slug },
+		props: { entry }
+	}));
+}
+
+const { entry } = Astro.props;
+const { Content } = await entry.render();
+
+type SpecItem = { label: string; value: string };
+
+async function loadSpecsFromArchivoArticulos(heroImage?: string): Promise<SpecItem[] | null> {
+	if (!heroImage) return null;
+
+	const modules = (import.meta as any).glob('../../../archivo-articulos/*.txt', {
+		query: '?raw',
+		import: 'default'
+	}) as Record<string, () => Promise<string>>;
+
+	for (const loader of Object.values(modules)) {
+		const content = await loader();
+		if (!content.includes(heroImage)) continue;
+
+		const lines = content
+			.split(/\r?\n/)
+			.map((l) => l.trim())
+			.filter(Boolean);
+
+		const items: SpecItem[] = [];
+		const seen = new Set<string>();
+		for (const line of lines) {
+			if (!line.includes(':')) continue;
+			if (/^https?:\/\//i.test(line)) continue;
+			if (/^var\s+/i.test(line)) continue;
+			if (/^P\.when\(/i.test(line)) continue;
+
+			const match = line.match(/^([^:]{2,}):\s*(.+)$/);
+			if (!match) continue;
+			const label = match[1].trim();
+			const value = match[2].trim();
+			if (!label || !value) continue;
+			if (label.toLowerCase() === 'asin') continue;
+			if (label.toLowerCase().includes('opinión media')) continue;
+			if (label.toLowerCase().includes('clasificación en los más vendidos')) continue;
+			if (seen.has(label.toLowerCase())) continue;
+			seen.add(label.toLowerCase());
+			items.push({ label, value });
+		}
+
+		return items.length > 0 ? items : null;
+	}
+
+	return null;
+}
+
+const specsItems: SpecItem[] =
+	(entry.data.specs && entry.data.specs.length > 0
+		? entry.data.specs
+		: (await loadSpecsFromArchivoArticulos(entry.data.heroImage)) ?? []) as SpecItem[];
+
+function formatDate(value: Date | undefined): string {
+	if (!value) return '';
+	try {
+		return value.toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: '2-digit' });
+	} catch {
+		return '';
+	}
+}
+
+const seo = {
+	title: entry.data.title,
+	description: entry.data.description ?? '',
+	image: entry.data.heroImage,
+	type: 'article',
+	publishedTime: entry.data.pubDate ? entry.data.pubDate.toISOString() : undefined,
+	authorName: entry.data.author ?? 'OMAR YT PLAY',
+	tags: entry.data.tags ?? []
+};
+---
+
+<Layout seo={seo}>
+	<main class="min-h-screen bg-gray-50 py-12">
+		<article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+			{entry.data.heroImage && (
+				<div class="w-full mb-8">
+					<img
+						src={entry.data.heroImage}
+						alt={entry.data.title}
+						class="w-full h-56 md:h-72 object-contain"
+						loading="eager"
+					/>
+				</div>
+			)}
+
+			<div class="flex items-center gap-2 mb-6 text-sm text-gray-600">
+				<img src="/logo.svg" alt="Logo" class="w-5 h-5" />
+				<span class="font-semibold text-gray-900">{entry.data.author ?? 'OMAR YT PLAY'}</span>
+				{entry.data.pubDate && (
+					<>
+						<span class="text-gray-400">-</span>
+						<time datetime={entry.data.pubDate.toISOString()}>{formatDate(entry.data.pubDate)}</time>
+					</>
+				)}
+			</div>
+			
+			<h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 font-condensed">
+				{entry.data.title}
+			</h1>
+
+			<div id="toc-card">
+				<TocCard defaultOpen={false} />
+			</div>
+
+			<div id="specs-card">
+				<SpecsCard items={specsItems} />
+			</div>
+			
+			<div class="article-content">
+				<Content components={{ SpecsCard }} />
+			</div>
+
+			<InterlinkInterno
+				currentSlug={entry.slug}
+				currentCollection="resenas"
+				tags={entry.data.tags ?? []}
+				wordCount={(entry.body ?? '').split(/\s+/).filter(Boolean).length}
+			/>
+
+			<ResenasRelacionadas currentSlug={entry.slug} productType={entry.data.productType} />
+
+			<script>
+				(function () {
+					const toc = document.getElementById('toc-card');
+					const container = document.querySelector('.article-content');
+					if (!toc || !container) return;
+
+					const headings = Array.from(container.querySelectorAll('h2, h3'));
+					if (headings.length === 0) {
+						const empty = toc.querySelector('[data-toc-empty]') as HTMLElement | null;
+						if (empty) empty.hidden = false;
+						return;
+					}
+
+					let firstH2 = null;
+					for (const h of headings) {
+						if (h.tagName.toLowerCase() === 'h2') {
+							firstH2 = h;
+							break;
+						}
+					}
+					if (firstH2) firstH2.parentNode?.insertBefore(toc, firstH2);
+
+					const list = toc.querySelector('[data-toc-list]') as HTMLOListElement | null;
+					if (!list) return;
+
+					const ensureId = (el: HTMLElement) => {
+						if (el.id) return el.id;
+						const base = (el.textContent || 'seccion')
+							.trim()
+							.toLowerCase()
+							.normalize('NFD')
+							.replace(/[\u0300-\u036f]/g, '')
+							.replace(/[^a-z0-9\s-]/g, '')
+							.replace(/\s+/g, '-')
+							.replace(/-+/g, '-')
+							.replace(/^-|-$/g, '');
+						let id = base || 'seccion';
+						let i = 2;
+						while (document.getElementById(id)) {
+							id = `${base || 'seccion'}-${i++}`;
+						}
+						el.id = id;
+						return id;
+					};
+
+					list.innerHTML = '';
+					for (const h of headings) {
+						const level = h.tagName.toLowerCase();
+						const id = ensureId(h as HTMLElement);
+						const li = document.createElement('li');
+						li.className = level === 'h3' ? 'pl-4' : '';
+
+						const a = document.createElement('a');
+						a.href = `#${id}`;
+						a.textContent = (h.textContent || '').trim();
+						a.className = 'block rounded-lg px-3 py-2 border border-white/10 bg-black/30 text-white/90 hover:bg-gaming-green-primary/10 hover:border-gaming-green-primary/40 transition-colors';
+						a.addEventListener('click', (e) => {
+							e.preventDefault();
+							document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+						});
+
+						li.appendChild(a);
+						list.appendChild(li);
+					}
+				})();
+			</script>
+
+			<script>
+				(function () {
+					const card = document.getElementById('specs-card');
+					const container = document.querySelector('.article-content');
+					if (!card || !container) return;
+
+						const nodes = Array.from(container.children).filter((n) => {
+							const tag = n.tagName?.toLowerCase?.() ?? '';
+							return tag !== 'script' && tag !== 'style';
+						});
+
+						if (nodes.length === 0) {
+							container.prepend(card);
+							return;
+						}
+
+						const midIndex = Math.floor(nodes.length / 2);
+						const h2s = nodes
+							.map((n, idx) => ({ n, idx, tag: n.tagName?.toLowerCase?.() ?? '' }))
+							.filter((x) => x.tag === 'h2');
+
+						if (h2s.length > 0) {
+							let best = h2s[0];
+							let bestDist = Math.abs(best.idx - midIndex);
+							for (const h of h2s) {
+								const dist = Math.abs(h.idx - midIndex);
+								if (dist < bestDist) {
+									best = h;
+									bestDist = dist;
+								}
+							}
+							best.n?.parentNode?.insertBefore(card, best.n);
+							return;
+						}
+
+						const anchor = nodes[midIndex];
+						anchor?.parentNode?.insertBefore(card, anchor);
+				})();
+			</script>
+		</article>
+	</main>
+</Layout>
+
+<style>
+	@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap');
+	.font-condensed {
+		font-family: 'Roboto Condensed', 'Segoe UI Condensed', system-ui, sans-serif;
+	}
+</style>

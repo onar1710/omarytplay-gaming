@@ -1,0 +1,81 @@
+Fuente de alimentación ATX de 600 W, ESGAMING con ventilador de refrigeración ultra silencioso de 4.724 in, todas las protecciones
+
+ASIN: B0CYGWYKXX
+
+US$33.98
+
+4.2 de 5
+(76)
+
+ESGAMING
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Sistemas de Alimentación
+
+-Conectores preinstalados: 1 x 24pin alimentación principal, 1 x 4+4pin CPU 12V, 2 x PCI 6+2pin, 4 x SATA, 4 x PATA, 1 x FDD
+-Ventilador de enfriamiento grande de 4.724 in: Ventilador negro de 4.724 in controlado térmicamente automáticamente. Salida: +3.3V@16A, +5V@20A, +12V@45A, -12V@0.5A, +5VSB@2.5A
+-Protecciones de seguridad: Todas las protecciones con protecciones de cortocircuito/sobrecorriente/sobretensión/sobrepotencia/bajo voltaje/sobretemperatura
+-Cabina negra plana: El conector de la GPU PCI-E de 8 pines se puede dividir para convertirse en un conector 6+2, el conector de CPU de 8 pines se puede dividir para convertirse en un conector 4+4
+-Consejos: Cambiar voltaje de entrada 110-230V a través del botón rojo
+
+Dispositivos compatibles: Escritorio
+Entradas analógicas rgb: ATX
+Vataje de salida: 600 Vatios
+Factor de forma: ATX
+Vataje: 600 vatios
+Método Enfriamiento: Aire
+Diseño de la unidad de alimentación: No modular
+Cantidad de conectores: 14
+Número de ventiladores: 1
+Tamaño Ventilador: 120 Milímetros
+Voltaje de entrada máximo: 230 Voltios (CA)
+Voltaje de entrada mínimo: 115 Voltios
+Tipo de conector bus del sistema: 20+4 pines
+Nombre Modelo: 600W no modular
+Marca: ESGAMING
+Fabricante: ESGAMING
+Nº de pieza del fabricante: 600W Non-Modular
+Número de modelo: 600W Non-Modular
+Descripción de la garantía: 12 Meses
+Clasificación en los más vendidos de Amazon: nº416 en Sistemas de Alimentación de Computadoras
+ASIN: B0CYGWYKXX
+Opinión media de los clientes: 4.2               4.2 de 5 estrellas         
+
+                         (76)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.2 de 5 estrellas
+Dimensiones Artículo: 5,51 x 3,15 x 5,91 pulgadas
+
+https://www.amazon.com/dp/B0CYGWYKXX?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71FmvKlSNoL._AC_SX425_.jpg
+
+11/5/2026, 5:07:19 p.m.

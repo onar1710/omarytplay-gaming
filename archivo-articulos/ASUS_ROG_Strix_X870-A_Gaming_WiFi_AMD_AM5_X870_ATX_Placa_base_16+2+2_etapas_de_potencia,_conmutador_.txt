@@ -1,0 +1,96 @@
+ASUS ROG Strix X870-A Gaming WiFi AMD AM5 X870 ATX Placa base 16+2+2 etapas de potencia, conmutador OC dinámico, Core Flex, DDR5 AEMP, WiFi 7, 4X M.2, PCIe® 5.0, Q-Release Slim, USB4®, IA OCing y
+
+ASIN: B0DF12WKQY
+
+COP840,600
+
+4.5 de 5
+(627)
+
+Asus
+
+
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Tarjetas Madres
+
+Listo para PC con IA avanzada: Diseñado para el futuro de la computación de IA, con la potencia y conectividad necesarias para aplicaciones de IA exigentes
+Zócalo AMD AM5: Listo para procesadores de escritorio AMD Ryzen 7000, 8000 y 9000 series
+Control inteligente: Overclocking de IA exclusivo de ASUS, AI Cooling II, redes de IA y AEMP para simplificar la configuración y mejorar el rendimiento
+Tecnologías de overclocking ROG Strix: Interruptor de OC dinámico, Core Flex, Clock asincrónico y mejora PBO
+Solución de alimentación robusta: solución de potencia de 16 más 2 más 2 con clasificación para 90A por etapa con conectores de alimentación ProCool II duales, inductores de aleación de alta calidad y condensadores duraderos para soportar procesadores multinúcleo
+
+Eleva tu construcción con el WiFi para juegos ROG Strix X870-A. Con una elegante PCB blanca y soporte para procesadores AMD Ryzen™ serie 9000, esta placa base ofrece la potencia y la conectividad necesarias para aplicaciones avanzadas de IA. Con capacidades DDR5, PCIe 5.0, USB4® y WiFi 7, la mezcla definitiva de estilo y rendimiento.
+
+Zócalo del procesador: Enchufe AM5
+Dispositivos compatibles: Ordenador personal
+Memoria RAM: DDR5
+Procesadores compatibles: AMD Ryzen™ serie 9000, 8000 y 7000
+Tipo de circuito integrado: AMD X870
+Velocidad Reloj Memoria: 160 MHz
+Plataforma: Windows 11
+Tipo de procesador: AMD Ryzen 7
+Capacidad de almacenamiento: 192 GB
+Capacidad máxima de la memoria RAM: 192 GB
+Tipo de conector de alimentación principal: 24 pines
+Interfaz de tarjeta gráfica 1: PCI Express
+Ranuras disponibles: 4
+Puertos: 10
+Tipo de conector S/PDIF: Óptico
+Estándar del bus del sistema compatible: SATA 3
+Total de puertos SATA: 2
+Puertos USB: 21
+Puertos Ethernet: 1
+Puertos HDMI: 1
+Total de puertos PCIe: 1
+Familia del chipset: AMD X870
+Marca: Asus
+Nombre Modelo: ROG STRIX X870-A JUEGOS WIFI
+Número de modelo: ROG STRIX X870-A GAMING WIFI
+Fabricante: ASUS
+UPC: 197105737853
+Nº de pieza del fabricante: ROG STRIX X870-A GAMING WIFI
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Contenido de la caja: ROG STRIX X870-A JUEGOS WIFI
+Descripción de la garantía: 3 años
+Clasificación en los más vendidos de Amazon: nº7 en Tarjetas Madres para Computadoras
+ASIN: B0DF12WKQY
+Opinión media de los clientes: 4.5               4.5 de 5 estrellas         
+
+                         (627)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.5 de 5 estrellas
+Dimensiones del artículo (largo x ancho x alto): 2,7"l. x 13,9"an. x 10,8"al. pulgadas
+Duración de la disponibilidad de piezas de recambio en la UE: 2 Años
+
+https://www.amazon.com/dp/B0DF12WKQY?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/81qHDArHfWL._AC_SY300_SX300_QL70_FMwebp_.jpg
+
+11/5/2026, 12:08:41 p.m.

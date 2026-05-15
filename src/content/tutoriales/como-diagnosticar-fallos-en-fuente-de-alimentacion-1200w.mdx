@@ -1,0 +1,166 @@
+---
+title: "Cómo Diagnosticar Fallos en la Fuente de Alimentación RAIJINTEK Ampere 1200"
+description: "Aprende a diagnosticar fallos en tu fuente RAIJINTEK Ampere 1200W paso a paso: paperclip test, pruebas con multímetro, síntomas comunes y cuándo activar la garantía."
+pubDate: 2026-05-04
+category: "Tutoriales"
+tags: ["fuente de alimentacion RAIJINTEK Ampere 1200"]
+heroImage: "/imagen-articulos/diagnosticar-fallos-fuente-raijintek-ampere-1200.jpg"
+author: "OMAR YT PLAY"
+productType: "Fuente de alimentación"
+---
+
+Cuando un equipo de alto rendimiento deja de funcionar de forma estable —ya sea que no enciende, se apaga en plena carga o presenta reinicios inexplicables—, la fuente de alimentación suele ser el primer sospechoso y, paradójicamente, el componente que más cuesta diagnosticar sin los conocimientos adecuados. La **RAIJINTEK Ampere 1200** es una unidad diseñada para sistemas exigentes con tarjetas gráficas de consumo elevado y procesadores de alto TDP, lo que significa que cualquier fallo eléctrico no solo afecta el rendimiento, sino que pone en riesgo componentes mucho más costosos.
+
+Antes de asumir lo peor o desmontar todo el equipo, existe un protocolo de diagnóstico ordenado que permite aislar el problema real. Desde verificaciones básicas hasta pruebas con multímetro y el conocido paperclip test, cada paso aporta información valiosa para determinar si la fuente es realmente la culpable o si el origen del fallo está en otra parte del sistema.
+
+---
+
+## Síntomas comunes que indican un problema en la fuente de alimentación
+
+No todos los fallos eléctricos tienen el mismo origen, pero sí comparten señales reconocibles. Identificar el síntoma con precisión es el primer paso para un diagnóstico acertado.
+
+**La fuente no enciende en absoluto.** Al pulsar el botón de encendido del gabinete no ocurre nada: ni ventiladores giran, ni luces de la placa base se iluminan, ni hay ruido alguno. Este síntoma apunta directamente a un fallo en la unidad de poder o, como mínimo, en la alimentación eléctrica que le llega.
+
+**El equipo se apaga de forma repentina durante el uso.** Suele ocurrir bajo carga intensa (juegos, renderizado, benchmarks) y sin previo aviso. No hay pantalla azul ni mensaje de error: simplemente todo se apaga como si alguien hubiera desconectado el cable de corriente.
+
+**Reinicios aleatorios sin patrón claro.** El sistema se reinicia solo en momentos impredecibles, incluso en reposo. A veces funciona durante horas sin problemas y otras veces falla a los pocos minutos de encenderse.
+
+**Olor a quemado proveniente del gabinete.** Este es un síntoma grave e inequívoco. Si al abrir el gabinete se percibe olor a componentes quemados, lo más probable es que algún capacitor o componente interno de la fuente haya fallado. En este caso, **no se debe seguir usando la unidad bajo ninguna circunstancia**.
+
+**Sonidos eléctricos anormales.** Chasquidos, zumbidos fuertes o crepitaciones provenientes de la fuente indican descargas eléctricas internas o bobinas con vibración excesiva. Un ligero coil whine es normal en fuentes de alta potencia bajo carga, pero cualquier sonido fuerte o irregular merece atención.
+
+---
+
+## Tabla de síntomas, causas probables y acción recomendada
+
+| Síntoma observado | Causa probable | Acción recomendada |
+|---|---|---|
+| No enciende, sin ninguna señal eléctrica | Cable de alimentación dañado, interruptor trasero apagado, fusible interno quemado o fuente defectuosa | Verificar cable y interruptor, realizar paperclip test |
+| Se apaga bajo carga intensa | Protección OCP/OPP activada, degradación de componentes internos, temperatura excesiva | Probar con menor carga, revisar ventilación de la fuente, testear con multímetro |
+| Reinicios aleatorios en cualquier momento | Voltaje inestable, ripple excesivo, capacitor interno en mal estado | Medir voltajes con multímetro, comparar con especificaciones ATX |
+| Olor a quemado | Capacitor reventado, componente interno quemado | **Desconectar inmediatamente. No usar. Activar garantía** |
+| Chasquidos o crepitaciones eléctricas | Arco eléctrico interno, bobina suelta | Desconectar y solicitar reemplazo bajo garantía |
+| El ventilador no gira pero la fuente funciona | Ventilador defectuoso o bloqueado por polvo | Si la fuente aún funciona, reemplazar ventilador o solicitar soporte |
+
+---
+
+## Primeras verificaciones antes de abrir el diagnóstico avanzado
+
+Antes de recurrir al multímetro o al paperclip test, conviene descartar los fallos más simples y frecuentes. Muchos diagnósticos terminan en falso positivo por saltarse esta fase.
+
+**Verificar el cable de alimentación CA.** Probarlo en otro dispositivo o reemplazarlo directamente. Un cable con el internamente dañado puede suministrar corriente de forma intermitente.
+
+**Comprobar el interruptor trasero de la fuente.** La RAIJINTEK Ampere 1200 cuenta con un interruptor físico en la parte trasera junto al conector de corriente. Debe estar en posición **I (encendido)**.
+
+**Revisar la conexión del cable de 24 pines a la placa base.** Un cable parcialmente insertado puede impedir el arranque total. Retirarlo y volver a conectarlo con firmeza hasta escuchar el clic del seguro.
+
+**Inspeccionar el cable CPU de 8 pines (o 4+4).** Si este conector no está bien asentado en la placa base, el sistema no arrancará. Está situado en la esquina superior izquierda de la placa, cerca del socket del procesador.
+
+**Comprobar la toma eléctrica.** Probar con otra regleta o enchufar directamente a la pared. Una regleta defectuosa o sobrecargada puede ser la causa real del problema.
+
+Si tras estas verificaciones el fallo persiste, es momento de pasar a pruebas más técnicas.
+
+---
+
+## Cómo realizar el paperclip test en la RAIJINTEK Ampere 1200
+
+El paperclip test es una técnica que permite determinar si la fuente de alimentación es capaz de encender por sí sola, desconectada de todos los componentes del sistema. **Es una prueba básica de funcionalidad, no una garantía de que la fuente entregue voltajes correctos bajo carga.**
+
+### Materiales necesarios
+
+- Un clip metálico de papel doblado en forma de U
+- Un ventilador de gabinete o cualquier dispositivo que se alimente por Molex o SATA para verificar que la fuente realmente funciona
+
+### Procedimiento paso a paso
+
+**1. Desconectar la fuente de todo.** Retirar todos los cables del motherboard, GPU, discos duros y cualquier otro dispositivo. La fuente debe quedar completamente aislada del sistema.
+
+**2. Localizar el conector de 24 pines.** Con el conector mirando hacia ti (con las pestañas de sujeción arriba), identifica el **pin 16 (cable verde PS_ON)** y cualquier **pin de tierra (cable negro)**.
+
+**3. Insertar el clip.** Con la fuente desconectada de la corriente, introducir un extremo del clip en el pin verde (PS_ON) y el otro extremo en cualquiera de los pines negros adyacentes.
+
+**4. Conectar la fuente a la corriente y encender el interruptor trasero.** Si la fuente está en buen estado, el ventilador interno debería empezar a girar y la unidad debería emitir un leve zumbido de funcionamiento.
+
+**5. Verificar voltajes con multímetro (opcional pero recomendado).** Si la fuente enciende, el siguiente paso es medir los voltajes en los conectores para confirmar que entrega lo que debe.
+
+### Interpretación de resultados
+
+- **La fuente enciende y el ventilador gira:** La unidad básica funciona. El problema probablemente no está en la fuente, sino en la placa base, el botón de encendido del gabinete o el cableado.
+- **La fuente no enciende:** La unidad tiene un fallo interno. Puede ser el fusible, el circuito de protección o un componente dañado.
+- **La fuente enciende brevemente y se apaga:** Protección contra cortocircuito activada. Verificar que no haya cables pelados haciendo contacto.
+
+---
+
+## Prueba con multímetro: cómo medir voltajes correctamente
+
+Si el paperclip test indica que la fuente enciende, la siguiente etapa es confirmar que los voltajes de salida están dentro de las especificaciones ATX. La RAIJINTEK Ampere 1200 debe entregar tres líneas principales:
+
+| Línea de voltaje | Especificación ATX | Margen aceptable |
+|---|---|---|
+| +12V | 12.0V | 11.4V – 12.6V |
+| +5V | 5.0V | 4.75V – 5.25V |
+| +3.3V | 3.3V | 3.14V – 3.47V |
+
+### Cómo medir cada línea
+
+Con la fuente encendida por paperclip test y un multímetro ajustado a **voltaje de corriente continua (DCV)**:
+
+- **Para medir +12V:** Insertar la sonda roja en cualquier cable amarillo del conector de 24 pines y la sonda negra en cualquier cable negro.
+- **Para medir +5V:** Sonda roja en cable rojo, sonda negra en cable negro.
+- **Para medir +3.3V:** Sonda roja en cable naranja, sonda negra en cable negro.
+
+Si alguna lectura cae fuera del rango aceptable, la fuente no está regulando correctamente y puede ser la causa de inestabilidad, reinicios o apagones bajo carga. Una fuente que marca **11.8V en la línea de 12V en reposo** probablemente caiga por debajo del mínimo aceptable cuando el sistema demande potencia máxima.
+
+---
+
+## Cuándo activar la garantía y solicitar reemplazo
+
+La RAIJINTEK Ampere 1200 cuenta con garantía del fabricante. Activarla es el paso correcto cuando se cumplen alguna de estas condiciones:
+
+- El paperclip test confirma que la fuente no enciende y se han descartado causas externas.
+- Los voltajes medidos con multímetro están fuera de especificación.
+- Se detecta olor a quemado o daño visible en componentes internos.
+- La fuente presenta fallos intermitentes que persisten tras descartar todos los demás componentes del sistema.
+
+**No se debe abrir la carcasa de la fuente** para intentar reparaciones caseras. Los capacitores internos almacenan cargas eléctricas peligrosas incluso después de desconectar la unidad de la corriente. Además, abrir la fuente anula la garantía en la mayoría de fabricantes.
+
+Al contactar con el soporte de RAIJINTEK o con el distribuidor, conviene tener a mano el número de serie (impreso en la etiqueta lateral de la fuente), la fecha de compra y una descripción detallada de los síntomas y pruebas realizadas.
+
+---
+
+## Cómo diferenciar un fallo de la fuente de un fallo en otro componente
+
+Uno de los errores más frecuentes es culpar a la fuente cuando el problema reside en la placa base o la tarjeta gráfica. Estas pruebas adicionales ayudan a confirmar el diagnóstico:
+
+**Probar con otra fuente conocida.** Si se dispone de una unidad de repuesto (aunque sea de menor potencia), conectarla al sistema y verificar si el problema desaparece. Si el equipo funciona con la fuente alternativa, la RAIJINTEK es la culpable.
+
+**Retirar la tarjeta gráfica y probar arranque.** Un cortocircuito en la GPU puede activar las protecciones de la fuente, impidiendo el encendido. Si la fuente arranca sin la gráfica instalada, el problema no está en la fuente.
+
+**Probar con un solo módulo de RAM en diferentes ranuras.** Una placa base con problemas en las ranuras de memoria puede impedir el arranque y confundirse con un fallo de fuente.
+
+**Verificar el botón de encendido del gabinete.** Saltar los pines de encendido en la placa base directamente con un destornillador descarta un cable o botón defectuoso del panel frontal.
+
+---
+
+## Conclusión
+
+Diagnosticar fallos en una fuente de alimentación de alta potencia como la RAIJINTEK Ampere 1200 requiere un enfoque metódico que vaya desde lo más simple hasta lo más técnico. Descartar cables, conexiones y otros componentes antes de señalar a la fuente ahorra tiempo, dinero y el riesgo de activar una garantía innecesariamente. El paperclip test y la medición con multímetro son herramientas accesibles que cualquier usuario puede aplicar en casa con total seguridad, siempre que se respeten las precauciones eléctricas básicas. Ante síntomas graves como olor a quemado o daño visible, la prioridad absoluta es desconectar y solicitar reemplazo sin intentar reparaciones.
+
+---
+
+## Preguntas frecuentes
+
+**¿Es seguro hacer el paperclip test en la RAIJINTEK Ampere 1200?**
+Sí, siempre que la fuente esté desconectada de todos los componentes del sistema y se utilice únicamente un clip metálico aislado. No se deben tocar los pines con las manos mojadas ni introducir objetos distintos al clip.
+
+**¿Qué pasa si la fuente enciende en el paperclip test pero el PC no arranca?**
+Si la fuente funciona de forma aislada pero no en el sistema, el problema probablemente esté en la placa base, el botón de encendido del gabinete o un cortocircuito en algún componente conectado.
+
+**¿Puedo usar una fuente de 1200W para diagnosticar un sistema que solo necesita 600W?**
+Sí. Una fuente de mayor potencia no daña componentes que consumen menos. La fuente entrega únicamente la energía que el sistema solicita.
+
+**¿Los reinicios aleatorios siempre indican fallo de fuente?**
+No necesariamente. También pueden deberse a temperaturas elevadas del procesador, inestabilidad de la memoria RAM, errores de almacenamiento o problemas de software. El diagnóstico de fuente es parte del proceso de eliminación.
+
+**¿Cuánto tiempo dura la garantía de la RAIJINTEK Ampere 1200?**
+La cobertura de garantía varía según la región y el distribuidor. Se recomienda verificar los términos específicos al momento de la compra y conservar el comprobante original.

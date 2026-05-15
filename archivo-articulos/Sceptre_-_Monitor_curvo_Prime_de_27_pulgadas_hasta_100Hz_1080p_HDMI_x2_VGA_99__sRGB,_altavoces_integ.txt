@@ -1,0 +1,108 @@
+Sceptre - Monitor curvo Prime de 27 pulgadas hasta 100Hz 1080p HDMI x2 VGA 99% sRGB, altavoces integrados R1500, color negro máquina 2025 (serie C275W-1920RN)
+
+ASIN: B07MTRQ6B3
+
+US$99.97
+
+4.6 de 5
+(14,542)
+
+Sceptre
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Monitores
+
+Pantalla curva de 1500R: El diseño curvado de 1500 grados te sumerge completamente en el paisaje de juegos, lo que te permite detectar todas las amenazas y oportunidades antes que todos tus competidores.
+99% sRGB: Con un 99% de sRGB, este monitor ofrece una gama de colores más amplia que la mayoría de los monitores convencionales, dando colores más profundos y características definitorias.
+Múltiples puertos: Dos puertos HDMI y un puerto VGA aceleran la frecuencia de actualización hasta 100 Hz, proporcionando la ventaja visual que necesitas para derrotar a la competencia durante todas tus hazañas de juego.
+Adaptive Sync: Adaptive Sync es una tecnología que cierra la brecha entre las tasas de actualización de la tarjeta gráfica y el monitor, eliminando el desgarro de la imagen y el tartamudeo en el proceso.
+Altavoces integrados: perfectamente adecuados para entornos de trabajo y juegos, los altavoces integrados ofrecen un audio robusto y suave mientras ahorran espacio en su escritorio.
+
+Con el C275W-1920RN, una delgada curvatura de pantalla 1800R produce imágenes de gran alcance que aparentemente lo rodean. La protección y la comodidad son las características distintivas de este diseño, ya que el acabado del pincel con patrón de metal es suave y agradable al tacto. La resolución de 1080P (1920 x 1080 píxeles) proporciona impresionantes detalles de color e imagen en una pantalla de 24 pulgadas. Disfrute de entradas VGA y HDMI para conectar todos los dispositivos de video y juegos. Monitor curvo de 27 pulgadas 1920 x 1080 Resolución Full HD de hasta 75 Hz Frecuencia de actualización Tiempo de respuesta rápido HDMI, VGA y puertos de auriculares dimensiones con soporte (pulgadas) 24.27 x 9.01 x 17.69 pulgadas sin soporte (pulgadas) 24.27 x 2.56 x 14.43 pulgadas. Dimensiones del embalaje 27.99 pulgadas x 27.99 pulgadas 5.1 in HDMI de 18.74 pulgadas; VGA. El brillo es de 250 CD/M2. Ángulo de visión: 178˚ (horizontal) / 178˚ (vertical).
+
+Ratio de aspecto: 16:09
+Acabado de la pantalla: Mate
+Contraste: 1,000,000
+Frecuencia de refresco: 75 Hz
+Tipo de pantalla: LED
+Tecnología de pantalla: LED
+Ángulo de visión: 178 Grados
+Brillo: 98.4 in Candelas por metro cuadrado
+Tamaño de píxel: 0.3108
+Valor de la gama de colores: 99.0
+Pantalla a color: Sí
+Tecnología de mejora de la calidad de imagen: Alto rango dinámico, amplia gama de colores
+Tamaño de pantalla: 27 Pulgadas
+Dimensiones del artículo (profundidad x ancho x alto): 15,09"prof. x 19,93"an. x 7,02"al. pulgadas
+Unidad de peso: 5,5 Libras
+Resolución: FHD 1080p
+Resolución máxima: 1920 x 1080 Píxeles
+Resolución de pantalla: 1920 x 1080
+Consumo energético: 36 Vatios
+Voltaje: 110 Voltios (CA)
+¿Es eléctrico?: No
+Tecnología de conexión: con cable
+Interfaz Hardware: HDMI, VGA
+Adaptive Sync: FreeSync
+Características del producto: Altavoces integrados, Alto rango dinámico, Curvada, Filtro de luz azul, Inclinación Ajustable, Pantalla antideslumbrante, Sin parpadeo
+Usos específicos del producto: Profesional, Programación, Videojuegos
+Color: Negro Metálico
+Tipo de soporte vesa: Montaje en pared
+Dispositivos compatibles: Consolas de juegos, computadoras portatiles, computadoras de escritorio
+Tipo de garantía: 1 año de garantía limitada
+Forma: Cuadrado
+Marca: Sceptre
+Número de modelo: C275W-1920RN
+Nombre Modelo: C275W-1920RN
+Descripción de la garantía: limitada 1 año
+Número de serie: 2025
+UPC: 792343327530
+Fabricante: Sceptre
+Número de identificación de comercio global: 00792343327530
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Nombre Tipo Artículo: Curvo 27" 75Hz
+Contenido de la caja: 1 x puerto VGA, 2 x puerto HDMI, 1 x puerto de entrada/salida de audio
+Clasificación en los más vendidos de Amazon: nº1,708 en Electrónica (Ver el Top 100 en Electrónica)  nº60 en Monitores de Computadora
+ASIN: B07MTRQ6B3
+Opinión media de los clientes: 4.6               4.6 de 5 estrellas         
+
+                         (14,542)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.6 de 5 estrellas
+Tiempo de respuesta: 8 Milisegundos
+Puertos HDMI: 2
+Salidas de vídeo: 3
+
+https://www.amazon.com/dp/B07MTRQ6B3?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71ZttmZzG1L._SX425_.jpg
+
+11/5/2026, 3:26:01 p.m.

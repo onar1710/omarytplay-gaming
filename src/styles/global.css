@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-gray-800 font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-black;
+  }
+  
+  h1 {
+    @apply text-4xl sm:text-5xl;
+  }
+  
+  h2 {
+    @apply text-3xl;
+  }
+  
+  h3 {
+    @apply text-xl;
+  }
+  
+  p {
+    @apply text-gray-800 text-lg leading-relaxed;
+  }
+}
+
+/* Metallic text effect */
+@layer utilities {
+  .text-metallic {
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 25%, #1a202c 50%, #2d3748 75%, #4a5568 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  }
+  
+  .text-metallic-green {
+    background: linear-gradient(135deg, #228B22 0%, #32CD32 50%, #39FF14 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gaming-green-primary hover:bg-gaming-green-secondary text-black font-bold py-3 px-6 rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white font-light py-3 px-6 rounded-lg transition-all duration-200 shadow-md;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-xl hover:shadow-2xl transition-shadow duration-200 border-2 border-gray-100;
+  }
+  
+  .nav-link {
+    @apply text-gray-800 hover:text-gray-900 font-light transition-colors duration-200;
+  }
+  
+  .nav-link-active {
+    @apply text-gray-900 font-light;
+  }
+  
+  .section-title {
+    @apply text-4xl font-light text-gray-900 mb-6 font-condensed tracking-tight;
+  }
+
+  .article-content {
+    @apply text-gray-800 text-lg leading-relaxed;
+  }
+
+  .article-content > * + * {
+    @apply mt-5;
+  }
+
+  .article-content h2 {
+    @apply text-2xl md:text-3xl font-bold text-gray-900 mt-10 mb-4 leading-tight;
+  }
+
+  .article-content h3 {
+    @apply text-xl md:text-2xl font-bold text-gray-900 mt-8 mb-3 leading-tight;
+  }
+
+  .article-content p {
+    @apply text-gray-800;
+  }
+
+  .article-content a {
+    @apply text-gaming-green-dark font-semibold underline underline-offset-4;
+  }
+
+  .article-content a:hover {
+    @apply opacity-90;
+  }
+
+  .article-content ul {
+    @apply list-disc pl-6;
+  }
+
+  .article-content ol {
+    @apply list-decimal pl-6;
+  }
+
+  .article-content li {
+    @apply mt-2;
+  }
+
+  .article-content table {
+    @apply w-full rounded-lg overflow-hidden border border-gray-800;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+
+  .article-content thead {
+    @apply bg-white;
+  }
+
+  .article-content th,
+  .article-content td {
+    @apply border-b border-gray-800;
+    padding: 0.75rem;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .article-content th:not(:last-child),
+  .article-content td:not(:last-child) {
+    @apply border-r border-gray-800;
+  }
+
+  .article-content th {
+    @apply font-semibold text-gray-900;
+  }
+
+  .article-content thead th {
+    @apply bg-gaming-green-primary text-black;
+    @apply border-t-2 border-gaming-green-primary;
+    @apply border-b border-gray-800;
+  }
+
+  .article-content tbody tr:nth-child(odd) {
+    @apply bg-white;
+  }
+
+  .article-content tbody tr:nth-child(even) {
+    @apply bg-gray-50/50;
+  }
+
+  .article-content tbody tr:hover {
+    @apply bg-gaming-green-primary/10;
+  }
+
+  .article-content td {
+    @apply text-gray-900;
+  }
+
+  @media (max-width: 640px) {
+    .article-content table {
+      font-size: 0.875rem;
+    }
+
+    .article-content th,
+    .article-content td {
+      padding: 0.5rem;
+    }
+  }
+
+  .article-content strong {
+    @apply text-gray-900;
+  }
+}

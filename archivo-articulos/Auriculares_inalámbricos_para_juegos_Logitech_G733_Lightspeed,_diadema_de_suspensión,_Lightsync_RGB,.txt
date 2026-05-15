@@ -1,0 +1,102 @@
+Auriculares inalámbricos para juegos Logitech G733 Lightspeed, diadema de suspensión, Lightsync RGB, micrófono Blue VO!CE, audio PRO-G – Negro, auriculares inalámbricos para juegos, compatible con PC
+
+ASIN: B081415GCS
+
+US$79.00
+
+4.4 de 5
+(19,510)
+
+Logitech G
+
+Solo queda(n) 18 en stock (hay más unidades en camino).
+
+Videojuegos > PC > Accesorios > Diademas y Audífonos
+
+Personaliza la iluminación de tus auriculares inalámbricos para juegos Logitech con 16.8M colores vibrantes. Disfruta de la iluminación Lightsync RGB de doble zona frontal con animaciones preestablecidas, o crea la tuya propia usando el software G HUB.
+Libertad total - Alcance de 20 metros y transmisión de audio inalámbrica Lightspeed. Sigue jugando hasta 29 horas. Reproduce en estéreo en PS4. Nota: Cambia las almohadillas de los auriculares para obtener una calidad de sonido óptima. Usos: Juego, Personal, Streaming, Auriculares inalámbricos para juegos.
+Escucha cada señal de audio con una claridad impresionante y sumérgete en tu juego. Los controladores PRO-G en estos auriculares inalámbricos para juegos con micrófono reducen la distorsión y ofrecen una calidad de sonido precisa, consistente y rica.
+Los filtros de micrófono Advanced Blue VO CE hacen que tu voz suene más rica, limpia y profesional. Perfecto para usar con auriculares inalámbricos en PC y otros dispositivos: personaliza tu audio con G HUB.
+Disfruta de comodidad durante todo el día con una colorida diadema de suspensión reversible diseñada para largas sesiones de juego. Este auricular inalámbrico para juegos está diseñado para jugadores en PC, PS5, PS4 y Nintendo Switch.
+
+Conoce G733, un auricular para juegos diseñado para adaptarse a tu estilo. Disfruta de una conexión inalámbrica total con la tecnología inalámbrica Lightspeed de 2.4 GHZ, que ofrece hasta 65.6 pies de alcance y hasta 29 horas de duración de la batería. Personaliza tu aspecto y sonido en G HUB con LIGHTSYNC RGB y Blue VO de doble zona frontal. Filtros de voz en tiempo real CE. El G733 cuenta con tecnologías de audio avanzadas, incluyendo controladores de audio PRO-G de 1.57 pulgadas, cámaras acústicas internas y auriculares DTS: x 2.0. Juega a tu manera con cuatro combinaciones de colores para elegir y juega con comodidad con una diadema cómoda y reversible, auriculares de espuma con memoria de doble capa y unos auriculares ligeros que pesan solo 9.81 onzas.
+
+Marca: Logitech G
+Número de modelo: 981-000863
+Nombre Modelo: G733 LIGHTSPEED
+Contenido de la caja: Auriculares
+Descripción del rango de edad: Niño
+Descripción de la garantía: La garantía del fabricante se puede solicitar al servicio al cliente.
+Número de artículos: 1
+UPC: 097855155580
+Fabricante: Logitech G
+Certificación de prueba externa: ANATEL: 82381803229; 53102003229;
+Clasificación en los más vendidos de Amazon: nº153 en Videojuegos (Ver el Top 100 en Videojuegos)  nº9 en Diademas y Audífonos de PC  nº9 en Auriculares para Playstation 5
+ASIN: B081415GCS
+Opinión media de los clientes: 4.4               4.4 de 5 estrellas         
+
+                         (19,510)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.4 de 5 estrellas
+Conector de audio (jack): USB
+Tecnología de conexión: Inalámbrico
+Tecnología inalámbrica: RF
+Rango de Bluetooth: 20 Metros
+Tipo de control: Control de ruido
+Método de control: Botón pulsador
+Peso del producto: 278 Gramos
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Control de ruidos: Ninguno
+Respuesta frecuencial: 20000 Hz
+Sensibilidad: 87,5 dB
+Tipo de controlador de audio: Controlador dinámico
+Tamaño del controlador de audio: 5,1 Pulgadas
+Rango de frecuencia: 20 Hz - 20 KHz
+Material externo: Memory Foam
+Usos específicos del producto: Personal, Streaming, Videojuego
+Usos recomendados para producto: Videojuegos
+Dispositivos compatibles: PC, consola de juegos
+Característica Cable: Sin cable
+Nivel de resistencia al agua: No resistente al agua
+Características del producto: Ligero, Micrófono incluido
+Colocación de los auriculares: Por encima de la oreja
+Factor de forma de los auriculares: Sobre la Oreja
+Forma del auricular: Sobre la cabeza
+Color: Negro
+Nombre de estilo: Auriculares para juegos
+Temática: Videojuego
+Tiempo de carga de la pila o batería: 29 Horas
+Duración media de la batería/pila: 29 Hora
+
+https://www.amazon.com/dp/B081415GCS?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71xNjrzG69L._AC_SX425_.jpg
+
+11/5/2026, 3:51:01 p.m.

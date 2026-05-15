@@ -1,0 +1,84 @@
+CORSAIR RM1000x ATX 3.1 PCIe 5.1 Ready Fuente de alimentación totalmente modular de 1000 W - Bajo ruido, eficiencia Cybenetics Gold, conector nativo 12V-2x6 - Negro
+
+ASIN: B0FLGMTSRQ
+
+US$159.99
+
+4.7 de 5
+(3,503)
+
+Corsair
+
+Disponible
+
+Electrónica > Computadoras y Accesorios > Componentes de Computadoras > Componentes Internos > Sistemas de Alimentación
+
+Totalmente modular: Fuente de alimentación fiable y eficiente de bajo ruido con cableado totalmente modular, por lo que solo tiene que conectar los cables que su sistema necesita.
+Certificado Cybenetics Gold: clasificado para una eficiencia de hasta un 91%, lo que resulta en un menor consumo de energía, menos ruido y temperaturas más frías.
+Cumple con ATX 3.1: cumple con el estándar de potencia ATX 3.1 de Intel, compatible con PCIe 5.1 y resiste picos de potencia transitorios.
+Conector 12V-2x6 nativo: Garantiza compatibilidad con las últimas tarjetas gráficas con una conexión directa de GPU a fuente de alimentación, sin necesidad de adaptador.
+Cables con relieve y peines de bajo perfil: Los cables con relieve, elegantes y ultra flexibles, lucen geniales y facilitan la instalación y conexión del RMx.
+
+CORSAIR Las fuentes de alimentación totalmente modulares de bajo ruido de la serie RMx ofrecen una energía silenciosa y confiable con la eficiencia Cybenetics Gold a su PC. Los cables en relieve totalmente modulares y ultra flexibles facilitan la construcción de PC, ya que solo conecta los cables que su sistema requiere. Cumple con el estándar de potencia ATX 3.1 de Intel®, las unidades de alimentación RMx tienen las conexiones necesarias para alimentar el exigente hardware de PC de hoy en día, incluido un conector nativo de 12V-2x6. Los condensadores electrolíticos 100% japoneses con clasificación de 221.0 °F ofrecen un rendimiento eléctrico fantástico, mientras que un ventilador FDB de 5.512 in proporciona enfriamiento de bajo ruido. Respaldadas por una garantía de diez años, las unidades de alimentación RMx son el estándar de oro durante muchos años.
+
+Dispositivos compatibles: Monitor
+Entradas analógicas rgb: ATX
+Vataje de salida: 1000 Vatios
+Factor de forma: ATX
+Vataje: 1000 vatios
+Método Enfriamiento: Aire
+Diseño de la unidad de alimentación: Completamente modular
+Número de ventiladores: 1
+Voltaje de entrada máximo: 120 Voltios (CA)
+Voltaje de entrada mínimo: 120 Voltios (CA)
+Tipo de conector bus del sistema: ATX
+Dimensiones Artículo: 2,3 x 3,39 x 5,91 pulgadas
+Unidad de peso: 6,88 Libras
+Nombre Modelo: RM1000x
+Marca: Corsair
+Fabricante: Corsair
+UPC: 840440415190
+Nº de pieza del fabricante: CP-9020271-NA/AM
+Número de modelo: CP-9020271-NA/AM
+Descripción de la garantía: 10 Años Fabricante
+Total del paquete según la medida elegida para referenciar precio: 1.0 Conteo
+Clasificación en los más vendidos de Amazon: nº2 en Sistemas de Alimentación de Computadoras
+ASIN: B0FLGMTSRQ
+Opinión media de los clientes: 4.7               4.7 de 5 estrellas         
+
+                         (3,503)      
+                    
+                    var dpAcrHasRegisteredArcLinkClickAction;
+                    P.when('A', 'ready').execute(function(A) {
+                        if (dpAcrHasRegisteredArcLinkClickAction !== true) {
+                            dpAcrHasRegisteredArcLinkClickAction = true;
+                            A.declarative(
+                                'acrLink-click-metrics', 'click',
+                                { "allowLinkDefault": true },
+                                function (event) {
+                                    if (window.ue) {
+                                        ue.count("acrLinkClickCount", (ue.count("acrLinkClickCount") || 0) + 1);
+                                    }
+                                }
+                            );
+                        }
+                    });
+                
+                 
+            P.when('A', 'cf').execute(function(A) {
+                A.declarative('acrStarsLink-click-metrics', 'click', { "allowLinkDefault" : true },  function(event){
+                    if(window.ue) {
+                        ue.count("acrStarsLinkWithPopoverClickCount", (ue.count("acrStarsLinkWithPopoverClickCount") || 0) + 1);
+                    }
+                });
+            });
+        
+
+           
+       4.7 de 5 estrellas
+
+https://www.amazon.com/CORSAIR-RM1000x-Ready-Modular-Supply/dp/B0FLGMTSRQ?tag=omarytplay02-20&th=1
+
+https://m.media-amazon.com/images/I/71Xai-xG7wL._AC_SX425_.jpg
+
+11/5/2026, 4:31:46 p.m.
