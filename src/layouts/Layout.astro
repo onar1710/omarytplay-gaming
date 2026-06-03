@@ -52,6 +52,52 @@ const topBarItems = [...lanzamientosEntries]
 				height: 100%;
 			}
 
+			.gaming-bg {
+				background: linear-gradient(
+					135deg,
+					#0a0a0a 0%,
+					#1a1a2e 25%,
+					#16213e 50%,
+					#1a1a2e 75%,
+					#0a0a0a 100%
+				);
+				background-size: 400% 400%;
+				animation: gaming-pulse 15s ease-in-out infinite;
+				position: relative;
+			}
+
+			.gaming-bg::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				right: 0;
+				bottom: 0;
+				background: 
+					radial-gradient(circle at 20% 80%, rgba(57, 255, 20, 0.05) 0%, transparent 50%),
+					radial-gradient(circle at 80% 20%, rgba(147, 51, 234, 0.05) 0%, transparent 50%),
+					radial-gradient(circle at 40% 40%, rgba(57, 255, 20, 0.03) 0%, transparent 30%);
+				pointer-events: none;
+				z-index: 0;
+			}
+
+			.gaming-bg > * {
+				position: relative;
+				z-index: 1;
+			}
+
+			@keyframes gaming-pulse {
+				0% {
+					background-position: 0% 50%;
+				}
+				50% {
+					background-position: 100% 50%;
+				}
+				100% {
+					background-position: 0% 50%;
+				}
+			}
+
 			.top-categories-bar {
 				background-color: var(--gaming-green-primary);
 				border-bottom: 2px solid #32CD32;
@@ -190,31 +236,8 @@ const topBarItems = [...lanzamientosEntries]
 		</style>
 	</head>
 	<body>
-		<!-- Top Categories Bar -->
-		<div class="top-categories-bar">
-			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-				<div class="flex items-center justify-center h-8">
-					{topBarItems.length > 0 ? (
-						<div class="w-full max-w-6xl overflow-hidden">
-							<div class="topbar-marquee" aria-label="Últimos lanzamientos">
-								<div class="topbar-marquee-track">
-									{topBarItems.concat(topBarItems).map((item) => (
-										<a href={item.href} class="topbar-marquee-item">
-											<span class="topbar-pill">LANZAMIENTO</span>
-											<span class="topbar-title">{item.title}</span>
-										</a>
-									))}
-								</div>
-							</div>
-						</div>
-					) : (
-						<a href="/lanzamientos" class="category-link">Lanzamientos</a>
-					)}
-				</div>
-			</div>
-		</div>
 		<Menu />
-		<main class="min-h-screen">
+		<main class="min-h-screen gaming-bg">
 			<slot />
 		</main>
 		<Footer />

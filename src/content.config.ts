@@ -40,9 +40,15 @@ const lanzamientos = defineCollection({
 	schema: baseSchema
 });
 
+const noticias = defineCollection({
+	type: 'content',
+	schema: baseSchema
+});
+
 export const collections = {
 	resenas,
 	tutoriales,
 	comparativas,
-	lanzamientos
+	lanzamientos,
+	noticias
 };

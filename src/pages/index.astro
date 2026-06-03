@@ -1,9 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import HeroCarousel from '../components/HeroCarousel.astro';
+import Noticias from '../components/Noticias.astro';
 import RecentArticles from '../components/RecentArticles.astro';
 import Lanzamientos from '../components/Lanzamientos.astro';
 import TopResenas from '../components/TopResenas.astro';
+import NewsletterCTA from '../components/NewsletterCTA.astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 type Card = {
@@ -127,37 +129,12 @@ const secondItems: Card[] = [
 ---
 
 <Layout>
-	<main class="metallic-white-bg">
+	<main>
 		<HeroCarousel items={heroItems} />
+		<Noticias />
 		<RecentArticles articles={secondItems} />
 		<Lanzamientos />
 		<TopResenas />
+		<NewsletterCTA />
 	</main>
 </Layout>
-
-<style>
-	.metallic-white-bg {
-		background: linear-gradient(
-			135deg,
-			#ffffff 0%,
-			#e8e8e8 25%,
-			#ffffff 50%,
-			#e8e8e8 75%,
-			#ffffff 100%
-		);
-		background-size: 400% 400%;
-		animation: metallic-shine-white 8s ease-in-out infinite;
-	}
-
-	@keyframes metallic-shine-white {
-		0% {
-			background-position: 0% 50%;
-		}
-		50% {
-			background-position: 100% 50%;
-		}
-		100% {
-			background-position: 0% 50%;
-		}
-	}
-</style>

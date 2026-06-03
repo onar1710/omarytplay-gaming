@@ -4,11 +4,11 @@
 
 @layer base {
   body {
-    @apply bg-white text-gray-800 font-sans antialiased;
+    @apply bg-transparent text-white font-sans antialiased;
   }
   
   h1, h2, h3, h4, h5, h6 {
-    @apply font-bold text-black;
+    @apply font-bold text-[#39FF14];
   }
   
   h1 {
@@ -24,7 +24,7 @@
   }
   
   p {
-    @apply text-gray-800 text-lg leading-relaxed;
+    @apply text-gray-300 text-lg leading-relaxed;
   }
 }
 
@@ -45,6 +45,10 @@
     background-clip: text;
     text-shadow: 0 1px 2px rgba(0,0,0,0.3);
   }
+  
+  .text-shadow-glow {
+    text-shadow: 0 0 20px rgba(57, 255, 20, 0.5), 0 0 40px rgba(57, 255, 20, 0.3);
+  }
 }
 
 @layer components {
@@ -53,11 +57,19 @@
   }
   
   .btn-secondary {
-    @apply bg-transparent border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white font-light py-3 px-6 rounded-lg transition-all duration-200 shadow-md;
+    @apply bg-transparent border-2 border-[#39FF14] text-[#39FF14] hover:bg-[#39FF14] hover:text-black font-light py-3 px-6 rounded-lg transition-all duration-200 shadow-md;
+  }
+  
+  .btn-gaming {
+    @apply bg-gradient-to-r from-[#39FF14] to-[#32CD32] text-black font-black py-3 px-8 rounded-lg hover:from-[#32CD32] hover:to-[#228B22] transition-all duration-300 transform hover:scale-110 shadow-[0_0_20px_rgba(57,255,20,0.5)] hover:shadow-[0_0_30px_rgba(57,255,20,0.7)];
   }
   
   .card {
-    @apply bg-white rounded-xl shadow-xl hover:shadow-2xl transition-shadow duration-200 border-2 border-gray-100;
+    @apply bg-gray-900 rounded-xl shadow-xl hover:shadow-2xl transition-shadow duration-200 border-2 border-gray-700;
+  }
+  
+  .card-gaming {
+    @apply bg-black rounded-2xl shadow-2xl hover:shadow-[0_0_30px_rgba(57,255,20,0.5)] transition-all duration-300 border-2 border-[#39FF14] hover:border-[#32CD32] transform hover:-translate-y-2;
   }
   
   .nav-link {
@@ -69,11 +81,11 @@
   }
   
   .section-title {
-    @apply text-4xl font-light text-gray-900 mb-6 font-condensed tracking-tight;
+    @apply text-4xl font-light text-[#39FF14] mb-6 font-condensed tracking-tight;
   }
 
   .article-content {
-    @apply text-gray-800 text-lg leading-relaxed;
+    @apply text-gray-300 text-lg leading-relaxed;
   }
 
   .article-content > * + * {
@@ -81,19 +93,19 @@
   }
 
   .article-content h2 {
-    @apply text-2xl md:text-3xl font-bold text-gray-900 mt-10 mb-4 leading-tight;
+    @apply text-2xl md:text-3xl font-bold text-[#39FF14] mt-10 mb-4 leading-tight;
   }
 
   .article-content h3 {
-    @apply text-xl md:text-2xl font-bold text-gray-900 mt-8 mb-3 leading-tight;
+    @apply text-xl md:text-2xl font-bold text-[#39FF14] mt-8 mb-3 leading-tight;
   }
 
   .article-content p {
-    @apply text-gray-800;
+    @apply text-gray-300;
   }
 
   .article-content a {
-    @apply text-gaming-green-dark font-semibold underline underline-offset-4;
+    @apply text-[#39FF14] font-semibold underline underline-offset-4;
   }
 
   .article-content a:hover {
@@ -113,19 +125,19 @@
   }
 
   .article-content table {
-    @apply w-full rounded-lg overflow-hidden border border-gray-800;
+    @apply w-full rounded-lg overflow-hidden border border-gray-600;
     table-layout: fixed;
     border-collapse: separate;
     border-spacing: 0;
   }
 
   .article-content thead {
-    @apply bg-white;
+    @apply bg-gray-800;
   }
 
   .article-content th,
   .article-content td {
-    @apply border-b border-gray-800;
+    @apply border-b border-gray-600;
     padding: 0.75rem;
     text-align: left;
     vertical-align: top;
@@ -135,11 +147,11 @@
 
   .article-content th:not(:last-child),
   .article-content td:not(:last-child) {
-    @apply border-r border-gray-800;
+    @apply border-r border-gray-600;
   }
 
   .article-content th {
-    @apply font-semibold text-gray-900;
+    @apply font-semibold text-white;
   }
 
   .article-content thead th {
@@ -149,11 +161,11 @@
   }
 
   .article-content tbody tr:nth-child(odd) {
-    @apply bg-white;
+    @apply bg-gray-800;
   }
 
   .article-content tbody tr:nth-child(even) {
-    @apply bg-gray-50/50;
+    @apply bg-gray-900/50;
   }
 
   .article-content tbody tr:hover {
@@ -161,7 +173,7 @@
   }
 
   .article-content td {
-    @apply text-gray-900;
+    @apply text-gray-300;
   }
 
   @media (max-width: 640px) {
@@ -176,6 +188,6 @@
   }
 
   .article-content strong {
-    @apply text-gray-900;
+    @apply text-white;
   }
 }

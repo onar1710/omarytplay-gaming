@@ -49,7 +49,7 @@ const usedProductTypes = new Set<string>();
 const cards: Card[] = [];
 
 for (const entry of sorted) {
-	if (cards.length >= 6) break;
+	if (cards.length >= 9) break;
 	const productType = String(entry.data.productType ?? '').trim();
 	if (!productType) continue;
 	if (usedProductTypes.has(productType)) continue;
@@ -69,46 +69,53 @@ for (const entry of sorted) {
 }
 ---
 
-<section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-	<div class="flex items-center justify-between mb-8">
-		<h2 class="text-4xl font-black text-gray-900 font-condensed tracking-tight">
-			Reseñas Mejor Valoradas
+<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto bg-gradient-to-b from-transparent to-gray-900/5">
+	<div class="flex items-center justify-between mb-10">
+		<h2 class="text-4xl md:text-5xl font-black text-[#39FF14] font-condensed tracking-tight text-shadow-glow">
+			RESEÑAS MEJOR VALORADAS
 		</h2>
-		<a href="/resenas" class="btn-secondary">
-			Ver todas
+		<a href="/resenas" class="btn-gaming">
+			VER TODAS
 		</a>
 	</div>
 
-	<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+	<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 		{cards.map((article) => (
-			<article class="card overflow-hidden group">
-				<div class="relative overflow-hidden h-24 md:h-28 lg:h-32">
+			<article class="card-gaming overflow-hidden group">
+				<div class="relative overflow-hidden h-40 bg-gradient-to-br from-gray-100 to-gray-200">
 					{article.image ? (
 						<img
 							src={article.image}
 							alt={article.title}
-							class="absolute inset-0 w-full h-full object-contain bg-white"
+							class="absolute inset-0 w-full h-full object-contain bg-white transition-transform duration-500 group-hover:scale-110"
 						/>
 					) : (
-						<div class="w-full h-full bg-gradient-to-br from-gray-200 to-gray-100" />
+						<div class="w-full h-full bg-gradient-to-br from-gray-800 to-gray-900" />
 					)}
-					<span class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-light px-3 py-1 rounded-full">
+					<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+					<span class="absolute top-4 left-4 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-xs font-black px-4 py-2 rounded-full shadow-[0_0_15px_rgba(147,51,234,0.5)] border-2 border-white/20">
 						{article.productType}
 					</span>
+					<div class="absolute bottom-4 right-4 flex items-center gap-1 bg-black/80 backdrop-blur-sm px-3 py-1 rounded-full">
+						<svg class="w-4 h-4 text-[#39FF14]" fill="currentColor" viewBox="0 0 20 20">
+							<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+						</svg>
+						<span class="text-white text-xs font-bold">{article.reviewsCount}</span>
+					</div>
 				</div>
 
-				<div class="p-6">
-					<h3 class="text-xl font-bold mb-3 font-condensed tracking-tight line-clamp-2 text-black">
-						<a href={article.link} class="group-hover:text-[#228B22] transition-colors">
+				<div class="p-6 bg-black">
+					<h3 class="text-xl font-black mb-3 font-condensed tracking-tight line-clamp-2 text-white">
+						<a href={article.link} class="group-hover:text-[#39FF14] transition-colors duration-300">
 							{article.title}
 						</a>
 					</h3>
 
-					<p class="text-gray-600 mb-4 line-clamp-2 font-light">{article.excerpt}</p>
+					<p class="text-gray-400 mb-4 line-clamp-2 font-light text-sm">{article.excerpt}</p>
 
-					<div class="flex items-center justify-between text-sm text-gray-500">
-						<span class="font-light">{article.author}</span>
-						<span class="font-light">{article.date}</span>
+					<div class="flex items-center justify-between text-sm text-gray-500 border-t border-[#39FF14] pt-4">
+						<span class="font-light text-gray-400">{article.author}</span>
+						<span class="font-light text-gray-400">{article.date}</span>
 					</div>
 				</div>
 			</article>

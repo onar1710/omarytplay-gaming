@@ -2,9 +2,9 @@
 const currentPath = Astro.url.pathname;
 ---
 
-<nav class="bg-white shadow-md sticky top-0 z-50">
+<nav class="bg-black shadow-md sticky top-0 z-50">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between items-center h-16">
+    <div class="flex justify-between items-center h-20">
       <!-- Logo -->
       <div class="flex-shrink-0 flex items-center space-x-2">
         <img src="/logo.svg" alt="OMAR YT PLAY Logo" class="w-10 h-10" />
@@ -24,23 +24,27 @@ const currentPath = Astro.url.pathname;
         <a href="/contacto" class={`nav-link ${currentPath === '/contacto' ? 'nav-link-active' : ''}`}>Contacto</a>
         
         <!-- Search Button -->
-        <button id="search-btn" class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
-          <img src="/search-icon.svg" alt="Buscar" class="w-6 h-6" />
+        <button id="search-btn" class="p-2 hover:bg-gray-800 rounded-lg transition-colors">
+          <svg class="w-6 h-6 text-[#39FF14]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
         </button>
         
-        <!-- Support Badge -->
-        <div class="flex items-center space-x-2 ml-4">
-          <a href="https://wa.me/573107851074" target="_blank" rel="noopener noreferrer" class="bg-gaming-green-primary text-black text-xs font-bold px-3 py-1 rounded-full hover:bg-gaming-green-secondary transition-colors">
-            SOPORTE 24/7
-          </a>
-        </div>
+        <!-- Menu Button -->
+        <button id="desktop-menu-btn" class="w-10 h-10 flex items-center justify-center rounded-full bg-[#39FF14] hover:bg-[#32CD32] transition-colors">
+          <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
       </div>
       
       <!-- Mobile menu button -->
       <div class="md:hidden flex items-center space-x-2">
         <!-- Search Button -->
-        <button id="search-btn-mobile" class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
-          <img src="/search-icon.svg" alt="Buscar" class="w-6 h-6" />
+        <button id="search-btn-mobile" class="p-2 hover:bg-gray-800 rounded-lg transition-colors">
+          <svg class="w-6 h-6 text-[#39FF14]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
         </button>
         
         <button id="mobile-menu-btn" class="w-10 h-10 flex items-center justify-center rounded-full bg-gaming-green-primary text-gray-900 hover:bg-gaming-green-secondary focus:outline-none transition-colors">
@@ -61,12 +65,16 @@ const currentPath = Astro.url.pathname;
         <a href="/lanzamientos" class={`nav-link-mobile ${currentPath === '/lanzamientos' ? 'nav-link-mobile-active' : ''}`}>Lanzamientos</a>
         <a href="/sobre-mi" class={`nav-link-mobile ${currentPath === '/sobre-mi' ? 'nav-link-mobile-active' : ''}`}>Sobre mí</a>
         <a href="/contacto" class={`nav-link-mobile ${currentPath === '/contacto' ? 'nav-link-mobile-active' : ''}`}>Contacto</a>
-        
-        <div class="flex items-center justify-center pt-2">
-          <a href="https://wa.me/573107851074" target="_blank" rel="noopener noreferrer" class="bg-gaming-green-primary text-black text-xs font-bold px-4 py-2 rounded-full hover:bg-gaming-green-secondary transition-colors">
-            SOPORTE 24/7
-          </a>
-        </div>
+      </div>
+    </div>
+    
+    <!-- Desktop Dropdown Menu -->
+    <div id="desktop-menu" class="hidden absolute top-20 right-4 bg-black border-2 border-[#39FF14] rounded-xl shadow-[0_0_30px_rgba(57,255,20,0.5)] z-50 min-w-[200px] transition-all duration-300 transform translate-x-4 opacity-0">
+      <div class="flex flex-col p-4 space-y-2">
+        <a href="/resenas" class={`nav-link-mobile ${currentPath === '/resenas' ? 'nav-link-mobile-active' : ''}`}>Reseñas</a>
+        <a href="/tutoriales" class={`nav-link-mobile ${currentPath === '/tutoriales' ? 'nav-link-mobile-active' : ''}`}>Tutoriales</a>
+        <a href="/comparativas" class={`nav-link-mobile ${currentPath === '/comparativas' ? 'nav-link-mobile-active' : ''}`}>Comparativas</a>
+        <a href="/lanzamientos" class={`nav-link-mobile ${currentPath === '/lanzamientos' ? 'nav-link-mobile-active' : ''}`}>Lanzamientos</a>
       </div>
     </div>
   </div>
@@ -97,17 +105,17 @@ const currentPath = Astro.url.pathname;
   .nav-link {
     background: linear-gradient(
       135deg,
-      #1a1a1a 0%,
-      #4a4a4a 25%,
-      #1a1a1a 50%,
-      #4a4a4a 75%,
-      #1a1a1a 100%
+      #39FF14 0%,
+      #32CD32 25%,
+      #39FF14 50%,
+      #32CD32 75%,
+      #39FF14 100%
     );
     background-size: 200% 200%;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
-    font-weight: 500;
+    font-weight: 700;
     font-size: clamp(12px, 1.05vw, 14px);
     text-transform: uppercase;
     letter-spacing: clamp(0.35px, 0.08vw, 0.7px);
@@ -134,34 +142,34 @@ const currentPath = Astro.url.pathname;
   .nav-link-active {
     background: linear-gradient(
       135deg,
-      #1a1a1a 0%,
-      #4a4a4a 25%,
-      #1a1a1a 50%,
-      #4a4a4a 75%,
-      #1a1a1a 100%
+      #39FF14 0%,
+      #32CD32 25%,
+      #39FF14 50%,
+      #32CD32 75%,
+      #39FF14 100%
     );
     background-size: 200% 200%;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
-    font-weight: 500;
+    font-weight: 700;
     animation: metallic-shine 3s ease-in-out infinite;
   }
 
   .metallic-logo {
     background: linear-gradient(
       135deg,
-      #1a1a1a 0%,
-      #4a4a4a 25%,
-      #1a1a1a 50%,
-      #4a4a4a 75%,
-      #1a1a1a 100%
+      #39FF14 0%,
+      #32CD32 25%,
+      #39FF14 50%,
+      #32CD32 75%,
+      #39FF14 100%
     );
     background-size: 200% 200%;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
-    font-weight: 500;
+    font-weight: 700;
     animation: metallic-shine 3s ease-in-out infinite;
   }
 
@@ -183,26 +191,26 @@ const currentPath = Astro.url.pathname;
     justify-content: center;
     width: 100%;
     padding: 12px 16px;
-    background: #f3f4f6;
+    background: #1a1a1a;
     border-radius: 9999px;
     text-decoration: none;
-    color: #1a1a1a;
+    color: #39FF14;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.6px;
     transition: all 0.3s ease;
-    border: 2px solid transparent;
+    border: 2px solid #39FF14;
   }
 
   .nav-link-mobile:hover {
     background: #39FF14;
-    color: #1a1a1a;
+    color: #000000;
     transform: scale(1.05);
   }
 
   .nav-link-mobile-active {
     background: #39FF14;
-    color: #1a1a1a;
+    color: #000000;
     border-color: #32CD32;
   }
 </style>
@@ -213,6 +221,40 @@ const currentPath = Astro.url.pathname;
   
   mobileMenuBtn?.addEventListener('click', () => {
     mobileMenu?.classList.toggle('hidden');
+  });
+  
+  // Desktop Menu
+  const desktopMenuBtn = document.getElementById('desktop-menu-btn');
+  const desktopMenu = document.getElementById('desktop-menu');
+  
+  desktopMenuBtn?.addEventListener('click', () => {
+    if (desktopMenu?.classList.contains('hidden')) {
+      desktopMenu.classList.remove('hidden');
+      setTimeout(() => {
+        desktopMenu.classList.remove('translate-x-4', 'opacity-0');
+        desktopMenu.classList.add('translate-x-0', 'opacity-100');
+      }, 10);
+    } else {
+      desktopMenu.classList.remove('translate-x-0', 'opacity-100');
+      desktopMenu.classList.add('translate-x-4', 'opacity-0');
+      setTimeout(() => {
+        desktopMenu.classList.add('hidden');
+      }, 300);
+    }
+  });
+  
+  // Close desktop menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (desktopMenu && !desktopMenu.classList.contains('hidden')) {
+      const target = e.target as Node;
+      if (desktopMenuBtn && !desktopMenuBtn.contains(target) && !desktopMenu.contains(target)) {
+        desktopMenu.classList.remove('translate-x-0', 'opacity-100');
+        desktopMenu.classList.add('translate-x-4', 'opacity-0');
+        setTimeout(() => {
+          desktopMenu.classList.add('hidden');
+        }, 300);
+      }
+    }
   });
   
   // Search Modal
@@ -239,6 +281,13 @@ const currentPath = Astro.url.pathname;
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeSearchModal();
+      if (desktopMenu && !desktopMenu.classList.contains('hidden')) {
+        desktopMenu.classList.remove('translate-x-0', 'opacity-100');
+        desktopMenu.classList.add('translate-x-4', 'opacity-0');
+        setTimeout(() => {
+          desktopMenu.classList.add('hidden');
+        }, 300);
+      }
     }
   });
   
