@@ -1,0 +1,36 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import CategoryLayout from '../layouts/CategoryLayout.astro';
+import CategoryGrid from '../components/CategoryGrid.astro';
+
+const heroImage = '/imagen/imagen-categorias/noticias-categoria.jpg';
+
+const entries = (await getCollection('noticias'))
+	.filter((entry: CollectionEntry<'noticias'>) => entry.data.draft !== true)
+	.sort((a: CollectionEntry<'noticias'>, b: CollectionEntry<'noticias'>) => {
+		const ad = a.data.pubDate?.valueOf?.() ?? 0;
+		const bd = b.data.pubDate?.valueOf?.() ?? 0;
+		return bd - ad;
+	});
+const articles = entries.map((entry: CollectionEntry<'noticias'>) => ({
+  title: entry.data.title,
+  excerpt: entry.data.description ?? '',
+  image: entry.data.heroImage,
+  slug: `/noticias/${entry.slug}`,
+  category: 'Noticias',
+  tags: entry.data.tags ?? []
+}));
+
+---
+
+<CategoryLayout 
+  title="Noticias" 
+  description="Las últimas noticias del mundo gaming, lanzamientos de hardware, eventos de la industria y actualizaciones de tus marcas favoritas."
+  heroImage={heroImage}
+>
+  <CategoryGrid 
+    articles={articles} 
+    columns={5} 
+    emptyMessage="Próximamente noticias. ¡Vuelve pronto!"
+  />
+</CategoryLayout>

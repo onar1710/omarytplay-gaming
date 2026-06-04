@@ -10,6 +10,7 @@ const baseSchema = z.object({
 	reviewsCount: z.number().int().nonnegative().optional(),
 	heroImage: z.string().optional(),
 	author: z.string().optional(),
+	draft: z.boolean().optional(),
 	specs: z
 		.array(
 			z.object({

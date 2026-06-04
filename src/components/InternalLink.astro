@@ -1,0 +1,87 @@
+---
+import { getCollection } from 'astro:content';
+
+interface Props {
+	href: string;
+	children: string;
+}
+
+const { href, children } = Astro.props;
+
+// Extraer el slug del href (asumiendo formato /noticias/slug, /resenas/slug, etc.)
+const slugMatch = href.match(/\/(?:noticias|resenas|tutoriales|comparativas|lanzamientos)\/([^/]+)/);
+const slug = slugMatch ? slugMatch[1] : null;
+
+let isPublished = false;
+
+if (slug) {
+	// Verificar en todas las colecciones si el slug existe y está publicado
+	try {
+		const noticias = await getCollection('noticias');
+		const entry = noticias.find(e => e.slug === slug);
+		if (entry && entry.data.draft !== true) {
+			isPublished = true;
+		}
+	} catch (e) {
+		// Ignorar errores
+	}
+	
+	if (!isPublished) {
+		try {
+			const resenas = await getCollection('resenas');
+			const entry = resenas.find(e => e.slug === slug);
+			if (entry && entry.data.draft !== true) {
+				isPublished = true;
+			}
+		} catch (e) {
+			// Ignorar errores
+		}
+	}
+	
+	if (!isPublished) {
+		try {
+			const tutoriales = await getCollection('tutoriales');
+			const entry = tutoriales.find(e => e.slug === slug);
+			if (entry && entry.data.draft !== true) {
+				isPublished = true;
+			}
+		} catch (e) {
+			// Ignorar errores
+		}
+	}
+	
+	if (!isPublished) {
+		try {
+			const comparativas = await getCollection('comparativas');
+			const entry = comparativas.find(e => e.slug === slug);
+			if (entry && entry.data.draft !== true) {
+				isPublished = true;
+			}
+		} catch (e) {
+			// Ignorar errores
+		}
+	}
+	
+	if (!isPublished) {
+		try {
+			const lanzamientos = await getCollection('lanzamientos');
+			const entry = lanzamientos.find(e => e.slug === slug);
+			if (entry && entry.data.draft !== true) {
+				isPublished = true;
+			}
+		} catch (e) {
+			// Ignorar errores
+		}
+	}
+}
+---
+
+{isPublished ? (
+	<a href={href} class="text-[#228B22] font-semibold underline underline-offset-4 hover:opacity-90">
+		{children}
+	</a>
+) : (
+	<span class="text-[#228B22] font-semibold">
+		{children}
+	</span>
+)}

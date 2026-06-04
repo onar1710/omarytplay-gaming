@@ -25,17 +25,20 @@ export const GET: APIRoute = async () => {
 	const tutorialesRaw = (await getCollection('tutoriales')) as Array<CollectionEntry<'tutoriales'> | undefined | null>;
 	const comparativasRaw = (await getCollection('comparativas')) as Array<CollectionEntry<'comparativas'> | undefined | null>;
 	const lanzamientosRaw = (await getCollection('lanzamientos')) as Array<CollectionEntry<'lanzamientos'> | undefined | null>;
+	const noticiasRaw = (await getCollection('noticias')) as Array<CollectionEntry<'noticias'> | undefined | null>;
 
 	const resenas = resenasRaw.filter((e): e is CollectionEntry<'resenas'> => Boolean(e?.data));
 	const tutoriales = tutorialesRaw.filter((e): e is CollectionEntry<'tutoriales'> => Boolean(e?.data));
 	const comparativas = comparativasRaw.filter((e): e is CollectionEntry<'comparativas'> => Boolean(e?.data));
 	const lanzamientos = lanzamientosRaw.filter((e): e is CollectionEntry<'lanzamientos'> => Boolean(e?.data));
+	const noticias = noticiasRaw.filter((e): e is CollectionEntry<'noticias'> => Boolean(e?.data));
 
 	const allEntries: Array<{ loc: string; pubDate?: Date }> = [
 		...resenas.map((e) => ({ loc: `${SITE}/resenas/${e.slug}/`, pubDate: e.data.pubDate })),
 		...tutoriales.map((e) => ({ loc: `${SITE}/tutoriales/${e.slug}/`, pubDate: e.data.pubDate })),
 		...comparativas.map((e) => ({ loc: `${SITE}/comparativas/${e.slug}/`, pubDate: e.data.pubDate })),
-		...lanzamientos.map((e) => ({ loc: `${SITE}/lanzamientos/${e.slug}/`, pubDate: e.data.pubDate }))
+		...lanzamientos.map((e) => ({ loc: `${SITE}/lanzamientos/${e.slug}/`, pubDate: e.data.pubDate })),
+		...noticias.map((e) => ({ loc: `${SITE}/noticias/${e.slug}/`, pubDate: e.data.pubDate }))
 	];
 
 	const latest = allEntries
@@ -52,6 +55,7 @@ export const GET: APIRoute = async () => {
 	xml += urlTag(`${SITE}/tutoriales/`, lastmodGlobal, 'weekly', '0.6');
 	xml += urlTag(`${SITE}/comparativas/`, lastmodGlobal, 'weekly', '0.6');
 	xml += urlTag(`${SITE}/lanzamientos/`, lastmodGlobal, 'weekly', '0.6');
+	xml += urlTag(`${SITE}/noticias/`, lastmodGlobal, 'weekly', '0.6');
 
 	for (const entry of allEntries) {
 		xml += urlTag(entry.loc, toIsoDate(entry.pubDate), 'monthly', '0.9');

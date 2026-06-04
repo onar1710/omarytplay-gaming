@@ -8,7 +8,7 @@ dist/
 node_modules/
 
 #tools
-tools/
+
 
 # logs
 npm-debug.log*
@@ -23,6 +23,7 @@ pnpm-debug.log*
 
 # scripts
 scripts/
+
 
 # macOS-specific files
 .DS_Store

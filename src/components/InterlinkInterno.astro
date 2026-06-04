@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 
 interface Props {
 	currentSlug: string;
-	currentCollection: 'resenas' | 'tutoriales' | 'lanzamientos' | 'comparativas';
+	currentCollection: 'resenas' | 'tutoriales' | 'lanzamientos' | 'comparativas' | 'noticias';
 	tags?: string[];
 	wordCount?: number;
 	title?: string;
@@ -14,7 +14,8 @@ type AnyEntry =
 	| CollectionEntry<'resenas'>
 	| CollectionEntry<'tutoriales'>
 	| CollectionEntry<'lanzamientos'>
-	| CollectionEntry<'comparativas'>;
+	| CollectionEntry<'comparativas'>
+	| CollectionEntry<'noticias'>;
 
 type CollectionName = Props['currentCollection'];
 
